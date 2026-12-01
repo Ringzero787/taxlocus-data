@@ -863,11 +863,11 @@
     "taxable": true,
     "treatment": "taxable",
     "conditions": {
-      "note": "Taxable except during the August back-to-school sales-tax holiday."
+      "note": "Taxable. The textbook exemption (Ark. Code Ann. 26-52-437, Rule GR-69) covers only textbooks bought by an Arkansas public school or school district and given to students free; it does not apply to colleges. Textbooks are also exempt during the August sales tax holiday."
     },
     "effective_date": "2026-08-05",
-    "source_url": "https://www.dfa.arkansas.gov/wp-content/uploads/Sales_Tax_Holiday_Instructions_2026.pdf",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://www.dfa.arkansas.gov/wp-content/uploads/et2008_3.pdf",
+    "retrieved_at": "2026-12-01"
   },
   {
     "state": "AR",
@@ -1477,8 +1477,8 @@
       "note": "Applies to noncarbonated, noneffervescent bottled water regardless of container size or delivery method; carbonated/effervescent water is taxable."
     },
     "effective_date": "2026-08-05",
-    "source_url": "https://www.law.cornell.edu/regulations/california/18-CCR-1602",
-    "retrieved_at": "2026-08-05"
+    "source_url": "https://www.cdtfa.ca.gov/lawguides/vol1/sutr/1602.html",
+    "retrieved_at": "2026-11-25"
   },
   {
     "state": "CA",
@@ -3895,12 +3895,12 @@
     "taxable": true,
     "treatment": "conditional",
     "conditions": {
-      "note": "Only K-12 school books exempt; college textbooks taxable.",
+      "note": "School books for courses at public, parochial or nonprofit K-12 schools are exempt (Fla. Stat. 212.08(7)(r)). Textbooks sold at a college, by a bookstore or online are taxable.",
       "exempt_if": "sold_by_k12_school"
     },
     "effective_date": "2026-08-05",
-    "source_url": "https://floridarevenue.com",
-    "retrieved_at": "2026-08-05"
+    "source_url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0212/Sections/0212.08.html",
+    "retrieved_at": "2026-12-01"
   },
   {
     "state": "FL",
@@ -4011,8 +4011,8 @@
     "treatment": "taxable",
     "conditions": {},
     "effective_date": "2026-05-20",
-    "source_url": "https://law.justia.com/codes/georgia/2022/title-48/chapter-8/article-1/part-1/section-48-8-3/",
-    "retrieved_at": "2026-05-20"
+    "source_url": "https://dor.georgia.gov/taxes/business-taxes/sales-use-tax/what-subject-sales-and-use-tax",
+    "retrieved_at": "2026-11-25"
   },
   {
     "state": "GA",
@@ -4022,8 +4022,8 @@
     "treatment": "taxable",
     "conditions": {},
     "effective_date": "2026-05-20",
-    "source_url": "https://law.justia.com/codes/georgia/2022/title-48/chapter-8/article-1/part-1/section-48-8-3/",
-    "retrieved_at": "2026-05-20"
+    "source_url": "https://dor.georgia.gov/taxes/business-taxes/sales-use-tax/what-subject-sales-and-use-tax",
+    "retrieved_at": "2026-11-25"
   },
   {
     "state": "GA",
@@ -4033,8 +4033,8 @@
     "treatment": "taxable",
     "conditions": {},
     "effective_date": "2026-05-20",
-    "source_url": "https://law.justia.com/codes/georgia/2022/title-48/chapter-8/article-1/part-1/section-48-8-3/",
-    "retrieved_at": "2026-05-20"
+    "source_url": "https://dor.georgia.gov/taxes/business-taxes/sales-use-tax/what-subject-sales-and-use-tax",
+    "retrieved_at": "2026-11-25"
   },
   {
     "state": "GA",
@@ -4044,8 +4044,8 @@
     "treatment": "taxable",
     "conditions": {},
     "effective_date": "2026-05-20",
-    "source_url": "https://law.justia.com/codes/georgia/2022/title-48/chapter-8/article-1/part-1/section-48-8-3/",
-    "retrieved_at": "2026-05-20"
+    "source_url": "https://dor.georgia.gov/taxes/business-taxes/sales-use-tax/what-subject-sales-and-use-tax",
+    "retrieved_at": "2026-11-25"
   },
   {
     "state": "GA",
@@ -4055,8 +4055,8 @@
     "treatment": "taxable",
     "conditions": {},
     "effective_date": "2026-05-20",
-    "source_url": "https://law.justia.com/codes/georgia/2022/title-48/chapter-8/article-1/part-1/section-48-8-3/",
-    "retrieved_at": "2026-05-20"
+    "source_url": "https://dor.georgia.gov/taxes/business-taxes/sales-use-tax/what-subject-sales-and-use-tax",
+    "retrieved_at": "2026-11-25"
   },
   {
     "state": "GA",
@@ -4093,8 +4093,8 @@
       "local_may_tax": true
     },
     "effective_date": "2026-08-05",
-    "source_url": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-560-12-2-.104",
-    "retrieved_at": "2026-08-05"
+    "source_url": "https://dor.georgia.gov/document/document/2020-list-sales-and-use-tax-exemptions/download",
+    "retrieved_at": "2026-11-30"
   },
   {
     "state": "GA",
@@ -4233,8 +4233,8 @@
       "prescription_required": true
     },
     "effective_date": "2026-05-20",
-    "source_url": "https://law.justia.com/codes/georgia/2022/title-48/chapter-8/article-1/part-1/section-48-8-3/",
-    "retrieved_at": "2026-05-20"
+    "source_url": "https://dor.georgia.gov/document/document/2020-list-sales-and-use-tax-exemptions/download",
+    "retrieved_at": "2026-11-30"
   },
   {
     "state": "GA",
@@ -4246,8 +4246,8 @@
       "note": "GA taxes OTC drugs unless dispensed by prescription."
     },
     "effective_date": "2026-05-20",
-    "source_url": "https://law.justia.com/codes/georgia/2022/title-48/chapter-8/article-1/part-1/section-48-8-3/",
-    "retrieved_at": "2026-05-20"
+    "source_url": "https://dor.georgia.gov/document/document/2020-list-sales-and-use-tax-exemptions/download",
+    "retrieved_at": "2026-11-30"
   },
   {
     "state": "GA",
@@ -4257,8 +4257,8 @@
     "treatment": "exempt",
     "conditions": {},
     "effective_date": "2026-05-20",
-    "source_url": "https://law.justia.com/codes/georgia/2022/title-48/chapter-8/article-1/part-1/section-48-8-3/",
-    "retrieved_at": "2026-05-20"
+    "source_url": "https://dor.georgia.gov/document/document/2020-list-sales-and-use-tax-exemptions/download",
+    "retrieved_at": "2026-11-30"
   },
   {
     "state": "GA",
@@ -7209,12 +7209,12 @@
     "taxable": true,
     "treatment": "conditional",
     "conditions": {
-      "note": "Exempt when for a course at a KRS 139.495 nonprofit institution (use-tied, certificate-driven); ordinary retail student sales default taxable.",
+      "note": "Exempt when bought for a course at a nonprofit educational institution that qualifies under KRS 139.495, including sales by its school bookstore (KRS 139.480(16), 139.495). Course materials are only items required of all students in the course. Other textbook sales are taxable.",
       "exempt_if": "course_at_nonprofit_institution"
     },
     "effective_date": "2026-08-05",
-    "source_url": "https://apps.legislature.ky.gov",
-    "retrieved_at": "2026-08-05"
+    "source_url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57938",
+    "retrieved_at": "2026-12-01"
   },
   {
     "state": "KY",
@@ -7413,8 +7413,8 @@
       "note": "Louisiana's sales tax exemption for water explicitly excludes any water sold in bottles, jugs, or containers, so bottled water is taxable even though tap/utility water is exempt."
     },
     "effective_date": "2026-08-05",
-    "source_url": "https://law.justia.com/codes/louisiana/revised-statutes/title-47/rs-47-305/",
-    "retrieved_at": "2026-08-05"
+    "source_url": "https://www.legis.la.gov/Legis/Law.aspx?d=101873",
+    "retrieved_at": "2026-11-25"
   },
   {
     "state": "LA",
@@ -7623,11 +7623,11 @@
     "taxable": true,
     "treatment": "taxable",
     "conditions": {
-      "note": "College textbooks fully taxable; digital textbooks taxable since 2025-01-01."
+      "note": "Taxable, printed or digital (digital books since 2025-01-01). Louisiana has no textbook exemption: R.S. 47:305.6 covers only sales by and to approved private K-12 schools and excludes sales to students by commercial dealers."
     },
     "effective_date": "2026-08-05",
-    "source_url": "https://www.revenue.la.gov/tax-education-and-faqs/faqs/sales-tax/to-what-transactions-is-sales-tax-applied",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://www.legis.la.gov/Legis/Law.aspx?d=101922",
+    "retrieved_at": "2026-12-01"
   },
   {
     "state": "LA",
@@ -9012,10 +9012,12 @@
     "category_description": "Required course and college textbooks, printed or digital, as distinct from general trade books. Many states exempt these only when sold by a school or to an enrolled student.",
     "taxable": true,
     "treatment": "taxable",
-    "conditions": {},
+    "conditions": {
+      "note": "Taxable. Maine's exemption list (36 M.R.S. 1760) has no textbook exemption. Sales by K-12 schools and their student organizations are exempt when the profits benefit the school (1760(64)); college and other bookstore sales are taxable."
+    },
     "effective_date": "2026-08-05",
-    "source_url": "https://legislature.maine.gov/statutes/36/title36sec1811.html",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://legislature.maine.gov/statutes/36/title36sec1760.html",
+    "retrieved_at": "2026-12-01"
   },
   {
     "state": "ME",
@@ -10756,12 +10758,12 @@
     "taxable": true,
     "treatment": "conditional",
     "conditions": {
-      "note": "Required school textbooks sold to students exempt; exact subsection/higher-ed scope not primary-confirmed.",
+      "note": "School textbooks sold to students are exempt (Miss. Code Ann. 27-65-105(c)) when the class instructor requires the book; required eBook access counts. Other textbook sales are taxable (35 Miss. Admin. Code Pt. IV, R. 13.02.201).",
       "exempt_if": "required_school_textbooks_to_students"
     },
     "effective_date": "2026-08-05",
-    "source_url": "https://www.dor.ms.gov",
-    "retrieved_at": "2026-08-05"
+    "source_url": "https://www.sos.ms.gov/adminsearch/ACCode/00000851c.pdf",
+    "retrieved_at": "2026-12-01"
   },
   {
     "state": "MS",
@@ -11645,10 +11647,12 @@
     "category_description": "Required course and college textbooks, printed or digital, as distinct from general trade books. Many states exempt these only when sold by a school or to an enrolled student.",
     "taxable": true,
     "treatment": "taxable",
-    "conditions": {},
+    "conditions": {
+      "note": "Taxable, printed or digital. The only textbook exemption is for public school books on the State-adopted list sold at the State contract price (G.S. 105-164.13(14)); college and other course textbooks are taxable."
+    },
     "effective_date": "2026-08-05",
-    "source_url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_105/GS_105-164.4.html",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://www.ncdor.gov/sutb-2026pdf/open",
+    "retrieved_at": "2026-12-01"
   },
   {
     "state": "NC",
@@ -12441,11 +12445,11 @@
     "taxable": true,
     "treatment": "taxable",
     "conditions": {
-      "note": "College/general textbooks taxable; only a K-12 school-store carve-out."
+      "note": "Taxable. Nebraska has no textbook exemption, and schools and colleges collect tax on what they sell (Reg-1-092.06). Only sales by K-12 school-operated stores and parent groups that support the school are exempt (Neb. Rev. Stat. 77-2704.25)."
     },
     "effective_date": "2026-08-05",
-    "source_url": "https://nebraskalegislature.gov/laws/statutes.php?statute=77-2703",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://revenue.nebraska.gov/files/doc/legal/regs/1-092.pdf",
+    "retrieved_at": "2026-12-01"
   },
   {
     "state": "NE",
@@ -14197,12 +14201,12 @@
     "taxable": true,
     "treatment": "conditional",
     "conditions": {
-      "note": "Textbooks sold within the Nevada System of Higher Education exempt; third-party sales taxable.",
+      "note": "Textbooks sold within the Nevada System of Higher Education are exempt (NRS 372.287, 374.292). Textbooks sold elsewhere are taxable.",
       "exempt_if": "sold_within_NSHE"
     },
     "effective_date": "2026-08-05",
-    "source_url": "https://www.leg.state.nv.us",
-    "retrieved_at": "2026-08-05"
+    "source_url": "https://www.leg.state.nv.us/NRS/NRS-374.html",
+    "retrieved_at": "2026-12-01"
   },
   {
     "state": "NV",
@@ -14418,8 +14422,8 @@
       "note": "Bottled water sold at retail is taxed like ordinary tangible personal property at the standard state+local rate."
     },
     "effective_date": "2026-08-05",
-    "source_url": "https://regulations.justia.com/states/new-york/title-20/chapter-iv/subchapter-a/part-528/section-528-3/",
-    "retrieved_at": "2026-08-05"
+    "source_url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm",
+    "retrieved_at": "2026-11-25"
   },
   {
     "state": "NY",
@@ -15076,11 +15080,11 @@
     "taxable": true,
     "treatment": "taxable",
     "conditions": {
-      "note": "Taxable except during the back-to-school holiday (instructional materials <= $20/item)."
+      "note": "Taxable. Ohio has no textbook exemption (R.C. 5739.02). Textbooks priced at $20 or less are exempt during the August back-to-school holiday as school instructional material (R.C. 5739.02(B)(55))."
     },
     "effective_date": "2026-08-05",
     "source_url": "https://codes.ohio.gov/ohio-revised-code/section-5739.02",
-    "retrieved_at": "2026-10-22"
+    "retrieved_at": "2026-12-01"
   },
   {
     "state": "OH",
@@ -15423,8 +15427,8 @@
     "treatment": "taxable",
     "conditions": {},
     "effective_date": "2024-01-01",
-    "source_url": "https://www.law.cornell.edu/regulations/oklahoma/OAC-710-65-19-52",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/rules-and-policies/agency-rules/2025/Chapter_65-Sales_and_Use_Tax-2025.pdf",
+    "retrieved_at": "2026-11-30"
   },
   {
     "state": "OK",
@@ -15434,8 +15438,8 @@
     "treatment": "taxable",
     "conditions": {},
     "effective_date": "2024-01-01",
-    "source_url": "https://www.law.cornell.edu/regulations/oklahoma/OAC-710-65-1-4",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/rules-and-policies/agency-rules/2025/Chapter_65-Sales_and_Use_Tax-2025.pdf",
+    "retrieved_at": "2026-11-30"
   },
   {
     "state": "OK",
@@ -15445,8 +15449,8 @@
     "treatment": "taxable",
     "conditions": {},
     "effective_date": "2024-01-01",
-    "source_url": "https://www.law.cornell.edu/regulations/oklahoma/OAC-710-65-1-4",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/rules-and-policies/agency-rules/2025/Chapter_65-Sales_and_Use_Tax-2025.pdf",
+    "retrieved_at": "2026-11-30"
   },
   {
     "state": "OK",
@@ -15456,8 +15460,8 @@
     "treatment": "taxable",
     "conditions": {},
     "effective_date": "2026-08-05",
-    "source_url": "https://www.law.cornell.edu/regulations/oklahoma/OAC-710-65-1-4",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/rules-and-policies/agency-rules/2025/Chapter_65-Sales_and_Use_Tax-2025.pdf",
+    "retrieved_at": "2026-11-30"
   },
   {
     "state": "OK",
@@ -15516,8 +15520,8 @@
     "treatment": "taxable",
     "conditions": {},
     "effective_date": "2024-01-01",
-    "source_url": "https://www.law.cornell.edu/regulations/oklahoma/OAC-710-65-1-4",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/rules-and-policies/agency-rules/2025/Chapter_65-Sales_and_Use_Tax-2025.pdf",
+    "retrieved_at": "2026-11-30"
   },
   {
     "state": "OK",
@@ -15529,8 +15533,8 @@
       "note": "Periodicals (magazines issued more often than annually) are exempt, both single copies and subscriptions."
     },
     "effective_date": "2024-01-01",
-    "source_url": "https://www.law.cornell.edu/regulations/oklahoma/OAC-710-65-13-190",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/rules-and-policies/agency-rules/2025/Chapter_65-Sales_and_Use_Tax-2025.pdf",
+    "retrieved_at": "2026-11-30"
   },
   {
     "state": "OK",
@@ -15540,8 +15544,8 @@
     "treatment": "exempt",
     "conditions": {},
     "effective_date": "2024-01-01",
-    "source_url": "https://www.law.cornell.edu/regulations/oklahoma/OAC-710-65-13-190",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/rules-and-policies/agency-rules/2025/Chapter_65-Sales_and_Use_Tax-2025.pdf",
+    "retrieved_at": "2026-11-30"
   },
   {
     "state": "OK",
@@ -15550,12 +15554,12 @@
     "taxable": true,
     "treatment": "conditional",
     "conditions": {
-      "note": "Retail student purchase taxable; exempt only via a qualifying exempt educational institution.",
+      "note": "Taxable for a retail sale. Oklahoma has no textbook exemption. Sales to qualifying schools and colleges are exempt, and so are sales made by public and private K-12 schools and their student organizations (OAC 710:65-13-210).",
       "exempt_if": "qualifying_exempt_institution"
     },
     "effective_date": "2026-08-05",
-    "source_url": "https://www.law.cornell.edu",
-    "retrieved_at": "2026-08-05"
+    "source_url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/rules-and-policies/agency-rules/2026/Chapter65-SalesandUseTax-2026.pdf",
+    "retrieved_at": "2026-12-01"
   },
   {
     "state": "OK",
@@ -15565,8 +15569,8 @@
     "treatment": "exempt",
     "conditions": {},
     "effective_date": "2024-01-01",
-    "source_url": "https://www.law.cornell.edu/regulations/oklahoma/OAC-710-65-19-156",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/rules-and-policies/agency-rules/2025/Chapter_65-Sales_and_Use_Tax-2025.pdf",
+    "retrieved_at": "2026-11-30"
   },
   {
     "state": "OK",
@@ -15576,8 +15580,8 @@
     "treatment": "exempt",
     "conditions": {},
     "effective_date": "2024-01-01",
-    "source_url": "https://www.law.cornell.edu/regulations/oklahoma/OAC-710-65-19-156",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/rules-and-policies/agency-rules/2025/Chapter_65-Sales_and_Use_Tax-2025.pdf",
+    "retrieved_at": "2026-11-30"
   },
   {
     "state": "OK",
@@ -15587,8 +15591,8 @@
     "treatment": "exempt",
     "conditions": {},
     "effective_date": "2024-01-01",
-    "source_url": "https://www.law.cornell.edu/regulations/oklahoma/OAC-710-65-19-25",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/rules-and-policies/agency-rules/2025/Chapter_65-Sales_and_Use_Tax-2025.pdf",
+    "retrieved_at": "2026-11-30"
   },
   {
     "state": "OK",
@@ -15598,8 +15602,8 @@
     "treatment": "exempt",
     "conditions": {},
     "effective_date": "2024-01-01",
-    "source_url": "https://www.law.cornell.edu/regulations/oklahoma/OAC-710-65-19-28",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/rules-and-policies/agency-rules/2025/Chapter_65-Sales_and_Use_Tax-2025.pdf",
+    "retrieved_at": "2026-11-30"
   },
   {
     "state": "OK",
@@ -15611,8 +15615,8 @@
       "note": "Repair labor is not taxed. Separately stated parts are taxable to the customer. On lump-sum jobs the shop pays tax on its parts and charges the customer none. The shoe-repair rule (710:65-19-310) says the same."
     },
     "effective_date": "2024-01-01",
-    "source_url": "https://www.law.cornell.edu/regulations/oklahoma/OAC-710-65-19-11",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/rules-and-policies/agency-rules/2025/Chapter_65-Sales_and_Use_Tax-2025.pdf",
+    "retrieved_at": "2026-11-30"
   },
   {
     "state": "OK",
@@ -15622,8 +15626,8 @@
     "treatment": "exempt",
     "conditions": {},
     "effective_date": "2024-01-01",
-    "source_url": "https://www.law.cornell.edu/regulations/oklahoma/OAC-710-65-19-156",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/rules-and-policies/agency-rules/2025/Chapter_65-Sales_and_Use_Tax-2025.pdf",
+    "retrieved_at": "2026-11-30"
   },
   {
     "state": "OK",
@@ -15633,8 +15637,8 @@
     "treatment": "exempt",
     "conditions": {},
     "effective_date": "2024-01-01",
-    "source_url": "https://www.law.cornell.edu/regulations/oklahoma/OAC-710-65-19-52",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/rules-and-policies/agency-rules/2025/Chapter_65-Sales_and_Use_Tax-2025.pdf",
+    "retrieved_at": "2026-11-30"
   },
   {
     "state": "OK",
@@ -15646,8 +15650,8 @@
       "note": "Prewritten software on tangible media or by load and leave is taxable. Software delivered electronically (download) is exempt under 68 O.S. 1357(32)."
     },
     "effective_date": "2024-01-01",
-    "source_url": "https://www.law.cornell.edu/regulations/oklahoma/OAC-710-65-19-156",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/rules-and-policies/agency-rules/2025/Chapter_65-Sales_and_Use_Tax-2025.pdf",
+    "retrieved_at": "2026-11-30"
   },
   {
     "state": "OK",
@@ -15657,8 +15661,8 @@
     "treatment": "exempt",
     "conditions": {},
     "effective_date": "2024-01-01",
-    "source_url": "https://www.law.cornell.edu/regulations/oklahoma/OAC-710-65-19-156",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/rules-and-policies/agency-rules/2025/Chapter_65-Sales_and_Use_Tax-2025.pdf",
+    "retrieved_at": "2026-11-30"
   },
   {
     "state": "OR",
@@ -17343,8 +17347,8 @@
     "treatment": "exempt",
     "conditions": {},
     "effective_date": "2024-01-01",
-    "source_url": "https://www.law.cornell.edu/regulations/south-carolina/R-117-308",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://www.scstatehouse.gov/coderegs/Chapter%20117.pdf",
+    "retrieved_at": "2026-11-25"
   },
   {
     "state": "SC",
@@ -17354,8 +17358,8 @@
     "treatment": "exempt",
     "conditions": {},
     "effective_date": "2024-01-01",
-    "source_url": "https://www.law.cornell.edu/regulations/south-carolina/R-117-308",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://www.scstatehouse.gov/coderegs/Chapter%20117.pdf",
+    "retrieved_at": "2026-11-25"
   },
   {
     "state": "SC",
@@ -17367,8 +17371,8 @@
       "note": "Parts are taxable; repair labor is not taxed when the repairer has separate parts/labor agreements and separately states labor on records and invoices. Otherwise the whole charge is taxable."
     },
     "effective_date": "2024-01-01",
-    "source_url": "https://www.law.cornell.edu/regulations/south-carolina/R-117-306",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://www.scstatehouse.gov/coderegs/Chapter%20117.pdf",
+    "retrieved_at": "2026-11-25"
   },
   {
     "state": "SC",
@@ -17706,10 +17710,12 @@
     "category_description": "Required course and college textbooks, printed or digital, as distinct from general trade books. Many states exempt these only when sold by a school or to an enrolled student.",
     "taxable": true,
     "treatment": "taxable",
-    "conditions": {},
+    "conditions": {
+      "note": "Taxable. South Dakota has no textbook exemption (SDCL 10-45); the Department of Revenue says items sold by a university bookstore, whoever runs it, are taxable."
+    },
     "effective_date": "2026-08-05",
-    "source_url": "https://sdlegislature.gov/api/Statutes/10-45-2.html",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://dor.sd.gov/media/31ulip53/universities.pdf",
+    "retrieved_at": "2026-12-01"
   },
   {
     "state": "SD",
@@ -17927,8 +17933,8 @@
       "note": "Specified digital products taxable (§67-6-233)."
     },
     "effective_date": "2026-05-21",
-    "source_url": "https://law.justia.com/codes/tennessee/title-67/chapter-6/part-2/section-67-6-233/",
-    "retrieved_at": "2026-05-21"
+    "source_url": "https://www.tn.gov/content/dam/tn/revenue/documents/tax_manuals/august-2026/sales-use-tax-manual.pdf",
+    "retrieved_at": "2026-11-25"
   },
   {
     "state": "TN",
@@ -17940,8 +17946,8 @@
       "note": "Streamed digital audio/audiovisual works taxable as specified digital products."
     },
     "effective_date": "2026-05-21",
-    "source_url": "https://law.justia.com/codes/tennessee/title-67/chapter-6/part-2/section-67-6-233/",
-    "retrieved_at": "2026-05-21"
+    "source_url": "https://www.tn.gov/content/dam/tn/revenue/documents/tax_manuals/august-2026/sales-use-tax-manual.pdf",
+    "retrieved_at": "2026-11-25"
   },
   {
     "state": "TN",
@@ -18005,8 +18011,8 @@
       "note": "Prepared food taxed at the full 7% state rate."
     },
     "effective_date": "2026-05-21",
-    "source_url": "https://law.justia.com/codes/tennessee/title-67/chapter-6/part-2/section-67-6-228/",
-    "retrieved_at": "2026-05-21"
+    "source_url": "https://www.tn.gov/content/dam/tn/revenue/documents/tax_manuals/august-2026/sales-use-tax-manual.pdf",
+    "retrieved_at": "2026-11-25"
   },
   {
     "state": "TN",
@@ -18093,8 +18099,8 @@
       "prescription_required": true
     },
     "effective_date": "2026-05-21",
-    "source_url": "https://law.justia.com/codes/tennessee/title-67/chapter-6/part-3/section-67-6-314/",
-    "retrieved_at": "2026-05-21"
+    "source_url": "https://www.tn.gov/content/dam/tn/revenue/documents/notices/sales/sales15-26.pdf",
+    "retrieved_at": "2026-11-25"
   },
   {
     "state": "TN",
@@ -18106,8 +18112,8 @@
       "note": "OTC taxable unless dispensed by prescription."
     },
     "effective_date": "2026-05-21",
-    "source_url": "https://law.justia.com/codes/tennessee/title-67/chapter-6/part-3/section-67-6-314/",
-    "retrieved_at": "2026-05-21"
+    "source_url": "https://www.tn.gov/content/dam/tn/revenue/documents/notices/sales/sales07-18.pdf",
+    "retrieved_at": "2026-11-25"
   },
   {
     "state": "TN",
@@ -18117,8 +18123,8 @@
     "treatment": "exempt",
     "conditions": {},
     "effective_date": "2026-05-21",
-    "source_url": "https://law.justia.com/codes/tennessee/title-67/chapter-6/part-3/section-67-6-314/",
-    "retrieved_at": "2026-05-21"
+    "source_url": "https://www.tn.gov/content/dam/tn/revenue/documents/notices/sales/sales07-18.pdf",
+    "retrieved_at": "2026-11-25"
   },
   {
     "state": "TN",
@@ -19112,8 +19118,8 @@
     "treatment": "exempt",
     "conditions": {},
     "effective_date": "2024-01-01",
-    "source_url": "https://www.law.cornell.edu/regulations/utah/Utah-Admin-Code-R865-19S-92",
-    "retrieved_at": "2026-10-22"
+    "source_url": "https://files.tax.utah.gov/tax/forms/pubs/pub-64.pdf",
+    "retrieved_at": "2026-11-25"
   },
   {
     "state": "UT",
@@ -19908,12 +19914,12 @@
     "taxable": true,
     "treatment": "conditional",
     "conditions": {
-      "note": "Exempt only for textbooks sold by a bookstore on school premises; exact subdivision not primary-sourced.",
-      "exempt_if": "bookstore_on_school_premises"
+      "note": "Taxable for a retail sale. Vermont has no textbook exemption. Sales made by a public or independent K-12 school are not taxed (32 V.S.A. 9743(6)), but a registered vendor selling at a school must collect. College and other bookstore sales are taxable.",
+      "exempt_if": "sold_by_k12_school"
     },
     "effective_date": "2026-08-05",
-    "source_url": "https://tax.vermont.gov",
-    "retrieved_at": "2026-08-05"
+    "source_url": "https://legislature.vermont.gov/statutes/section/32/233/09743",
+    "retrieved_at": "2026-12-01"
   },
   {
     "state": "VT",
@@ -21585,10 +21591,13 @@
     "category_description": "Required course and college textbooks, printed or digital, as distinct from general trade books. Many states exempt these only when sold by a school or to an enrolled student.",
     "taxable": true,
     "treatment": "taxable",
-    "conditions": {},
+    "conditions": {
+      "note": "Taxable. Wyoming has no textbook exemption (W.S. 39-15-105). A digital textbook is taxed only when the buyer gets permanent use (W.S. 39-15-103(a)(i)(P)).",
+      "caveat": "A digital textbook rented or accessed for a limited time is not taxed in Wyoming; only one the buyer keeps permanently is (W.S. 39-15-103(a)(i)(P))."
+    },
     "effective_date": "2026-08-05",
     "source_url": "https://wyoleg.gov/statutes/compress/title39.pdf",
-    "retrieved_at": "2026-10-22"
+    "retrieved_at": "2026-12-01"
   },
   {
     "state": "WY",

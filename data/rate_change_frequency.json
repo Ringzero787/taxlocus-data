@@ -5,8 +5,8 @@
     "jurisdictions_changed": 277,
     "first_change": "2026-06-09",
     "last_change": "2026-11-12",
-    "observation_window_days": 190,
-    "annualized_change_rate": 1148.8
+    "observation_window_days": 197,
+    "annualized_change_rate": 1108.0
   },
   {
     "state": "WA",
@@ -14,8 +14,8 @@
     "jurisdictions_changed": 459,
     "first_change": "2026-07-07",
     "last_change": "2026-10-01",
-    "observation_window_days": 190,
-    "annualized_change_rate": 968.2
+    "observation_window_days": 197,
+    "annualized_change_rate": 933.8
   },
   {
     "state": "IL",
@@ -23,8 +23,8 @@
     "jurisdictions_changed": 308,
     "first_change": "2026-05-27",
     "last_change": "2026-11-07",
-    "observation_window_days": 190,
-    "annualized_change_rate": 824.1
+    "observation_window_days": 197,
+    "annualized_change_rate": 794.8
   },
   {
     "state": "CO",
@@ -32,8 +32,8 @@
     "jurisdictions_changed": 280,
     "first_change": "2026-07-21",
     "last_change": "2026-11-15",
-    "observation_window_days": 190,
-    "annualized_change_rate": 576.3
+    "observation_window_days": 197,
+    "annualized_change_rate": 555.8
   },
   {
     "state": "NM",
@@ -41,8 +41,8 @@
     "jurisdictions_changed": 126,
     "first_change": "2026-09-21",
     "last_change": "2026-11-12",
-    "observation_window_days": 190,
-    "annualized_change_rate": 251.7
+    "observation_window_days": 197,
+    "annualized_change_rate": 242.7
   },
   {
     "state": "KS",
@@ -50,8 +50,8 @@
     "jurisdictions_changed": 36,
     "first_change": "2026-07-07",
     "last_change": "2026-10-01",
-    "observation_window_days": 190,
-    "annualized_change_rate": 71.1
+    "observation_window_days": 197,
+    "annualized_change_rate": 68.6
   },
   {
     "state": "AK",
@@ -59,8 +59,8 @@
     "jurisdictions_changed": 13,
     "first_change": "2026-09-29",
     "last_change": "2026-11-01",
-    "observation_window_days": 190,
-    "annualized_change_rate": 38.4
+    "observation_window_days": 197,
+    "annualized_change_rate": 37.1
   },
   {
     "state": "AL",
@@ -68,8 +68,8 @@
     "jurisdictions_changed": 16,
     "first_change": "2026-05-27",
     "last_change": "2026-10-06",
-    "observation_window_days": 190,
-    "annualized_change_rate": 34.6
+    "observation_window_days": 197,
+    "annualized_change_rate": 33.4
   },
   {
     "state": "OK",
@@ -77,8 +77,8 @@
     "jurisdictions_changed": 13,
     "first_change": "2026-07-07",
     "last_change": "2026-10-01",
-    "observation_window_days": 190,
-    "annualized_change_rate": 25.0
+    "observation_window_days": 197,
+    "annualized_change_rate": 24.1
   },
   {
     "state": "GA",
@@ -86,8 +86,8 @@
     "jurisdictions_changed": 11,
     "first_change": "2026-07-07",
     "last_change": "2026-10-01",
-    "observation_window_days": 190,
-    "annualized_change_rate": 21.1
+    "observation_window_days": 197,
+    "annualized_change_rate": 20.4
   },
   {
     "state": "TX",
@@ -95,8 +95,8 @@
     "jurisdictions_changed": 11,
     "first_change": "2026-07-28",
     "last_change": "2026-10-27",
-    "observation_window_days": 190,
-    "annualized_change_rate": 21.1
+    "observation_window_days": 197,
+    "annualized_change_rate": 20.4
   },
   {
     "state": "AR",
@@ -104,8 +104,8 @@
     "jurisdictions_changed": 8,
     "first_change": "2026-07-07",
     "last_change": "2026-10-01",
-    "observation_window_days": 190,
-    "annualized_change_rate": 15.4
+    "observation_window_days": 197,
+    "annualized_change_rate": 14.8
   },
   {
     "state": "AZ",
@@ -113,8 +113,8 @@
     "jurisdictions_changed": 5,
     "first_change": "2026-07-07",
     "last_change": "2026-10-01",
-    "observation_window_days": 190,
-    "annualized_change_rate": 9.6
+    "observation_window_days": 197,
+    "annualized_change_rate": 9.3
   },
   {
     "state": "IA",
@@ -122,8 +122,8 @@
     "jurisdictions_changed": 5,
     "first_change": "2026-11-12",
     "last_change": "2026-11-24",
-    "observation_window_days": 190,
-    "annualized_change_rate": 9.6
+    "observation_window_days": 197,
+    "annualized_change_rate": 9.3
   },
   {
     "state": "FL",
@@ -131,8 +131,8 @@
     "jurisdictions_changed": 4,
     "first_change": "2026-05-18",
     "last_change": "2026-09-21",
-    "observation_window_days": 190,
-    "annualized_change_rate": 7.7
+    "observation_window_days": 197,
+    "annualized_change_rate": 7.4
   },
   {
     "state": "UT",
@@ -140,8 +140,8 @@
     "jurisdictions_changed": 4,
     "first_change": "2026-07-07",
     "last_change": "2026-10-01",
-    "observation_window_days": 190,
-    "annualized_change_rate": 7.7
+    "observation_window_days": 197,
+    "annualized_change_rate": 7.4
   },
   {
     "state": "LA",
@@ -149,8 +149,8 @@
     "jurisdictions_changed": 1,
     "first_change": "2026-09-29",
     "last_change": "2026-11-06",
-    "observation_window_days": 190,
-    "annualized_change_rate": 5.8
+    "observation_window_days": 197,
+    "annualized_change_rate": 5.6
   },
   {
     "state": "ND",
@@ -158,8 +158,8 @@
     "jurisdictions_changed": 3,
     "first_change": "2026-07-07",
     "last_change": "2026-10-01",
-    "observation_window_days": 190,
-    "annualized_change_rate": 5.8
+    "observation_window_days": 197,
+    "annualized_change_rate": 5.6
   },
   {
     "state": "SD",
@@ -167,8 +167,8 @@
     "jurisdictions_changed": 1,
     "first_change": "2026-07-07",
     "last_change": "2026-11-06",
-    "observation_window_days": 190,
-    "annualized_change_rate": 3.8
+    "observation_window_days": 197,
+    "annualized_change_rate": 3.7
   },
   {
     "state": "WY",
@@ -176,8 +176,8 @@
     "jurisdictions_changed": 1,
     "first_change": "2026-07-07",
     "last_change": "2026-10-01",
-    "observation_window_days": 190,
-    "annualized_change_rate": 3.8
+    "observation_window_days": 197,
+    "annualized_change_rate": 3.7
   },
   {
     "state": "DC",
@@ -185,7 +185,7 @@
     "jurisdictions_changed": 0,
     "first_change": "2026-11-04",
     "last_change": "2026-11-04",
-    "observation_window_days": 190,
+    "observation_window_days": 197,
     "annualized_change_rate": 1.9
   },
   {
@@ -194,7 +194,7 @@
     "jurisdictions_changed": 1,
     "first_change": "2026-11-18",
     "last_change": "2026-11-18",
-    "observation_window_days": 190,
+    "observation_window_days": 197,
     "annualized_change_rate": 1.9
   },
   {
@@ -203,7 +203,7 @@
     "jurisdictions_changed": 1,
     "first_change": "2026-07-07",
     "last_change": "2026-07-07",
-    "observation_window_days": 190,
+    "observation_window_days": 197,
     "annualized_change_rate": 1.9
   },
   {
@@ -212,7 +212,7 @@
     "jurisdictions_changed": 1,
     "first_change": "2026-10-01",
     "last_change": "2026-10-01",
-    "observation_window_days": 190,
+    "observation_window_days": 197,
     "annualized_change_rate": 1.9
   },
   {
@@ -221,7 +221,7 @@
     "jurisdictions_changed": 1,
     "first_change": "2026-08-04",
     "last_change": "2026-08-04",
-    "observation_window_days": 190,
+    "observation_window_days": 197,
     "annualized_change_rate": 1.9
   }
 ]

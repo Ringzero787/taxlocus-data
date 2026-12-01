@@ -3494,9 +3494,15 @@ IL,city,Aledo,,0.01,IL-P-aledo,sales,2014-01-01,https://tax.illinois.gov/content
 IL,city,Alexis,,0.0,IL-P-alexis,drug,2024-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Alexis,,0.01,IL-P-alexis,food,2026-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Alexis,,0.0175,IL-P-alexis,sales,2024-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Alexis (Mercer County part),,0.0,IL-P-alexis--mercer,drug,2014-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Alexis (Mercer County part),,0.01,IL-P-alexis--mercer,food,2026-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Alexis (Mercer County part),,0.01,IL-P-alexis--mercer,sales,2014-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Algonquin,,0.01,IL-P-algonquin,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Algonquin,,0.02,IL-P-algonquin,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Algonquin,,0.0225,IL-P-algonquin,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
+IL,city,Algonquin (Kane County part),,0.01,IL-P-algonquin--kane,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Algonquin (Kane County part),,0.02,IL-P-algonquin--kane,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Algonquin (Kane County part),,0.02,IL-P-algonquin--kane,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Alhambra,,0.0,IL-P-alhambra,drug,2009-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Alhambra,,0.0,IL-P-alhambra,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Alhambra,,0.0035,IL-P-alhambra,sales,2009-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -3509,6 +3515,9 @@ IL,city,Allenville,,0.005,IL-P-allenville,sales,2008-01-01,https://tax.illinois.
 IL,city,Allerton,,0.0,IL-P-allerton,drug,1999-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Allerton,,0.0,IL-P-allerton,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Allerton,,0.0025,IL-P-allerton,sales,1999-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Allerton (Champaign County part),,0.0,IL-P-allerton--champaign,drug,2010-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Allerton (Champaign County part),,0.0,IL-P-allerton--champaign,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Allerton (Champaign County part),,0.0125,IL-P-allerton--champaign,sales,2010-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Alma,,0.0,IL-P-alma,drug,2020-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Alma,,0.0,IL-P-alma,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Alma,,0.0125,IL-P-alma,sales,2020-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -3557,6 +3566,9 @@ IL,city,Anna,,0.0325,IL-P-anna,sales,2025-07-01,https://tax.illinois.gov/content
 IL,city,Annawan,,0.0,IL-P-annawan,drug,2019-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Annawan,,0.01,IL-P-annawan,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Annawan,,0.015,IL-P-annawan,sales,2019-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Annawan (Bureau County part),,0.0,IL-P-annawan--bureau,drug,2019-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Annawan (Bureau County part),,0.01,IL-P-annawan--bureau,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Annawan (Bureau County part),,0.01,IL-P-annawan--bureau,sales,2019-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Antioch,,0.01,IL-P-antioch,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Antioch,,0.02,IL-P-antioch,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Antioch,,0.02,IL-P-antioch,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
@@ -3590,6 +3602,9 @@ IL,city,Arrowsmith,,0.01,IL-P-arrowsmith,sales,2025-07-01,https://tax.illinois.g
 IL,city,Arthur,,0.0,IL-P-arthur,drug,2014-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Arthur,,0.01,IL-P-arthur,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Arthur,,0.01,IL-P-arthur,sales,2014-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Arthur (Moultrie County part),,0.0,IL-P-arthur--moultrie,drug,2008-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Arthur (Moultrie County part),,0.01,IL-P-arthur--moultrie,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Arthur (Moultrie County part),,0.005,IL-P-arthur--moultrie,sales,2008-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Ashkum,,0.0,IL-P-ashkum,drug,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Ashkum,,0.0,IL-P-ashkum,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Ashkum,,0.0025,IL-P-ashkum,sales,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -3632,12 +3647,24 @@ IL,city,Augusta,,0.0,IL-P-augusta,sales,1990-01-01,https://tax.illinois.gov/cont
 IL,city,Aurora,,0.01,IL-P-aurora,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Aurora,,0.02,IL-P-aurora,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Aurora,,0.0225,IL-P-aurora,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
+IL,city,Aurora (Dupage County part),,0.01,IL-P-aurora--dupage,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-30
+IL,city,Aurora (Dupage County part),,0.02,IL-P-aurora--dupage,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Aurora (Dupage County part),,0.0225,IL-P-aurora--dupage,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-30
+IL,city,Aurora (Kendall County part),,0.0,IL-P-aurora--kendall,drug,2007-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Aurora (Kendall County part),,0.01,IL-P-aurora--kendall,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Aurora (Kendall County part),,0.0225,IL-P-aurora--kendall,sales,2007-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Aurora (Will County part),,0.01,IL-P-aurora--will,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Aurora (Will County part),,0.02,IL-P-aurora--will,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Aurora (Will County part),,0.0225,IL-P-aurora--will,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Ava,,0.0,IL-P-ava,drug,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Ava,,0.01,IL-P-ava,food,2026-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Ava,,0.01,IL-P-ava,sales,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
 IL,city,Avon,,0.0,IL-P-avon,drug,2014-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Avon,,0.01,IL-P-avon,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Avon,,0.015,IL-P-avon,sales,2014-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Avon (Warren County part),,0.0,IL-P-avon--warren,drug,2024-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Avon (Warren County part),,0.01,IL-P-avon--warren,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Avon (Warren County part),,0.0175,IL-P-avon--warren,sales,2024-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Baldwin,,0.0,IL-P-baldwin,drug,2014-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Baldwin,,0.01,IL-P-baldwin,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Baldwin,,0.01,IL-P-baldwin,sales,2014-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -3656,15 +3683,33 @@ IL,city,Bardolph,,0.0175,IL-P-bardolph,sales,2017-07-01,https://tax.illinois.gov
 IL,city,Barrington,,0.015,IL-P-barrington,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Barrington,,0.025,IL-P-barrington,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Barrington,,0.04,IL-P-barrington,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-08-11
+IL,city,Barrington (Lake County part),,0.01,IL-P-barrington--lake,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Barrington (Lake County part),,0.02,IL-P-barrington--lake,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Barrington (Lake County part),,0.02,IL-P-barrington--lake,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Barrington Hills,,0.015,IL-P-barringtonhills,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Barrington Hills,,0.015,IL-P-barringtonhills,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Barrington Hills,,0.03,IL-P-barringtonhills,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-08-11
+IL,city,Barrington Hills (Kane County part),,0.01,IL-P-barringtonhills--kane,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Barrington Hills (Kane County part),,0.01,IL-P-barringtonhills--kane,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Barrington Hills (Kane County part),,0.01,IL-P-barringtonhills--kane,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Barrington Hills (Lake County part),,0.01,IL-P-barringtonhills--lake,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Barrington Hills (Lake County part),,0.01,IL-P-barringtonhills--lake,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Barrington Hills (Lake County part),,0.01,IL-P-barringtonhills--lake,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Barrington Hills (Mchenry County part),,0.01,IL-P-barringtonhills--mchenry,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Barrington Hills (Mchenry County part),,0.01,IL-P-barringtonhills--mchenry,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Barrington Hills (Mchenry County part),,0.0125,IL-P-barringtonhills--mchenry,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Barry,,0.0,IL-P-barry,drug,2014-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Barry,,0.01,IL-P-barry,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Barry,,0.015,IL-P-barry,sales,2014-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
 IL,city,Bartlett,,0.01,IL-P-bartlett,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Bartlett,,0.01,IL-P-bartlett,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Bartlett,,0.0275,IL-P-bartlett,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
+IL,city,Bartlett (Cook County part),,0.015,IL-P-bartlett--cook,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Bartlett (Cook County part),,0.015,IL-P-bartlett--cook,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Bartlett (Cook County part),,0.0475,IL-P-bartlett--cook,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Bartlett (Kane County part),,0.01,IL-P-bartlett--kane,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Bartlett (Kane County part),,0.01,IL-P-bartlett--kane,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Bartlett (Kane County part),,0.0275,IL-P-bartlett--kane,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Bartonville,,0.0,IL-P-bartonville,drug,2025-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Bartonville,,0.01,IL-P-bartonville,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Bartonville,,0.0275,IL-P-bartonville,sales,2025-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
@@ -3743,6 +3788,9 @@ IL,city,Benld,,0.02,IL-P-benld,sales,2026-07-01,https://tax.illinois.gov/content
 IL,city,Bensenville,,0.01,IL-P-bensenville,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Bensenville,,0.01,IL-P-bensenville,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Bensenville,,0.02,IL-P-bensenville,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
+IL,city,Bensenville (Cook County part),,0.015,IL-P-bensenville--cook,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Bensenville (Cook County part),,0.015,IL-P-bensenville--cook,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Bensenville (Cook County part),,0.04,IL-P-bensenville--cook,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Benson,,0.0,IL-P-benson,drug,2018-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Benson,,0.0,IL-P-benson,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Benson,,0.02,IL-P-benson,sales,2018-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -3821,6 +3869,9 @@ IL,city,Bowen,,0.0,IL-P-bowen,sales,2026-08-11,https://tax.illinois.gov/content/
 IL,city,Braceville,,0.0,IL-P-braceville,drug,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Braceville,,0.01,IL-P-braceville,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Braceville,,0.0,IL-P-braceville,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-07
+IL,city,Braceville (Will County part),,0.01,IL-P-braceville--will,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Braceville (Will County part),,0.02,IL-P-braceville--will,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Braceville (Will County part),,0.01,IL-P-braceville--will,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Bradford,,0.0,IL-P-bradford,drug,2019-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Bradford,,0.01,IL-P-bradford,food,2026-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Bradford,,0.0125,IL-P-bradford,sales,2019-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -3830,6 +3881,9 @@ IL,city,Bradley,,0.01,IL-P-bradley,sales,2020-07-01,https://tax.illinois.gov/con
 IL,city,Braidwood,,0.01,IL-P-braidwood,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Braidwood,,0.02,IL-P-braidwood,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Braidwood,,0.01,IL-P-braidwood,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
+IL,city,Braidwood (Grundy County part),,0.0,IL-P-braidwood--grundy,drug,2012-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Braidwood (Grundy County part),,0.01,IL-P-braidwood--grundy,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Braidwood (Grundy County part),,0.0,IL-P-braidwood--grundy,sales,2012-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Breese,,0.0,IL-P-breese,drug,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Breese,,0.01,IL-P-breese,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Breese,,0.0,IL-P-breese,sales,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-07
@@ -3842,6 +3896,9 @@ IL,city,Bridgeview,,0.04,IL-P-bridgeview,sales,2026-08-01,https://tax.illinois.g
 IL,city,Brighton,,0.0,IL-P-brighton,drug,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Brighton,,0.01,IL-P-brighton,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Brighton,,0.01,IL-P-brighton,sales,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
+IL,city,Brighton (Jersey County part),,0.0,IL-P-brighton--jersey,drug,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-30
+IL,city,Brighton (Jersey County part),,0.01,IL-P-brighton--jersey,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Brighton (Jersey County part),,0.0175,IL-P-brighton--jersey,sales,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-30
 IL,city,Brimfield,,0.0,IL-P-brimfield,drug,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Brimfield,,0.01,IL-P-brimfield,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Brimfield,,0.01,IL-P-brimfield,sales,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -3899,6 +3956,9 @@ IL,city,Buffalo,,0.015,IL-P-buffalo,sales,2026-07-01,https://tax.illinois.gov/co
 IL,city,Buffalo Grove,,0.01,IL-P-buffalogrove,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Buffalo Grove,,0.02,IL-P-buffalogrove,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Buffalo Grove,,0.02,IL-P-buffalogrove,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
+IL,city,Buffalo Grove (Cook County part),,0.015,IL-P-buffalogrove--cook,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Buffalo Grove (Cook County part),,0.025,IL-P-buffalogrove--cook,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Buffalo Grove (Cook County part),,0.04,IL-P-buffalogrove--cook,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Bull Valley,,0.01,IL-P-bullvalley,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Bull Valley,,0.02,IL-P-bullvalley,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Bull Valley,,0.0225,IL-P-bullvalley,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
@@ -3929,6 +3989,9 @@ IL,city,Burnt Prairie,,0.01,IL-P-burntprairie,sales,2015-07-01,https://tax.illin
 IL,city,Burr Ridge,,0.01,IL-P-burrridge,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Burr Ridge,,0.01,IL-P-burrridge,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Burr Ridge,,0.0125,IL-P-burrridge,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-08-11
+IL,city,Burr Ridge (Cook County part),,0.015,IL-P-burrridge--cook,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-30
+IL,city,Burr Ridge (Cook County part),,0.015,IL-P-burrridge--cook,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Burr Ridge (Cook County part),,0.0325,IL-P-burrridge--cook,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-30
 IL,city,Bush,,0.0,IL-P-bush,drug,2008-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Bush,,0.0,IL-P-bush,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Bush,,0.01,IL-P-bush,sales,2008-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -4061,6 +4124,15 @@ IL,city,Central City,,0.0175,IL-P-centralcity,sales,2020-07-01,https://tax.illin
 IL,city,Centralia,,0.0,IL-P-centralia,drug,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Centralia,,0.01,IL-P-centralia,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Centralia,,0.0225,IL-P-centralia,sales,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Centralia (Clinton County part),,0.0,IL-P-centralia--clinton,drug,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-30
+IL,city,Centralia (Clinton County part),,0.01,IL-P-centralia--clinton,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Centralia (Clinton County part),,0.01,IL-P-centralia--clinton,sales,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-30
+IL,city,Centralia (Jefferson County part),,0.0,IL-P-centralia--jefferson,drug,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Centralia (Jefferson County part),,0.01,IL-P-centralia--jefferson,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Centralia (Jefferson County part),,0.015,IL-P-centralia--jefferson,sales,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Centralia (Washington County part),,0.0,IL-P-centralia--washington,drug,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Centralia (Washington County part),,0.01,IL-P-centralia--washington,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Centralia (Washington County part),,0.01,IL-P-centralia--washington,sales,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Centreville,,0.0075,IL-P-centreville,drug,2023-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Centreville,,0.0175,IL-P-centreville,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Centreville,,0.021,IL-P-centreville,sales,2023-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -4079,6 +4151,9 @@ IL,city,Chandlerville,,0.02,IL-P-chandlerville,sales,2010-01-01,https://tax.illi
 IL,city,Channahon,,0.0,IL-P-channahon,drug,1994-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Channahon,,0.01,IL-P-channahon,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Channahon,,0.01,IL-P-channahon,sales,1994-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Channahon (Will County part),,0.01,IL-P-channahon--will,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Channahon (Will County part),,0.02,IL-P-channahon--will,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Channahon (Will County part),,0.02,IL-P-channahon--will,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Chapin,,0.0,IL-P-chapin,drug,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Chapin,,0.01,IL-P-chapin,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Chapin,,0.01,IL-P-chapin,sales,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -4094,6 +4169,9 @@ IL,city,Chatsworth,,0.02,IL-P-chatsworth,sales,2021-07-01,https://tax.illinois.g
 IL,city,Chebanse,,0.0,IL-P-chebanse,drug,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Chebanse,,0.01,IL-P-chebanse,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Chebanse,,0.0025,IL-P-chebanse,sales,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Chebanse (Kankakee County part),,0.0,IL-P-chebanse--kankakee,drug,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Chebanse (Kankakee County part),,0.01,IL-P-chebanse--kankakee,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Chebanse (Kankakee County part),,0.0,IL-P-chebanse--kankakee,sales,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Chenoa,,0.0,IL-P-chenoa,drug,2025-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Chenoa,,0.01,IL-P-chenoa,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Chenoa,,0.02,IL-P-chenoa,sales,2025-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
@@ -4112,6 +4190,9 @@ IL,city,Chesterfield,,0.01,IL-P-chesterfield,sales,2016-07-01,https://tax.illino
 IL,city,Chicago,,0.015,IL-P-chicago,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Chicago,,0.015,IL-P-chicago,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Chicago,,0.0425,IL-P-chicago,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-08-11
+IL,city,Chicago (Dupage County part),,0.01,IL-P-chicago--dupage,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Chicago (Dupage County part),,0.01,IL-P-chicago--dupage,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Chicago (Dupage County part),,0.0225,IL-P-chicago--dupage,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Chicago Heights,,0.015,IL-P-chicagoheights,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Chicago Heights,,0.025,IL-P-chicagoheights,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Chicago Heights,,0.04,IL-P-chicagoheights,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-08-11
@@ -4160,9 +4241,15 @@ IL,city,Clifton,,0.0025,IL-P-clifton,sales,2017-07-01,https://tax.illinois.gov/c
 IL,city,Clinton,,0.0,IL-P-clinton,drug,2025-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Clinton,,0.01,IL-P-clinton,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Clinton,,0.01,IL-P-clinton,sales,2025-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Coal City (Will County part),,0.01,IL-P-coalcity--will,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Coal City (Will County part),,0.01,IL-P-coalcity--will,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Coal City (Will County part),,0.01,IL-P-coalcity--will,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Coal Valley,,0.0,IL-P-coalvalley,drug,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Coal Valley,,0.01,IL-P-coalvalley,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Coal Valley,,0.01,IL-P-coalvalley,sales,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
+IL,city,Coal Valley (Henry County part),,0.0,IL-P-coalvalley--henry,drug,2019-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Coal Valley (Henry County part),,0.01,IL-P-coalvalley--henry,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Coal Valley (Henry County part),,0.015,IL-P-coalvalley--henry,sales,2019-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Coalton,,0.0,IL-P-coalton,drug,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Coalton,,0.0,IL-P-coalton,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Coalton,,0.01,IL-P-coalton,sales,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -4187,6 +4274,9 @@ IL,city,Colfax,,0.02,IL-P-colfax,sales,2025-07-01,https://tax.illinois.gov/conte
 IL,city,Collinsville,,0.0025,IL-P-collinsville,drug,2025-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Collinsville,,0.0125,IL-P-collinsville,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Collinsville,,0.021,IL-P-collinsville,sales,2025-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
+IL,city,Collinsville (St. Clair County part),,0.0075,IL-P-collinsville--stclair,drug,2025-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-30
+IL,city,Collinsville (St. Clair County part),,0.0175,IL-P-collinsville--stclair,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Collinsville (St. Clair County part),,0.026,IL-P-collinsville--stclair,sales,2025-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-30
 IL,city,Colona,,0.0,IL-P-colona,drug,2026-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Colona,,0.01,IL-P-colona,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Colona,,0.025,IL-P-colona,sales,2026-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-27
@@ -4283,12 +4373,18 @@ IL,city,Dakota,,0.015,IL-P-dakota,sales,2019-07-01,https://tax.illinois.gov/cont
 IL,city,Dallas City,,0.0,IL-P-dallascity,drug,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Dallas City,,0.01,IL-P-dallascity,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Dallas City,,0.0,IL-P-dallascity,sales,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-07
+IL,city,Dallas City (Henderson County part),,0.0,IL-P-dallascity--henderson,drug,2006-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Dallas City (Henderson County part),,0.01,IL-P-dallascity--henderson,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Dallas City (Henderson County part),,0.01,IL-P-dallascity--henderson,sales,2006-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Dalton City,,0.0,IL-P-daltoncity,drug,2008-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Dalton City,,0.0,IL-P-daltoncity,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Dalton City,,0.005,IL-P-daltoncity,sales,2008-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
 IL,city,Dalzell,,0.0,IL-P-dalzell,drug,2019-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Dalzell,,0.01,IL-P-dalzell,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Dalzell,,0.01,IL-P-dalzell,sales,2019-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Dalzell (La Salle County part),,0.0,IL-P-dalzell--lasalle,drug,1999-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Dalzell (La Salle County part),,0.01,IL-P-dalzell--lasalle,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Dalzell (La Salle County part),,0.0025,IL-P-dalzell--lasalle,sales,1999-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Dana,,0.0,IL-P-dana,drug,1999-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Dana,,0.0,IL-P-dana,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Dana,,0.0025,IL-P-dana,sales,1999-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -4319,15 +4415,24 @@ IL,city,Decatur,,0.03,IL-P-decatur,sales,2017-07-01,https://tax.illinois.gov/con
 IL,city,Deer Creek,,0.0,IL-P-deercreek,drug,2025-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Deer Creek,,0.01,IL-P-deercreek,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Deer Creek,,0.015,IL-P-deercreek,sales,2025-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Deer Creek (Woodford County part),,0.0,IL-P-deercreek--woodford,drug,2025-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Deer Creek (Woodford County part),,0.01,IL-P-deercreek--woodford,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Deer Creek (Woodford County part),,0.03,IL-P-deercreek--woodford,sales,2025-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Deer Grove,,0.0,IL-P-deergrove,drug,2025-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Deer Grove,,0.0,IL-P-deergrove,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Deer Grove,,0.015,IL-P-deergrove,sales,2025-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
 IL,city,Deer Park,,0.01,IL-P-deerpark,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Deer Park,,0.02,IL-P-deerpark,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Deer Park,,0.02,IL-P-deerpark,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
+IL,city,Deer Park (Cook County part),,0.015,IL-P-deerpark--cook,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Deer Park (Cook County part),,0.025,IL-P-deerpark--cook,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Deer Park (Cook County part),,0.04,IL-P-deerpark--cook,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Deerfield,,0.01,IL-P-deerfield,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Deerfield,,0.02,IL-P-deerfield,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Deerfield,,0.02,IL-P-deerfield,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
+IL,city,Deerfield (Cook County part),,0.015,IL-P-deerfield--cook,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Deerfield (Cook County part),,0.025,IL-P-deerfield--cook,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Deerfield (Cook County part),,0.04,IL-P-deerfield--cook,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Dekalb,,0.0,IL-P-dekalb,drug,2008-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Dekalb,,0.01,IL-P-dekalb,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Dekalb,,0.0175,IL-P-dekalb,sales,2008-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -4352,6 +4457,9 @@ IL,city,Detroit,,0.015,IL-P-detroit,sales,2014-07-01,https://tax.illinois.gov/co
 IL,city,Diamond,,0.0,IL-P-diamond,drug,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Diamond,,0.01,IL-P-diamond,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Diamond,,0.0,IL-P-diamond,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-07
+IL,city,Diamond (Will County part),,0.01,IL-P-diamond--will,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Diamond (Will County part),,0.02,IL-P-diamond--will,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Diamond (Will County part),,0.01,IL-P-diamond--will,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Dieterich,,0.0,IL-P-dieterich,drug,2006-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Dieterich,,0.0,IL-P-dieterich,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Dieterich,,0.0025,IL-P-dieterich,sales,2006-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -4409,12 +4517,18 @@ IL,city,Dunlap,,0.01,IL-P-dunlap,sales,2017-07-01,https://tax.illinois.gov/conte
 IL,city,Dupo,,0.0075,IL-P-dupo,drug,2009-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Dupo,,0.0175,IL-P-dupo,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Dupo,,0.011,IL-P-dupo,sales,2009-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
+IL,city,Dupo (Monroe County part),,0.0,IL-P-dupo--monroe,drug,2019-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Dupo (Monroe County part),,0.01,IL-P-dupo--monroe,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Dupo (Monroe County part),,0.0125,IL-P-dupo--monroe,sales,2019-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Durand,,0.0,IL-P-durand,drug,2022-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Durand,,0.01,IL-P-durand,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Durand,,0.025,IL-P-durand,sales,2022-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
 IL,city,Dwight,,0.0,IL-P-dwight,drug,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Dwight,,0.01,IL-P-dwight,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Dwight,,0.02,IL-P-dwight,sales,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
+IL,city,Dwight (Grundy County part),,0.0,IL-P-dwight--grundy,drug,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-30
+IL,city,Dwight (Grundy County part),,0.01,IL-P-dwight--grundy,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Dwight (Grundy County part),,0.01,IL-P-dwight--grundy,sales,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-30
 IL,city,Eagarville,,0.0,IL-P-eagarville,drug,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Eagarville,,0.0,IL-P-eagarville,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Eagarville,,0.01,IL-P-eagarville,sales,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -4433,6 +4547,9 @@ IL,city,East Dubuque,,0.015,IL-P-eastdubuque,sales,2015-07-01,https://tax.illino
 IL,city,East Dundee,,0.01,IL-P-eastdundee,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,East Dundee,,0.02,IL-P-eastdundee,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,East Dundee,,0.03,IL-P-eastdundee,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
+IL,city,East Dundee (Cook County part),,0.015,IL-P-eastdundee--cook,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,East Dundee (Cook County part),,0.025,IL-P-eastdundee--cook,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,East Dundee (Cook County part),,0.05,IL-P-eastdundee--cook,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,East Galesburg,,0.0,IL-P-eastgalesburg,drug,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,East Galesburg,,0.0,IL-P-eastgalesburg,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,East Galesburg,,0.015,IL-P-eastgalesburg,sales,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -4472,6 +4589,9 @@ IL,city,El Dara,,0.015,IL-P-eldara,sales,2014-07-01,https://tax.illinois.gov/con
 IL,city,El Paso,,0.0,IL-P-elpaso,drug,2018-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,El Paso,,0.01,IL-P-elpaso,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,El Paso,,0.02,IL-P-elpaso,sales,2018-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,El Paso (Mclean County part),,0.0,IL-P-elpaso--mclean,drug,2025-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,El Paso (Mclean County part),,0.01,IL-P-elpaso--mclean,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,El Paso (Mclean County part),,0.01,IL-P-elpaso--mclean,sales,2025-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Elburn,,0.01,IL-P-elburn,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Elburn,,0.02,IL-P-elburn,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Elburn,,0.02,IL-P-elburn,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
@@ -4484,6 +4604,9 @@ IL,city,Eldred,,0.01,IL-P-eldred,sales,2015-07-01,https://tax.illinois.gov/conte
 IL,city,Elgin,,0.01,IL-P-elgin,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Elgin,,0.02,IL-P-elgin,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Elgin,,0.025,IL-P-elgin,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
+IL,city,Elgin (Cook County part),,0.015,IL-P-elgin--cook,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Elgin (Cook County part),,0.025,IL-P-elgin--cook,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Elgin (Cook County part),,0.045,IL-P-elgin--cook,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Elizabeth,,0.0,IL-P-elizabeth,drug,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Elizabeth,,0.01,IL-P-elizabeth,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Elizabeth,,0.01,IL-P-elizabeth,sales,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
@@ -4493,6 +4616,9 @@ IL,city,Elizabethtown,,0.02,IL-P-elizabethtown,sales,2016-07-01,https://tax.illi
 IL,city,Elk Grove Village,,0.015,IL-P-elkgrovevillage,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Elk Grove Village,,0.025,IL-P-elkgrovevillage,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Elk Grove Village,,0.04,IL-P-elkgrovevillage,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-08-11
+IL,city,Elk Grove Village (Dupage County part),,0.01,IL-P-elkgrovevillage--dupage,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Elk Grove Village (Dupage County part),,0.02,IL-P-elkgrovevillage--dupage,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Elk Grove Village (Dupage County part),,0.02,IL-P-elkgrovevillage--dupage,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Elkhart,,0.0,IL-P-elkhart,drug,2020-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Elkhart,,0.0,IL-P-elkhart,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Elkhart,,0.02,IL-P-elkhart,sales,2020-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -4511,6 +4637,9 @@ IL,city,Ellsworth,,0.01,IL-P-ellsworth,sales,2025-07-01,https://tax.illinois.gov
 IL,city,Elmhurst,,0.01,IL-P-elmhurst,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Elmhurst,,0.02,IL-P-elmhurst,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Elmhurst,,0.025,IL-P-elmhurst,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
+IL,city,Elmhurst (Cook County part),,0.015,IL-P-elmhurst--cook,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Elmhurst (Cook County part),,0.025,IL-P-elmhurst--cook,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Elmhurst (Cook County part),,0.045,IL-P-elmhurst--cook,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Elmwood,,0.0,IL-P-elmwood,drug,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Elmwood,,0.01,IL-P-elmwood,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Elmwood,,0.01,IL-P-elmwood,sales,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -4568,6 +4697,9 @@ IL,city,Fairfield,,0.015,IL-P-fairfield,sales,2026-07-01,https://tax.illinois.go
 IL,city,Fairmont City,,0.0075,IL-P-fairmontcity,drug,2009-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Fairmont City,,0.0075,IL-P-fairmontcity,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Fairmont City,,0.011,IL-P-fairmontcity,sales,2009-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
+IL,city,Fairmont City (Madison County part),,0.0025,IL-P-fairmontcity--madison,drug,2009-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-30
+IL,city,Fairmont City (Madison County part),,0.0025,IL-P-fairmontcity--madison,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Fairmont City (Madison County part),,0.006,IL-P-fairmontcity--madison,sales,2009-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-30
 IL,city,Fairmount,,0.0,IL-P-fairmount,drug,1999-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Fairmount,,0.0,IL-P-fairmount,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Fairmount,,0.0025,IL-P-fairmount,sales,1999-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -4580,6 +4712,9 @@ IL,city,Fairview Heights,,0.021,IL-P-fairviewheights,sales,2012-01-01,https://ta
 IL,city,Farina,,0.0,IL-P-farina,drug,2019-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Farina,,0.01,IL-P-farina,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Farina,,0.01,IL-P-farina,sales,2019-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Farina (Marion County part),,0.0,IL-P-farina--marion,drug,2020-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Farina (Marion County part),,0.01,IL-P-farina--marion,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Farina (Marion County part),,0.0125,IL-P-farina--marion,sales,2020-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Farmer City,,0.0,IL-P-farmercity,drug,2025-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Farmer City,,0.01,IL-P-farmercity,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Farmer City,,0.01,IL-P-farmercity,sales,2025-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
@@ -4589,6 +4724,9 @@ IL,city,Farmersville,,0.02,IL-P-farmersville,sales,2017-07-01,https://tax.illino
 IL,city,Farmington,,0.0,IL-P-farmington,drug,2014-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Farmington,,0.0,IL-P-farmington,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Farmington,,0.015,IL-P-farmington,sales,2014-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Farmington (Peoria County part),,0.0,IL-P-farmington--peoria,drug,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Farmington (Peoria County part),,0.0,IL-P-farmington--peoria,food,2002-03-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Farmington (Peoria County part),,0.01,IL-P-farmington--peoria,sales,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Fayetteville,,0.0,IL-P-fayetteville,drug,2009-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Fayetteville,,0.0,IL-P-fayetteville,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Fayetteville,,0.0035,IL-P-fayetteville,sales,2009-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -4652,12 +4790,21 @@ IL,city,Forsyth,,0.025,IL-P-forsyth,sales,2017-07-01,https://tax.illinois.gov/co
 IL,city,Fox Lake,,0.01,IL-P-foxlake,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Fox Lake,,0.01,IL-P-foxlake,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Fox Lake,,0.015,IL-P-foxlake,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
+IL,city,Fox Lake (Mchenry County part),,0.01,IL-P-foxlake--mchenry,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Fox Lake (Mchenry County part),,0.01,IL-P-foxlake--mchenry,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Fox Lake (Mchenry County part),,0.0175,IL-P-foxlake--mchenry,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Fox River Grove,,0.01,IL-P-foxrivergrove,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Fox River Grove,,0.02,IL-P-foxrivergrove,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Fox River Grove,,0.0225,IL-P-foxrivergrove,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
+IL,city,Fox River Grove (Lake County part),,0.01,IL-P-foxrivergrove--lake,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Fox River Grove (Lake County part),,0.02,IL-P-foxrivergrove--lake,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Fox River Grove (Lake County part),,0.02,IL-P-foxrivergrove--lake,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Frankfort,,0.01,IL-P-frankfort,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Frankfort,,0.02,IL-P-frankfort,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Frankfort,,0.02,IL-P-frankfort,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
+IL,city,Frankfort (Cook County part),,0.015,IL-P-frankfort--cook,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Frankfort (Cook County part),,0.025,IL-P-frankfort--cook,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Frankfort (Cook County part),,0.04,IL-P-frankfort--cook,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Franklin,,0.0,IL-P-franklin,drug,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Franklin,,0.01,IL-P-franklin,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Franklin,,0.01,IL-P-franklin,sales,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -4790,6 +4937,9 @@ IL,city,Good Hope,,0.0175,IL-P-goodhope,sales,2017-07-01,https://tax.illinois.go
 IL,city,Goodfield,,0.0,IL-P-goodfield,drug,2018-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Goodfield,,0.01,IL-P-goodfield,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Goodfield,,0.02,IL-P-goodfield,sales,2018-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Goodfield (Tazewell County part),,0.0,IL-P-goodfield--tazewell,drug,2001-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Goodfield (Tazewell County part),,0.01,IL-P-goodfield--tazewell,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Goodfield (Tazewell County part),,0.005,IL-P-goodfield--tazewell,sales,2001-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Goreville,,0.0,IL-P-goreville,drug,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Goreville,,0.0,IL-P-goreville,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Goreville,,0.015,IL-P-goreville,sales,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -4871,6 +5021,9 @@ IL,city,Hammond,,0.01,IL-P-hammond,sales,2015-07-01,https://tax.illinois.gov/con
 IL,city,Hampshire,,0.01,IL-P-hampshire,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Hampshire,,0.02,IL-P-hampshire,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Hampshire,,0.02,IL-P-hampshire,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
+IL,city,Hampshire (Mchenry County part),,0.01,IL-P-hampshire--mchenry,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Hampshire (Mchenry County part),,0.02,IL-P-hampshire--mchenry,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Hampshire (Mchenry County part),,0.0225,IL-P-hampshire--mchenry,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Hampton,,0.0,IL-P-hampton,drug,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Hampton,,0.0,IL-P-hampton,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Hampton,,0.015,IL-P-hampton,sales,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -4886,6 +5039,9 @@ IL,city,Hanover,,0.01,IL-P-hanover,sales,2015-07-01,https://tax.illinois.gov/con
 IL,city,Hanover Park,,0.01,IL-P-hanoverpark,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Hanover Park,,0.02,IL-P-hanoverpark,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Hanover Park,,0.02,IL-P-hanoverpark,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
+IL,city,Hanover Park (Cook County part),,0.015,IL-P-hanoverpark--cook,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Hanover Park (Cook County part),,0.025,IL-P-hanoverpark--cook,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Hanover Park (Cook County part),,0.04,IL-P-hanoverpark--cook,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Hardin,,0.0,IL-P-hardin,drug,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Hardin,,0.01,IL-P-hardin,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Hardin,,0.0175,IL-P-hardin,sales,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
@@ -4931,6 +5087,9 @@ IL,city,Hebron,,0.0125,IL-P-hebron,sales,2026-08-01,https://tax.illinois.gov/con
 IL,city,Hecker,,0.0,IL-P-hecker,drug,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Hecker,,0.01,IL-P-hecker,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Hecker,,0.0125,IL-P-hecker,sales,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Hecker (St. Clair County part),,0.0,IL-P-hecker--stclair,drug,2011-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Hecker (St. Clair County part),,0.01,IL-P-hecker--stclair,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Hecker (St. Clair County part),,0.0035,IL-P-hecker--stclair,sales,2011-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Henderson,,0.0,IL-P-henderson,drug,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Henderson,,0.0,IL-P-henderson,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Henderson,,0.015,IL-P-henderson,sales,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -4994,6 +5153,9 @@ IL,city,Hindsboro,,0.01,IL-P-hindsboro,sales,2014-01-01,https://tax.illinois.gov
 IL,city,Hinsdale,,0.01,IL-P-hinsdale,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Hinsdale,,0.02,IL-P-hinsdale,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Hinsdale,,0.02,IL-P-hinsdale,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
+IL,city,Hinsdale (Cook County part),,0.015,IL-P-hinsdale--cook,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Hinsdale (Cook County part),,0.025,IL-P-hinsdale--cook,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Hinsdale (Cook County part),,0.04,IL-P-hinsdale--cook,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Hodgkins,,0.015,IL-P-hodgkins,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Hodgkins,,0.025,IL-P-hodgkins,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Hodgkins,,0.04,IL-P-hodgkins,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-08-11
@@ -5015,6 +5177,9 @@ IL,city,Homer,,0.0125,IL-P-homer,sales,2010-01-01,https://tax.illinois.gov/conte
 IL,city,Homer Glen,,0.01,IL-P-homerglen,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Homer Glen,,0.02,IL-P-homerglen,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Homer Glen,,0.02,IL-P-homerglen,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
+IL,city,Homer Glen (Cook County part),,0.015,IL-P-homerglen--cook,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Homer Glen (Cook County part),,0.025,IL-P-homerglen--cook,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Homer Glen (Cook County part),,0.04,IL-P-homerglen--cook,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Hometown,,0.015,IL-P-hometown,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Hometown,,0.015,IL-P-hometown,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Hometown,,0.03,IL-P-hometown,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-08-11
@@ -5051,6 +5216,9 @@ IL,city,Hume,,0.02,IL-P-hume,sales,2020-07-01,https://tax.illinois.gov/content/d
 IL,city,Huntley,,0.01,IL-P-huntley,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Huntley,,0.02,IL-P-huntley,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Huntley,,0.0225,IL-P-huntley,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
+IL,city,Huntley (Kane County part),,0.01,IL-P-huntley--kane,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Huntley (Kane County part),,0.02,IL-P-huntley--kane,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Huntley (Kane County part),,0.02,IL-P-huntley--kane,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Hurst,,0.0,IL-P-hurst,drug,2010-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Hurst,,0.0,IL-P-hurst,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Hurst,,0.02,IL-P-hurst,sales,2010-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -5090,6 +5258,9 @@ IL,city,Irving,,0.01,IL-P-irving,sales,2017-07-01,https://tax.illinois.gov/conte
 IL,city,Island Lake,,0.01,IL-P-islandlake,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Island Lake,,0.02,IL-P-islandlake,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Island Lake,,0.0125,IL-P-islandlake,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
+IL,city,Island Lake (Lake County part),,0.01,IL-P-islandlake--lake,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Island Lake (Lake County part),,0.02,IL-P-islandlake--lake,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Island Lake (Lake County part),,0.01,IL-P-islandlake--lake,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Itasca,,0.01,IL-P-itasca,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Itasca,,0.02,IL-P-itasca,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Itasca,,0.02,IL-P-itasca,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
@@ -5099,6 +5270,9 @@ IL,city,Iuka,,0.0125,IL-P-iuka,sales,2020-07-01,https://tax.illinois.gov/content
 IL,city,Ivesdale,,0.0,IL-P-ivesdale,drug,2010-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Ivesdale,,0.0,IL-P-ivesdale,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Ivesdale,,0.0125,IL-P-ivesdale,sales,2010-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Ivesdale (Piatt County part),,0.0,IL-P-ivesdale--piatt,drug,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Ivesdale (Piatt County part),,0.0,IL-P-ivesdale--piatt,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Ivesdale (Piatt County part),,0.01,IL-P-ivesdale--piatt,sales,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Jacksonville,,0.0,IL-P-jacksonville,drug,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Jacksonville,,0.01,IL-P-jacksonville,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Jacksonville,,0.0175,IL-P-jacksonville,sales,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -5129,6 +5303,9 @@ IL,city,Johnston City,,0.025,IL-P-johnstoncity,sales,2012-01-01,https://tax.illi
 IL,city,Joliet,,0.01,IL-P-joliet,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Joliet,,0.02,IL-P-joliet,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Joliet,,0.0275,IL-P-joliet,sales,2012-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Joliet (Kendall County part),,0.0,IL-P-joliet--kendall,drug,2012-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Joliet (Kendall County part),,0.01,IL-P-joliet--kendall,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Joliet (Kendall County part),,0.0275,IL-P-joliet--kendall,sales,2012-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Jonesboro,,0.0,IL-P-jonesboro,drug,2019-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Jonesboro,,0.01,IL-P-jonesboro,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Jonesboro,,0.0225,IL-P-jonesboro,sales,2019-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -5195,6 +5372,9 @@ IL,city,Kewanee,,0.025,IL-P-kewanee,sales,2026-01-01,https://tax.illinois.gov/co
 IL,city,Keyesport,,0.0,IL-P-keyesport,drug,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Keyesport,,0.0,IL-P-keyesport,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Keyesport,,0.015,IL-P-keyesport,sales,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Keyesport (Clinton County part),,0.0,IL-P-keyesport--clinton,drug,2010-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Keyesport (Clinton County part),,0.0,IL-P-keyesport--clinton,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Keyesport (Clinton County part),,0.005,IL-P-keyesport--clinton,sales,2010-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Kilbourne,,0.0,IL-P-kilbourne,drug,2014-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Kilbourne,,0.0,IL-P-kilbourne,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Kilbourne,,0.01,IL-P-kilbourne,sales,2014-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -5267,6 +5447,12 @@ IL,city,Lake Zurich,,0.02,IL-P-lakezurich,sales,2026-08-01,https://tax.illinois.
 IL,city,Lakemoor,,0.01,IL-P-lakemoor,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Lakemoor,,0.02,IL-P-lakemoor,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Lakemoor,,0.0225,IL-P-lakemoor,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
+IL,city,Lakemoor (Lake County part),,0.01,IL-P-lakemoor--lake,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Lakemoor (Lake County part),,0.02,IL-P-lakemoor--lake,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Lakemoor (Lake County part),,0.02,IL-P-lakemoor--lake,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Lakewood,,0.01,IL-P-lakewood,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Lakewood,,0.01,IL-P-lakewood,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Lakewood,,0.0225,IL-P-lakewood,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Lamoille,,0.0,IL-P-lamoille,drug,2019-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Lamoille,,0.0,IL-P-lamoille,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Lamoille,,0.01,IL-P-lamoille,sales,2019-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -5282,9 +5468,6 @@ IL,city,Latham,,0.02,IL-P-latham,sales,2020-07-01,https://tax.illinois.gov/conte
 IL,city,Lawrenceville,,0.0,IL-P-lawrenceville,drug,2010-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Lawrenceville,,0.01,IL-P-lawrenceville,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Lawrenceville,,0.01,IL-P-lawrenceville,sales,2010-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
-IL,city,Le Roy,,0.0,IL-P-leroy,drug,2025-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
-IL,city,Le Roy,,0.01,IL-P-leroy,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
-IL,city,Le Roy,,0.02,IL-P-leroy,sales,2025-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
 IL,city,Leaf River,,0.0,IL-P-leafriver,drug,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Leaf River,,0.01,IL-P-leafriver,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Leaf River,,0.0,IL-P-leafriver,sales,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-07
@@ -5303,6 +5486,12 @@ IL,city,Leland Grove,,0.025,IL-P-lelandgrove,sales,2026-07-01,https://tax.illino
 IL,city,Lemont,,0.015,IL-P-lemont,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Lemont,,0.025,IL-P-lemont,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Lemont,,0.04,IL-P-lemont,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-08-11
+IL,city,Lemont (Dupage County part),,0.01,IL-P-lemont--dupage,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Lemont (Dupage County part),,0.02,IL-P-lemont--dupage,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Lemont (Dupage County part),,0.02,IL-P-lemont--dupage,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Lemont (Will County part),,0.01,IL-P-lemont--will,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Lemont (Will County part),,0.02,IL-P-lemont--will,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Lemont (Will County part),,0.02,IL-P-lemont--will,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Lena,,0.0,IL-P-lena,drug,2023-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Lena,,0.01,IL-P-lena,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Lena,,0.015,IL-P-lena,sales,2023-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -5315,6 +5504,9 @@ IL,city,Leonore,,0.0025,IL-P-leonore,sales,1999-01-01,https://tax.illinois.gov/c
 IL,city,Lerna,,0.0,IL-P-lerna,drug,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Lerna,,0.0,IL-P-lerna,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Lerna,,0.01,IL-P-lerna,sales,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Leroy,,0.0,IL-P-leroy,drug,2025-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
+IL,city,Leroy,,0.01,IL-P-leroy,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
+IL,city,Leroy,,0.02,IL-P-leroy,sales,2025-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
 IL,city,Lewistown,,0.0,IL-P-lewistown,drug,2014-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Lewistown,,0.01,IL-P-lewistown,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Lewistown,,0.015,IL-P-lewistown,sales,2014-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -5432,6 +5624,9 @@ IL,city,Lyons,,0.04,IL-P-lyons,sales,2026-08-01,https://tax.illinois.gov/content
 IL,city,Macedonia,,0.0,IL-P-macedonia,drug,2020-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Macedonia,,0.0,IL-P-macedonia,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Macedonia,,0.02,IL-P-macedonia,sales,2020-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Macedonia (Franklin County part),,0.0,IL-P-macedonia--franklin,drug,2026-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Macedonia (Franklin County part),,0.0,IL-P-macedonia--franklin,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Macedonia (Franklin County part),,0.01,IL-P-macedonia--franklin,sales,2026-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Machesney Park,,0.0,IL-P-machesneypark,drug,2020-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Machesney Park,,0.01,IL-P-machesneypark,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Machesney Park,,0.025,IL-P-machesneypark,sales,2020-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
@@ -5447,6 +5642,9 @@ IL,city,Macon,,0.015,IL-P-macon,sales,2017-07-01,https://tax.illinois.gov/conten
 IL,city,Madison,,0.0025,IL-P-madison,drug,2009-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Madison,,0.0025,IL-P-madison,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Madison,,0.006,IL-P-madison,sales,2009-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
+IL,city,Madison (St. Clair County part),,0.0075,IL-P-madison--stclair,drug,2009-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-30
+IL,city,Madison (St. Clair County part),,0.0075,IL-P-madison--stclair,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Madison (St. Clair County part),,0.011,IL-P-madison--stclair,sales,2009-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-30
 IL,city,Maeystown,,0.0,IL-P-maeystown,drug,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Maeystown,,0.0,IL-P-maeystown,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Maeystown,,0.0125,IL-P-maeystown,sales,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -5486,6 +5684,9 @@ IL,city,Manteno,,0.0,IL-P-manteno,sales,1990-01-01,https://tax.illinois.gov/cont
 IL,city,Maple Park,,0.0,IL-P-maplepark,drug,2018-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Maple Park,,0.0,IL-P-maplepark,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Maple Park,,0.01,IL-P-maplepark,sales,2018-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Maple Park (Kane County part),,0.01,IL-P-maplepark--kane,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Maple Park (Kane County part),,0.01,IL-P-maplepark--kane,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Maple Park (Kane County part),,0.02,IL-P-maplepark--kane,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Mapleton,,0.0,IL-P-mapleton,drug,2025-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Mapleton,,0.01,IL-P-mapleton,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Mapleton,,0.02,IL-P-mapleton,sales,2025-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -5585,6 +5786,9 @@ IL,city,Media,,0.01,IL-P-media,sales,2006-01-01,https://tax.illinois.gov/content
 IL,city,Medora,,0.0,IL-P-medora,drug,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Medora,,0.01,IL-P-medora,food,2026-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Medora,,0.01,IL-P-medora,sales,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Medora (Jersey County part),,0.0,IL-P-medora--jersey,drug,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Medora (Jersey County part),,0.01,IL-P-medora--jersey,food,2026-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Medora (Jersey County part),,0.0175,IL-P-medora--jersey,sales,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Melrose Park,,0.015,IL-P-melrosepark,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Melrose Park,,0.025,IL-P-melrosepark,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Melrose Park,,0.045,IL-P-melrosepark,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-08-11
@@ -5636,6 +5840,9 @@ IL,city,Mill Creek,,0.0225,IL-P-millcreek,sales,2019-07-01,https://tax.illinois.
 IL,city,Mill Shoals,,0.0,IL-P-millshoals,drug,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Mill Shoals,,0.0,IL-P-millshoals,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Mill Shoals,,0.01,IL-P-millshoals,sales,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Mill Shoals (Wayne County part),,0.0,IL-P-millshoals--wayne,drug,2006-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Mill Shoals (Wayne County part),,0.0,IL-P-millshoals--wayne,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Mill Shoals (Wayne County part),,0.0075,IL-P-millshoals--wayne,sales,2006-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Millbrook,,0.0,IL-P-millbrook,drug,2007-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Millbrook,,0.0,IL-P-millbrook,food,2002-11-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Millbrook,,0.01,IL-P-millbrook,sales,2007-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -5645,6 +5852,9 @@ IL,city,Milledgeville,,0.0025,IL-P-milledgeville,sales,2000-01-01,https://tax.il
 IL,city,Millington,,0.0,IL-P-millington,drug,1999-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Millington,,0.0,IL-P-millington,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Millington,,0.0025,IL-P-millington,sales,1999-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Millington (Kendall County part),,0.0,IL-P-millington--kendall,drug,2007-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Millington (Kendall County part),,0.0,IL-P-millington--kendall,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Millington (Kendall County part),,0.01,IL-P-millington--kendall,sales,2007-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Millstadt,,0.0,IL-P-millstadt,drug,2009-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Millstadt,,0.01,IL-P-millstadt,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Millstadt,,0.0035,IL-P-millstadt,sales,2009-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
@@ -5663,6 +5873,12 @@ IL,city,Minonk,,0.02,IL-P-minonk,sales,2018-07-01,https://tax.illinois.gov/conte
 IL,city,Minooka,,0.0,IL-P-minooka,drug,2025-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Minooka,,0.01,IL-P-minooka,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Minooka,,0.01,IL-P-minooka,sales,2025-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Minooka (Kendall County part),,0.0,IL-P-minooka--kendall,drug,2025-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Minooka (Kendall County part),,0.01,IL-P-minooka--kendall,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Minooka (Kendall County part),,0.02,IL-P-minooka--kendall,sales,2025-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Minooka (Will County part),,0.01,IL-P-minooka--will,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Minooka (Will County part),,0.02,IL-P-minooka--will,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Minooka (Will County part),,0.02,IL-P-minooka--will,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Modesto,,0.0,IL-P-modesto,drug,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Modesto,,0.0,IL-P-modesto,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Modesto,,0.01,IL-P-modesto,sales,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -5687,12 +5903,18 @@ IL,city,Monroe Center,,0.01,IL-P-monroecenter,sales,2016-07-01,https://tax.illin
 IL,city,Montgomery,,0.01,IL-P-montgomery,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Montgomery,,0.02,IL-P-montgomery,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Montgomery,,0.02,IL-P-montgomery,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
+IL,city,Montgomery (Kendall County part),,0.0,IL-P-montgomery--kendall,drug,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Montgomery (Kendall County part),,0.01,IL-P-montgomery--kendall,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Montgomery (Kendall County part),,0.02,IL-P-montgomery--kendall,sales,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Monticello,,0.0,IL-P-monticello,drug,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Monticello,,0.0,IL-P-monticello,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Monticello,,0.01,IL-P-monticello,sales,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
 IL,city,Montrose,,0.0,IL-P-montrose,drug,2006-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Montrose,,0.0,IL-P-montrose,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Montrose,,0.0025,IL-P-montrose,sales,2006-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
+IL,city,Montrose (Cumberland County part),,0.0,IL-P-montrose--cumberland,drug,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Montrose (Cumberland County part),,0.0,IL-P-montrose--cumberland,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Montrose (Cumberland County part),,0.01,IL-P-montrose--cumberland,sales,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Morris,,0.0,IL-P-morris,drug,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Morris,,0.01,IL-P-morris,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Morris,,0.0,IL-P-morris,sales,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-07
@@ -5807,6 +6029,9 @@ IL,city,New Athens,,0.0085,IL-P-newathens,sales,2025-07-01,https://tax.illinois.
 IL,city,New Baden,,0.0075,IL-P-newbaden,drug,2015-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,New Baden,,0.0175,IL-P-newbaden,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,New Baden,,0.016,IL-P-newbaden,sales,2015-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
+IL,city,New Baden (Clinton County part),,0.0,IL-P-newbaden--clinton,drug,2015-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-30
+IL,city,New Baden (Clinton County part),,0.01,IL-P-newbaden--clinton,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,New Baden (Clinton County part),,0.005,IL-P-newbaden--clinton,sales,2015-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-30
 IL,city,New Bedford,,0.0,IL-P-newbedford,drug,2019-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,New Bedford,,0.0,IL-P-newbedford,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,New Bedford,,0.01,IL-P-newbedford,sales,2019-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -5915,12 +6140,15 @@ IL,city,Northlake,,0.04,IL-P-northlake,sales,2026-08-01,https://tax.illinois.gov
 IL,city,Norwood,,0.0,IL-P-norwood,drug,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Norwood,,0.0,IL-P-norwood,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Norwood,,0.01,IL-P-norwood,sales,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
-IL,city,O Fallon,,0.0075,IL-P-ofallon,drug,2022-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
-IL,city,O Fallon,,0.0175,IL-P-ofallon,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
-IL,city,O Fallon,,0.021,IL-P-ofallon,sales,2022-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
+IL,city,O'Fallon,,0.0075,IL-P-ofallon,drug,2022-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
+IL,city,O'Fallon,,0.0175,IL-P-ofallon,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
+IL,city,O'Fallon,,0.021,IL-P-ofallon,sales,2022-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
 IL,city,Oak Brook,,0.01,IL-P-oakbrook,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Oak Brook,,0.02,IL-P-oakbrook,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Oak Brook,,0.015,IL-P-oakbrook,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
+IL,city,Oak Brook (Cook County part),,0.015,IL-P-oakbrook--cook,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Oak Brook (Cook County part),,0.025,IL-P-oakbrook--cook,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Oak Brook (Cook County part),,0.035,IL-P-oakbrook--cook,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Oak Forest,,0.015,IL-P-oakforest,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Oak Forest,,0.025,IL-P-oakforest,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Oak Forest,,0.04,IL-P-oakforest,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-08-11
@@ -6026,9 +6254,15 @@ IL,city,Orland Hills,,0.04,IL-P-orlandhills,sales,2026-08-01,https://tax.illinoi
 IL,city,Orland Park,,0.015,IL-P-orlandpark,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Orland Park,,0.025,IL-P-orlandpark,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Orland Park,,0.0425,IL-P-orlandpark,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-08-11
+IL,city,Orland Park (Will County part),,0.01,IL-P-orlandpark--will,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Orland Park (Will County part),,0.02,IL-P-orlandpark--will,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Orland Park (Will County part),,0.0225,IL-P-orlandpark--will,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Oswego,,0.0,IL-P-oswego,drug,2016-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Oswego,,0.01,IL-P-oswego,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Oswego,,0.0225,IL-P-oswego,sales,2016-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Oswego (Will County part),,0.01,IL-P-oswego--will,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Oswego (Will County part),,0.02,IL-P-oswego--will,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Oswego (Will County part),,0.0225,IL-P-oswego--will,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Ottawa,,0.0,IL-P-ottawa,drug,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Ottawa,,0.0,IL-P-ottawa,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Ottawa,,0.0125,IL-P-ottawa,sales,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -6080,6 +6314,9 @@ IL,city,Park City,,0.02,IL-P-parkcity,sales,2026-08-01,https://tax.illinois.gov/
 IL,city,Park Forest,,0.015,IL-P-parkforest,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Park Forest,,0.025,IL-P-parkforest,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Park Forest,,0.04,IL-P-parkforest,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-08-11
+IL,city,Park Forest (Will County part),,0.01,IL-P-parkforest--will,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Park Forest (Will County part),,0.02,IL-P-parkforest--will,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Park Forest (Will County part),,0.02,IL-P-parkforest--will,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Park Ridge,,0.015,IL-P-parkridge,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Park Ridge,,0.025,IL-P-parkridge,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Park Ridge,,0.04,IL-P-parkridge,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-08-11
@@ -6110,12 +6347,18 @@ IL,city,Pecatonica,,0.015,IL-P-pecatonica,sales,2020-07-01,https://tax.illinois.
 IL,city,Pekin,,0.0,IL-P-pekin,drug,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Pekin,,0.01,IL-P-pekin,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Pekin,,0.0225,IL-P-pekin,sales,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
+IL,city,Pekin (Peoria County part),,0.0,IL-P-pekin--peoria,drug,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Pekin (Peoria County part),,0.01,IL-P-pekin--peoria,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Pekin (Peoria County part),,0.0275,IL-P-pekin--peoria,sales,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Peoria,,0.0,IL-P-peoria,drug,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Peoria,,0.01,IL-P-peoria,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Peoria,,0.0275,IL-P-peoria,sales,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
 IL,city,Peoria Heights,,0.0,IL-P-peoriaheights,drug,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Peoria Heights,,0.0,IL-P-peoriaheights,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Peoria Heights,,0.025,IL-P-peoriaheights,sales,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
+IL,city,Peoria Heights (Tazewell County part),,0.0,IL-P-peoriaheights--tazewell,drug,2012-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Peoria Heights (Tazewell County part),,0.0,IL-P-peoriaheights--tazewell,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Peoria Heights (Tazewell County part),,0.02,IL-P-peoriaheights--tazewell,sales,2012-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Peotone,,0.01,IL-P-peotone,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Peotone,,0.02,IL-P-peotone,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Peotone,,0.01,IL-P-peotone,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
@@ -6146,6 +6389,9 @@ IL,city,Phoenix,,0.04,IL-P-phoenix,sales,2026-08-01,https://tax.illinois.gov/con
 IL,city,Pierron,,0.0,IL-P-pierron,drug,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Pierron,,0.0,IL-P-pierron,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Pierron,,0.01,IL-P-pierron,sales,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Pierron (Madison County part),,0.0025,IL-P-pierron--madison,drug,2009-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Pierron (Madison County part),,0.0025,IL-P-pierron--madison,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Pierron (Madison County part),,0.006,IL-P-pierron--madison,sales,2009-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Pinckneyville,,0.0,IL-P-pinckneyville,drug,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Pinckneyville,,0.01,IL-P-pinckneyville,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Pinckneyville,,0.015,IL-P-pinckneyville,sales,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
@@ -6161,6 +6407,9 @@ IL,city,Pittsfield,,0.015,IL-P-pittsfield,sales,2014-07-01,https://tax.illinois.
 IL,city,Plainfield,,0.01,IL-P-plainfield,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Plainfield,,0.02,IL-P-plainfield,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Plainfield,,0.025,IL-P-plainfield,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
+IL,city,Plainfield (Kendall County part),,0.0,IL-P-plainfield--kendall,drug,2012-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Plainfield (Kendall County part),,0.01,IL-P-plainfield--kendall,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Plainfield (Kendall County part),,0.025,IL-P-plainfield--kendall,sales,2012-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Plainville,,0.0,IL-P-plainville,drug,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Plainville,,0.0,IL-P-plainville,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Plainville,,0.0025,IL-P-plainville,sales,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -6179,6 +6428,9 @@ IL,city,Pleasant Plains,,0.025,IL-P-pleasantplains,sales,2026-07-01,https://tax.
 IL,city,Plymouth,,0.0,IL-P-plymouth,drug,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Plymouth,,0.01,IL-P-plymouth,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Plymouth,,0.0,IL-P-plymouth,sales,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-07
+IL,city,Plymouth (Mcdonough County part),,0.0,IL-P-plymouth--mcdonough,drug,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Plymouth (Mcdonough County part),,0.01,IL-P-plymouth--mcdonough,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Plymouth (Mcdonough County part),,0.0175,IL-P-plymouth--mcdonough,sales,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Pocahontas,,0.0,IL-P-pocahontas,drug,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Pocahontas,,0.0,IL-P-pocahontas,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Pocahontas,,0.01,IL-P-pocahontas,sales,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
@@ -6197,6 +6449,9 @@ IL,city,Poplar Grove,,0.015,IL-P-poplargrove,sales,2014-01-01,https://tax.illino
 IL,city,Port Barrington,,0.01,IL-P-portbarrington,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Port Barrington,,0.02,IL-P-portbarrington,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Port Barrington,,0.01,IL-P-portbarrington,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
+IL,city,Port Barrington (Mchenry County part),,0.01,IL-P-portbarrington--mchenry,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Port Barrington (Mchenry County part),,0.02,IL-P-portbarrington--mchenry,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Port Barrington (Mchenry County part),,0.0125,IL-P-portbarrington--mchenry,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Port Byron,,0.0,IL-P-portbyron,drug,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Port Byron,,0.0,IL-P-portbyron,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Port Byron,,0.01,IL-P-portbyron,sales,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -6260,6 +6515,9 @@ IL,city,Raymond,,0.01,IL-P-raymond,sales,2017-07-01,https://tax.illinois.gov/con
 IL,city,Red Bud,,0.0,IL-P-redbud,drug,2014-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Red Bud,,0.01,IL-P-redbud,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Red Bud,,0.01,IL-P-redbud,sales,2014-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Reddick (Livingston County part),,0.0,IL-P-reddick--livingston,drug,2014-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Reddick (Livingston County part),,0.0,IL-P-reddick--livingston,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Reddick (Livingston County part),,0.01,IL-P-reddick--livingston,sales,2014-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Redmon,,0.0,IL-P-redmon,drug,2020-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Redmon,,0.0,IL-P-redmon,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Redmon,,0.02,IL-P-redmon,sales,2020-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -6326,6 +6584,9 @@ IL,city,Robinson,,0.0,IL-P-robinson,sales,1990-01-01,https://tax.illinois.gov/co
 IL,city,Rochelle,,0.0,IL-P-rochelle,drug,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Rochelle,,0.0,IL-P-rochelle,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Rochelle,,0.01,IL-P-rochelle,sales,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Rochelle (Lee County part),,0.0,IL-P-rochelle--lee,drug,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Rochelle (Lee County part),,0.0,IL-P-rochelle--lee,food,2006-03-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Rochelle (Lee County part),,0.025,IL-P-rochelle--lee,sales,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Rochester,,0.0,IL-P-rochester,drug,2026-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Rochester,,0.0,IL-P-rochester,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Rochester,,0.015,IL-P-rochester,sales,2026-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-27
@@ -6347,6 +6608,9 @@ IL,city,Rockdale,,0.02,IL-P-rockdale,sales,2026-08-01,https://tax.illinois.gov/c
 IL,city,Rockford,,0.0,IL-P-rockford,drug,2020-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Rockford,,0.01,IL-P-rockford,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Rockford,,0.025,IL-P-rockford,sales,2020-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Rockford (Ogle County part),,0.0,IL-P-rockford--ogle,drug,2012-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Rockford (Ogle County part),,0.01,IL-P-rockford--ogle,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Rockford (Ogle County part),,0.01,IL-P-rockford--ogle,sales,2012-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Rockton,,0.0,IL-P-rockton,drug,2020-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Rockton,,0.01,IL-P-rockton,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Rockton,,0.025,IL-P-rockton,sales,2020-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -6371,6 +6635,9 @@ IL,city,Rose Hill,,0.01,IL-P-rosehill,sales,2019-07-01,https://tax.illinois.gov/
 IL,city,Roselle,,0.01,IL-P-roselle,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Roselle,,0.02,IL-P-roselle,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Roselle,,0.025,IL-P-roselle,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
+IL,city,Roselle (Cook County part),,0.015,IL-P-roselle--cook,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Roselle (Cook County part),,0.025,IL-P-roselle--cook,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Roselle (Cook County part),,0.045,IL-P-roselle--cook,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Rosemont,,0.015,IL-P-rosemont,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Rosemont,,0.015,IL-P-rosemont,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Rosemont,,0.0425,IL-P-rosemont,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-08-11
@@ -6470,12 +6737,18 @@ IL,city,Salem,,0.0225,IL-P-salem,sales,2020-07-01,https://tax.illinois.gov/conte
 IL,city,San Jose,,0.0,IL-P-sanjose,drug,2014-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,San Jose,,0.01,IL-P-sanjose,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,San Jose,,0.01,IL-P-sanjose,sales,2014-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,San Jose (Logan County part),,0.0,IL-P-sanjose--logan,drug,2020-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,San Jose (Logan County part),,0.01,IL-P-sanjose--logan,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,San Jose (Logan County part),,0.02,IL-P-sanjose--logan,sales,2020-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Sandoval,,0.0,IL-P-sandoval,drug,2020-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Sandoval,,0.01,IL-P-sandoval,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Sandoval,,0.0125,IL-P-sandoval,sales,2020-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
 IL,city,Sandwich,,0.0,IL-P-sandwich,drug,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Sandwich,,0.01,IL-P-sandwich,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Sandwich,,0.01,IL-P-sandwich,sales,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Sandwich (Kendall County part),,0.0,IL-P-sandwich--kendall,drug,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Sandwich (Kendall County part),,0.01,IL-P-sandwich--kendall,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Sandwich (Kendall County part),,0.02,IL-P-sandwich--kendall,sales,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Sauget,,0.0075,IL-P-sauget,drug,2009-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Sauget,,0.0075,IL-P-sauget,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Sauget,,0.0135,IL-P-sauget,sales,2009-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -6503,6 +6776,9 @@ IL,city,Scales Mound,,0.01,IL-P-scalesmound,sales,2015-07-01,https://tax.illinoi
 IL,city,Schaumburg,,0.015,IL-P-schaumburg,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Schaumburg,,0.025,IL-P-schaumburg,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Schaumburg,,0.04,IL-P-schaumburg,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-08-11
+IL,city,Schaumburg (Dupage County part),,0.01,IL-P-schaumburg--dupage,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Schaumburg (Dupage County part),,0.02,IL-P-schaumburg--dupage,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Schaumburg (Dupage County part),,0.02,IL-P-schaumburg--dupage,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Schiller Park,,0.015,IL-P-schillerpark,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Schiller Park,,0.025,IL-P-schillerpark,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Schiller Park,,0.045,IL-P-schillerpark,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-08-11
@@ -6527,6 +6803,9 @@ IL,city,Secor,,0.02,IL-P-secor,sales,2018-07-01,https://tax.illinois.gov/content
 IL,city,Seneca,,0.0,IL-P-seneca,drug,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Seneca,,0.01,IL-P-seneca,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Seneca,,0.0,IL-P-seneca,sales,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-07
+IL,city,Seneca (La Salle County part),,0.0,IL-P-seneca--lasalle,drug,1999-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Seneca (La Salle County part),,0.01,IL-P-seneca--lasalle,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Seneca (La Salle County part),,0.0025,IL-P-seneca--lasalle,sales,1999-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Sesser,,0.0,IL-P-sesser,drug,2026-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Sesser,,0.01,IL-P-sesser,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Sesser,,0.0225,IL-P-sesser,sales,2026-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-27
@@ -6602,6 +6881,9 @@ IL,city,Smithfield,,0.015,IL-P-smithfield,sales,2014-07-01,https://tax.illinois.
 IL,city,Smithton,,0.0075,IL-P-smithton,drug,2009-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Smithton,,0.0175,IL-P-smithton,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Smithton,,0.011,IL-P-smithton,sales,2009-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Somonauk (La Salle County part),,0.0,IL-P-somonauk--lasalle,drug,1999-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Somonauk (La Salle County part),,0.0,IL-P-somonauk--lasalle,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Somonauk (La Salle County part),,0.0025,IL-P-somonauk--lasalle,sales,1999-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Sorento,,0.0,IL-P-sorento,drug,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Sorento,,0.0,IL-P-sorento,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Sorento,,0.01,IL-P-sorento,sales,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -6674,6 +6956,9 @@ IL,city,Steeleville,,0.01,IL-P-steeleville,sales,2014-07-01,https://tax.illinois
 IL,city,Steger,,0.015,IL-P-steger,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Steger,,0.025,IL-P-steger,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Steger,,0.03,IL-P-steger,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-08-11
+IL,city,Steger (Will County part),,0.01,IL-P-steger--will,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Steger (Will County part),,0.02,IL-P-steger--will,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Steger (Will County part),,0.01,IL-P-steger--will,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Sterling,,0.0,IL-P-sterling,drug,2025-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Sterling,,0.01,IL-P-sterling,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Sterling,,0.025,IL-P-sterling,sales,2025-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
@@ -6698,6 +6983,9 @@ IL,city,Stone Park,,0.0425,IL-P-stonepark,sales,2026-08-01,https://tax.illinois.
 IL,city,Stonefort,,0.0,IL-P-stonefort,drug,2012-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Stonefort,,0.0,IL-P-stonefort,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Stonefort,,0.0175,IL-P-stonefort,sales,2012-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Stonefort (Williamson County part),,0.0,IL-P-stonefort--williamson,drug,2008-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Stonefort (Williamson County part),,0.0,IL-P-stonefort--williamson,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Stonefort (Williamson County part),,0.01,IL-P-stonefort--williamson,sales,2008-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Stonington,,0.0,IL-P-stonington,drug,2014-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Stonington,,0.01,IL-P-stonington,food,2026-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Stonington,,0.01,IL-P-stonington,sales,2014-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -6716,6 +7004,9 @@ IL,city,Streamwood,,0.04,IL-P-streamwood,sales,2026-08-01,https://tax.illinois.g
 IL,city,Streator,,0.0,IL-P-streator,drug,2006-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Streator,,0.01,IL-P-streator,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Streator,,0.0125,IL-P-streator,sales,2006-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
+IL,city,Streator (Livingston County part),,0.0,IL-P-streator--livingston,drug,2014-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Streator (Livingston County part),,0.01,IL-P-streator--livingston,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Streator (Livingston County part),,0.02,IL-P-streator--livingston,sales,2014-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Stronghurst,,0.0,IL-P-stronghurst,drug,2006-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Stronghurst,,0.01,IL-P-stronghurst,food,2026-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Stronghurst,,0.01,IL-P-stronghurst,sales,2006-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -6809,6 +7100,9 @@ IL,city,Timberlane,,0.015,IL-P-timberlane,sales,2014-01-01,https://tax.illinois.
 IL,city,Tinley Park,,0.015,IL-P-tinleypark,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Tinley Park,,0.025,IL-P-tinleypark,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Tinley Park,,0.04,IL-P-tinleypark,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-08-11
+IL,city,Tinley Park (Will County part),,0.01,IL-P-tinleypark--will,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Tinley Park (Will County part),,0.02,IL-P-tinleypark--will,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Tinley Park (Will County part),,0.02,IL-P-tinleypark--will,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Tiskilwa,,0.0,IL-P-tiskilwa,drug,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Tiskilwa,,0.0,IL-P-tiskilwa,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Tiskilwa,,0.02,IL-P-tiskilwa,sales,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -6869,6 +7163,9 @@ IL,city,Union,,0.0125,IL-P-union,sales,2026-08-01,https://tax.illinois.gov/conte
 IL,city,University Park,,0.01,IL-P-universitypark,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,University Park,,0.01,IL-P-universitypark,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,University Park,,0.02,IL-P-universitypark,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
+IL,city,University Park (Cook County part),,0.015,IL-P-universitypark--cook,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,University Park (Cook County part),,0.015,IL-P-universitypark--cook,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,University Park (Cook County part),,0.04,IL-P-universitypark--cook,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Urbana,,0.0,IL-P-urbana,drug,2014-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Urbana,,0.01,IL-P-urbana,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Urbana,,0.0275,IL-P-urbana,sales,2014-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -6929,15 +7226,15 @@ IL,city,Villa Grove,,0.02,IL-P-villagrove,sales,2014-01-01,https://tax.illinois.
 IL,city,Villa Park,,0.01,IL-P-villapark,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Villa Park,,0.02,IL-P-villapark,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Villa Park,,0.02,IL-P-villapark,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
-IL,city,Village Of Lakewood,,0.01,IL-P-villageoflakewood,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
-IL,city,Village Of Lakewood,,0.01,IL-P-villageoflakewood,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
-IL,city,Village Of Lakewood,,0.0225,IL-P-villageoflakewood,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
 IL,city,Viola,,0.0,IL-P-viola,drug,2014-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Viola,,0.01,IL-P-viola,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Viola,,0.01,IL-P-viola,sales,2014-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
 IL,city,Virden,,0.0,IL-P-virden,drug,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Virden,,0.01,IL-P-virden,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Virden,,0.01,IL-P-virden,sales,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
+IL,city,Virden (Sangamon County part),,0.0,IL-P-virden--sangamon,drug,2026-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Virden (Sangamon County part),,0.01,IL-P-virden--sangamon,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Virden (Sangamon County part),,0.015,IL-P-virden--sangamon,sales,2026-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Virgil,,0.01,IL-P-virgil,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Virgil,,0.01,IL-P-virgil,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Virgil,,0.01,IL-P-virgil,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
@@ -6968,6 +7265,9 @@ IL,city,Waltonville,,0.005,IL-P-waltonville,sales,2015-07-01,https://tax.illinoi
 IL,city,Wamac,,0.0,IL-P-wamac,drug,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Wamac,,0.0,IL-P-wamac,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Wamac,,0.0,IL-P-wamac,sales,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-07
+IL,city,Wamac (Marion County part),,0.0,IL-P-wamac--marion,drug,2020-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Wamac (Marion County part),,0.0,IL-P-wamac--marion,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Wamac (Marion County part),,0.0125,IL-P-wamac--marion,sales,2020-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Warren,,0.0,IL-P-warren,drug,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-11-09
 IL,city,Warren,,0.01,IL-P-warren,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Warren,,0.01,IL-P-warren,sales,2015-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmacha-current.txt,2026-09-22
@@ -7022,6 +7322,9 @@ IL,city,Wellington,,0.0025,IL-P-wellington,sales,2017-07-01,https://tax.illinois
 IL,city,Wenona,,0.0,IL-P-wenona,drug,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Wenona,,0.01,IL-P-wenona,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Wenona,,0.0,IL-P-wenona,sales,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-07
+IL,city,Wenona (La Salle County part),,0.0,IL-P-wenona--lasalle,drug,1999-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Wenona (La Salle County part),,0.01,IL-P-wenona--lasalle,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Wenona (La Salle County part),,0.0025,IL-P-wenona--lasalle,sales,1999-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Wenonah,,0.0,IL-P-wenonah,drug,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Wenonah,,0.0,IL-P-wenonah,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Wenonah,,0.01,IL-P-wenonah,sales,2017-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -7070,6 +7373,9 @@ IL,city,Wheeler,,0.01,IL-P-wheeler,sales,2019-07-01,https://tax.illinois.gov/con
 IL,city,Wheeling,,0.015,IL-P-wheeling,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Wheeling,,0.025,IL-P-wheeling,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Wheeling,,0.04,IL-P-wheeling,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-08-11
+IL,city,Wheeling (Lake County part),,0.01,IL-P-wheeling--lake,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Wheeling (Lake County part),,0.02,IL-P-wheeling--lake,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Wheeling (Lake County part),,0.02,IL-P-wheeling--lake,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,White City,,0.0,IL-P-whitecity,drug,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,White City,,0.0,IL-P-whitecity,food,1990-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,White City,,0.01,IL-P-whitecity,sales,2016-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -7157,6 +7463,12 @@ IL,city,Woodlawn,,0.005,IL-P-woodlawn,sales,2015-07-01,https://tax.illinois.gov/
 IL,city,Woodridge,,0.01,IL-P-woodridge,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Woodridge,,0.02,IL-P-woodridge,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Woodridge,,0.0225,IL-P-woodridge,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-07-07
+IL,city,Woodridge (Cook County part),,0.015,IL-P-woodridge--cook,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Woodridge (Cook County part),,0.025,IL-P-woodridge--cook,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Woodridge (Cook County part),,0.0425,IL-P-woodridge--cook,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Woodridge (Will County part),,0.01,IL-P-woodridge--will,drug,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
+IL,city,Woodridge (Will County part),,0.02,IL-P-woodridge--will,food,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-30
+IL,city,Woodridge (Will County part),,0.0225,IL-P-woodridge--will,sales,2026-08-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-30
 IL,city,Woodson,,0.0,IL-P-woodson,drug,2025-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-11-09
 IL,city,Woodson,,0.01,IL-P-woodson,food,2026-01-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt,2026-11-07
 IL,city,Woodson,,0.02,IL-P-woodson,sales,2025-07-01,https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt,2026-05-18
@@ -9492,6 +9804,7 @@ LA,parish,Balance of Parish,5800,0.04,LA-5800,sales,2012-01-01,https://lulstb.co
 LA,parish,Balance of Parish - School Dist 2,4300,0.04625,LA-4300,sales,2008-10-01,https://lulstb.com/,2026-11-06
 LA,parish,Balance of Parish outside School Dist #6,6000,0.03,LA-6000,sales,2011-01-01,https://lulstb.com/,2026-11-06
 LA,parish,Balance of West Feliciana Parish,6300,0.045,LA-6300,sales,2026-10-01,https://lulstb.com/,2026-11-06
+LA,parish,Cameron,1200,0.0,LA-1200,sales,2020-09-01,https://lulstb.com/,2026-11-30
 LA,parish,District #3,4000,0.035,LA-4000,sales,2016-07-01,https://lulstb.com/,2026-11-06
 LA,parish,District 1,5007,0.035,LA-5007,sales,2015-10-01,https://lulstb.com/,2026-11-06
 LA,parish,District No. 3,5200,0.0425,LA-5200,sales,2018-04-01,https://lulstb.com/,2026-11-06
@@ -15146,6 +15459,7 @@ TX,city,Italy,,0.02,TX-2070096,sales,2026-04-01,https://comptroller.texas.gov/da
 TX,city,Itasca,,0.015,TX-2109046,sales,2026-04-01,https://comptroller.texas.gov/data/edi/sales-tax/taxrates.txt,2026-05-18
 TX,city,Itasca,,0.015,TX-6109616,sales,2026-04-01,https://comptroller.texas.gov/data/edi/sales-tax/taxrates.txt,2026-05-18
 TX,city,Ivanhoe,,0.015,TX-2229041,sales,2026-04-01,https://comptroller.texas.gov/data/edi/sales-tax/taxrates.txt,2026-05-18
+TX,city,JOHNSON CTY/BLNCO ESD1,,0.01,TX-6016627,sales,2026-10-01,https://sift.comptroller.texas.gov/main/sales-tax-rates-and-texas-address-files,2026-12-01
 TX,city,Jacinto City,,0.02,TX-2101160,sales,2026-04-01,https://comptroller.texas.gov/data/edi/sales-tax/taxrates.txt,2026-05-18
 TX,city,Jacksboro,,0.02,TX-2119017,sales,2026-04-01,https://comptroller.texas.gov/data/edi/sales-tax/taxrates.txt,2026-05-18
 TX,city,Jacksonville,,0.015,TX-2037025,sales,2026-04-01,https://comptroller.texas.gov/data/edi/sales-tax/taxrates.txt,2026-05-18

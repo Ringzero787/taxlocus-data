@@ -3,11 +3,11 @@
   "source": "https://taxlocus.com",
   "license": "CC-BY-4.0",
   "dataset_version": "4.0.0",
-  "generated_at": "2026-11-24",
-  "last_changed": "2026-11-24",
+  "generated_at": "2026-12-01",
+  "last_changed": "2026-12-01",
   "row_counts": {
     "state_rates": 46,
-    "jurisdiction_rates": 17510,
+    "jurisdiction_rates": 17824,
     "nexus_thresholds": 47,
     "taxability": 1703,
     "marketplace_facilitator_rules": 47,
@@ -35,8 +35,8 @@
       ]
     },
     "jurisdiction_rates": {
-      "rows": 17510,
-      "last_changed": "2026-11-18",
+      "rows": 17824,
+      "last_changed": "2026-12-01",
       "key": [
         "source_key",
         "rate_type"
@@ -73,7 +73,7 @@
     },
     "taxability": {
       "rows": 1703,
-      "last_changed": "2026-11-15",
+      "last_changed": "2026-12-01",
       "key": [
         "state",
         "category"
@@ -204,7 +204,7 @@
     },
     "payroll_local_income_tax": {
       "rows": 3665,
-      "last_changed": "2026-11-24",
+      "last_changed": "2026-12-01",
       "key": [
         "year",
         "state",
@@ -255,14 +255,14 @@
       "rows": 46
     },
     "jurisdiction_rates.csv": {
-      "sha256": "2c5b1877eb6f430caac4c32ed2de9b546ef64a6d523d833f0dbbcc8da1c17ed1",
-      "bytes": 2696462,
-      "rows": 17510
+      "sha256": "cf5bc460db6da6e9fc9136ccfe2c410ca5c191834702dfeb734c0ec54470465a",
+      "bytes": 2762731,
+      "rows": 17824
     },
     "jurisdiction_rates.json": {
-      "sha256": "0b709b9800769c96c437a14ce7c11397a2eeec7217ca1acd803856b3192fdac8",
-      "bytes": 6374834,
-      "rows": 17510
+      "sha256": "dddc4df142fa0d6481d19af473a0d26318216405d82e3df9e45c55e9cdd6b931",
+      "bytes": 6507355,
+      "rows": 17824
     },
     "nexus_thresholds.csv": {
       "sha256": "2cb51d7f087c088c583613311072b568db99c18d64f8fc07951324976b6643cd",
@@ -275,13 +275,13 @@
       "rows": 47
     },
     "taxability.csv": {
-      "sha256": "693eb15e5ed709a6d8505ddb729069676aae67726abd07586069ba0010f05879",
-      "bytes": 599342,
+      "sha256": "b99023c2955bbf0a2d5eb11e209bfaf3387535a9c95b53755b26105c6a675bb9",
+      "bytes": 602897,
       "rows": 1703
     },
     "taxability.json": {
-      "sha256": "dc801108bc9919344b26698e6ef347f19d5fbea777c629d5c9e60a5b54d2e350",
-      "bytes": 945517,
+      "sha256": "4b7b95d16bdb53baa26e049a15a0dd02ace36c3cc970d0c87c602e249f24240d",
+      "bytes": 949098,
       "rows": 1703
     },
     "marketplace_facilitator_rules.csv": {
@@ -295,12 +295,12 @@
       "rows": 47
     },
     "rate_change_frequency.csv": {
-      "sha256": "7a0cde3a297cafc02c9c6c2ef2db21646efa129e9e6bc014ec29496b4a7197fd",
+      "sha256": "5caf2c2d3765f54412010a203853b2df65eb18cc61b55527b9a7d2af6426340e",
       "bytes": 1120,
       "rows": 25
     },
     "rate_change_frequency.json": {
-      "sha256": "7ede0524096f3d914ef55088f1462b6c5386bbe1d609e19e940a337b1826bf1b",
+      "sha256": "aa75a35d146dd9b129b29524cabd07547d5cceb308e245b7c0df830cb6f3bcbc",
       "bytes": 5703,
       "rows": 25
     },
@@ -345,12 +345,12 @@
       "rows": 121
     },
     "payroll_local_income_tax.csv": {
-      "sha256": "8b8bdf118d4aff4338888aefde99acaeccd47cbd4276b3108badf727d66c478a",
+      "sha256": "f9ac8a26cccd9ff7086dee88f2099b377b72c755fa196f2764f43d59fde7f672",
       "bytes": 1480929,
       "rows": 3665
     },
     "payroll_local_income_tax.json": {
-      "sha256": "34de92509ca4430886007e8efc1e77bd86c8d71a31e9675f95f629ae1d3b6fd4",
+      "sha256": "747a75cfd1faa357a46f5d2b73bda656d3c606e7a13038794d17f92668988283",
       "bytes": 2415802,
       "rows": 3665
     },
