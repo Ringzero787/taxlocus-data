@@ -1,12 +1,12 @@
 [
   {
     "state": "MO",
-    "rate_change_events": 598,
+    "rate_change_events": 599,
     "jurisdictions_changed": 277,
     "first_change": "2026-06-09",
-    "last_change": "2026-11-12",
+    "last_change": "2026-12-01",
     "observation_window_days": 197,
-    "annualized_change_rate": 1108.0
+    "annualized_change_rate": 1109.8
   },
   {
     "state": "WA",
@@ -64,12 +64,12 @@
   },
   {
     "state": "AL",
-    "rate_change_events": 18,
-    "jurisdictions_changed": 16,
+    "rate_change_events": 19,
+    "jurisdictions_changed": 17,
     "first_change": "2026-05-27",
-    "last_change": "2026-10-06",
+    "last_change": "2026-12-01",
     "observation_window_days": 197,
-    "annualized_change_rate": 33.4
+    "annualized_change_rate": 35.2
   },
   {
     "state": "OK",

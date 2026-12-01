@@ -4090,7 +4090,8 @@
     "treatment": "exempt",
     "conditions": {
       "note": "Calorie-free, additive-free bottled water is exempt at the state level; local sales tax still applies; bottled water given away free by a business to employees/customers is taxable at state and local level.",
-      "local_may_tax": true
+      "local_may_tax": true,
+      "local_food_rate": true
     },
     "effective_date": "2026-08-05",
     "source_url": "https://dor.georgia.gov/document/document/2020-list-sales-and-use-tax-exemptions/download",
@@ -4105,7 +4106,8 @@
     "conditions": {
       "note": "Candy is food exempt from the 4% state tax; local taxes apply (Rule 560-12-2-.104).",
       "state_exempt": true,
-      "local_taxable": true
+      "local_taxable": true,
+      "local_food_rate": true
     },
     "effective_date": "2024-01-01",
     "source_url": "https://rules.sos.ga.gov/gac/560-12-2-.104",
@@ -4131,7 +4133,8 @@
     "conditions": {
       "note": "GA exempts groceries from the 4% state sales tax (§ 48-8-3(57)) but local jurisdictions may still tax them.",
       "state_exempt": true,
-      "local_taxable": true
+      "local_taxable": true,
+      "local_food_rate": true
     },
     "effective_date": "2026-05-20",
     "source_url": "https://dor.georgia.gov/sales-tax-rates-energy-sold-manufacturers",
@@ -4157,7 +4160,8 @@
     "conditions": {
       "note": "Packaged beverages are food exempt from the 4% state tax; local taxes apply (Rule 560-12-2-.104).",
       "state_exempt": true,
-      "local_taxable": true
+      "local_taxable": true,
+      "local_food_rate": true
     },
     "effective_date": "2024-01-01",
     "source_url": "https://rules.sos.ga.gov/gac/560-12-2-.104",

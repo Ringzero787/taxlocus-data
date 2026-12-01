@@ -226,7 +226,7 @@ AL,city,Elmore,,0.03,AL-P-elmore,sales,2026-05-18,https://www.revenue.alabama.go
 AL,city,Emelle,,0.02,AL-P-emelle,sales,2026-05-18,https://www.revenue.alabama.gov/wp-content/uploads/2024/03/taxrates_current.csv,2026-05-18
 AL,city,Enterprise,,0.04,AL-P-enterprise,sales,2026-05-18,https://www.revenue.alabama.gov/wp-content/uploads/2024/03/taxrates_current.csv,2026-05-18
 AL,city,Ethelsville,,0.01,AL-P-ethelsville,sales,2026-05-18,https://www.revenue.alabama.gov/wp-content/uploads/2024/03/taxrates_current.csv,2026-05-18
-AL,city,Eufaula,,0.04,AL-P-eufaula,sales,2026-05-18,https://www.revenue.alabama.gov/wp-content/uploads/2024/03/taxrates_current.csv,2026-05-18
+AL,city,Eufaula,,0.045,AL-P-eufaula,sales,2026-12-01,https://www.revenue.alabama.gov/wp-content/uploads/2024/03/taxrates_current.csv,2026-12-01
 AL,city,Eutaw,,0.03,AL-P-eutaw,sales,2026-05-18,https://www.revenue.alabama.gov/wp-content/uploads/2024/03/taxrates_current.csv,2026-05-18
 AL,city,Eva,,0.02,AL-P-eva,sales,2026-05-18,https://www.revenue.alabama.gov/wp-content/uploads/2024/03/taxrates_current.csv,2026-05-18
 AL,city,Evergreen,,0.03,AL-P-evergreen,sales,2026-05-18,https://www.revenue.alabama.gov/wp-content/uploads/2024/03/taxrates_current.csv,2026-05-18
@@ -2222,8 +2222,8 @@ FL,county,Walton,,0.01,FL-C-walton,sales,2026-01-01,https://floridarevenue.com/F
 FL,county,Washington,,0.015,FL-C-washington,sales,2026-01-01,https://floridarevenue.com/Forms_library/current/dr15dss.pdf,2026-05-18
 GA,city,Atlanta,04000,0.019,GA-P-04000,sales,2022-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/GAR2026Q2FEB19.csv,2026-05-18
 GA,city,City 05000,05000,0.019,GA-P-05000,sales,2022-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/GAR2026Q2FEB19.csv,2026-05-18
-GA,city,City 17780,17780,0.01,GA-P-17780,sales,2022-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/GAR2026Q2FEB19.csv,2026-05-18
 GA,city,College Park,17776,0.0175,GA-P-17776,sales,2022-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/GAR2026Q2FEB19.csv,2026-05-18
+GA,city,College Park,17780,0.01,GA-P-17780,sales,2022-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/GAR2026Q2FEB19.csv,2026-05-18
 GA,city,East Point,25720,0.0175,GA-P-25720,sales,2022-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/GAR2026Q2FEB19.csv,2026-05-18
 GA,city,Hapeville,36472,0.0175,GA-P-36472,sales,2022-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/GAR2026Q2FEB19.csv,2026-05-18
 GA,county,Appling,001,0.04,GA-C-001,sales,2022-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/GAR2026Q2FEB19.csv,2026-05-18
@@ -2385,8 +2385,9 @@ GA,county,Wilcox,315,0.05,GA-C-315,sales,2026-10-01,https://www.streamlinedsales
 GA,county,Wilkes,317,0.05,GA-C-317,sales,2026-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/GAR2026Q2FEB19.csv,2026-05-18
 GA,county,Wilkinson,319,0.03,GA-C-319,sales,2011-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/GAR2026Q2FEB19.csv,2026-05-18
 GA,county,Worth,321,0.04,GA-C-321,sales,2019-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/GAR2026Q2FEB19.csv,2026-05-18
-GA,special_district,Special District 00044,00044,0.01,GA-S-00044,sales,2018-04-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/GAR2026Q2FEB19.csv,2026-05-18
-GA,special_district,Special District 00060,00060,0.0075,GA-S-00060,sales,2017-04-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/GAR2026Q2FEB19.csv,2026-05-18
+GA,special_district,DeKalb County special purpose local option sales tax,00044,0.0,GA-S-00044,food,2018-04-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/GAR2027Q1Nov23.csv,2026-12-01
+GA,special_district,DeKalb County special purpose local option sales tax,00044,0.01,GA-S-00044,sales,2018-04-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/GAR2026Q2FEB19.csv,2026-05-18
+GA,special_district,Fulton County transportation sales tax (TSPLOST),00060,0.0075,GA-S-00060,sales,2017-04-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/GAR2026Q2FEB19.csv,2026-05-18
 GA,special_district,Special District 99999,99999,0.005,GA-S-99999,sales,2022-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/GAR2026Q2FEB19.csv,2026-05-18
 HI,county,Hawaii,001,0.005,HI-C-001,sales,2024-01-01,https://tax.hawaii.gov/geninfo/countysurcharge/,2026-05-18
 HI,county,Honolulu,003,0.005,HI-C-003,sales,2024-01-01,https://tax.hawaii.gov/geninfo/countysurcharge/,2026-05-18
@@ -11609,7 +11610,7 @@ MO,county,Shannon County,203,0.015,MO-C-203,sales,2026-01-01,https://dor.mo.gov/
 MO,county,St Charles County,183,0.01725,MO-C-183,sales,2026-01-01,https://dor.mo.gov/pdf/rates/2026/may2026.xlsx,2026-05-18
 MO,county,St Clair County,185,0.01,MO-C-185,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-10-01
 MO,county,St Francois County,187,0.02625,MO-C-187,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-10-01
-MO,county,St Louis County,189,0.04513,MO-C-189,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
+MO,county,St Louis County,189,0.03513,MO-C-189,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-12-01
 MO,county,Ste Genevieve County,193,0.03375,MO-C-193,sales,2026-01-01,https://dor.mo.gov/pdf/rates/2026/may2026.xlsx,2026-05-18
 MO,county,Stoddard County,207,0.03188,MO-C-207,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-10-01
 MO,county,Stone County,209,0.0275,MO-C-209,sales,2026-08-11,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-09-17

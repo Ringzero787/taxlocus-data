@@ -2728,12 +2728,12 @@
     "jurisdiction_type": "city",
     "name": "Eufaula",
     "fips_code": null,
-    "rate": 0.04,
+    "rate": 0.045,
     "source_key": "AL-P-eufaula",
     "rate_type": "sales",
-    "effective_date": "2026-05-18",
+    "effective_date": "2026-12-01",
     "source_url": "https://www.revenue.alabama.gov/wp-content/uploads/2024/03/taxrates_current.csv",
-    "retrieved_at": "2026-05-18"
+    "retrieved_at": "2026-12-01"
   },
   {
     "state": "AL",
@@ -26678,10 +26678,10 @@
   {
     "state": "GA",
     "jurisdiction_type": "city",
-    "name": "City 17780",
-    "fips_code": "17780",
-    "rate": 0.01,
-    "source_key": "GA-P-17780",
+    "name": "College Park",
+    "fips_code": "17776",
+    "rate": 0.0175,
+    "source_key": "GA-P-17776",
     "rate_type": "sales",
     "effective_date": "2022-10-01",
     "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/GAR2026Q2FEB19.csv",
@@ -26691,9 +26691,9 @@
     "state": "GA",
     "jurisdiction_type": "city",
     "name": "College Park",
-    "fips_code": "17776",
-    "rate": 0.0175,
-    "source_key": "GA-P-17776",
+    "fips_code": "17780",
+    "rate": 0.01,
+    "source_key": "GA-P-17780",
     "rate_type": "sales",
     "effective_date": "2022-10-01",
     "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/GAR2026Q2FEB19.csv",
@@ -28634,7 +28634,19 @@
   {
     "state": "GA",
     "jurisdiction_type": "special_district",
-    "name": "Special District 00044",
+    "name": "DeKalb County special purpose local option sales tax",
+    "fips_code": "00044",
+    "rate": 0.0,
+    "source_key": "GA-S-00044",
+    "rate_type": "food",
+    "effective_date": "2018-04-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/GAR2027Q1Nov23.csv",
+    "retrieved_at": "2026-12-01"
+  },
+  {
+    "state": "GA",
+    "jurisdiction_type": "special_district",
+    "name": "DeKalb County special purpose local option sales tax",
     "fips_code": "00044",
     "rate": 0.01,
     "source_key": "GA-S-00044",
@@ -28646,7 +28658,7 @@
   {
     "state": "GA",
     "jurisdiction_type": "special_district",
-    "name": "Special District 00060",
+    "name": "Fulton County transportation sales tax (TSPLOST)",
     "fips_code": "00060",
     "rate": 0.0075,
     "source_key": "GA-S-00060",
@@ -139324,12 +139336,12 @@
     "jurisdiction_type": "county",
     "name": "St Louis County",
     "fips_code": "189",
-    "rate": 0.04513,
+    "rate": 0.03513,
     "source_key": "MO-C-189",
     "rate_type": "sales",
     "effective_date": "2026-10-01",
     "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
-    "retrieved_at": "2026-11-06"
+    "retrieved_at": "2026-12-01"
   },
   {
     "state": "MO",

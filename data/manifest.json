@@ -7,7 +7,7 @@
   "last_changed": "2026-12-01",
   "row_counts": {
     "state_rates": 46,
-    "jurisdiction_rates": 17824,
+    "jurisdiction_rates": 17825,
     "nexus_thresholds": 47,
     "taxability": 1703,
     "marketplace_facilitator_rules": 47,
@@ -35,7 +35,7 @@
       ]
     },
     "jurisdiction_rates": {
-      "rows": 17824,
+      "rows": 17825,
       "last_changed": "2026-12-01",
       "key": [
         "source_key",
@@ -109,7 +109,7 @@
     },
     "rate_change_frequency": {
       "rows": 25,
-      "last_changed": "2026-11-24",
+      "last_changed": "2026-12-01",
       "key": [
         "state"
       ],
@@ -255,14 +255,14 @@
       "rows": 46
     },
     "jurisdiction_rates.csv": {
-      "sha256": "cf5bc460db6da6e9fc9136ccfe2c410ca5c191834702dfeb734c0ec54470465a",
-      "bytes": 2762731,
-      "rows": 17824
+      "sha256": "bd8f963bd2feabb2992fd741739454694b0712f3073275296dd840f1e49f3b3f",
+      "bytes": 2762989,
+      "rows": 17825
     },
     "jurisdiction_rates.json": {
-      "sha256": "dddc4df142fa0d6481d19af473a0d26318216405d82e3df9e45c55e9cdd6b931",
-      "bytes": 6507355,
-      "rows": 17824
+      "sha256": "939023ab747de770a586f551c86c0ee470814670c3d98df7318ad4b8eb68434e",
+      "bytes": 6507822,
+      "rows": 17825
     },
     "nexus_thresholds.csv": {
       "sha256": "2cb51d7f087c088c583613311072b568db99c18d64f8fc07951324976b6643cd",
@@ -275,13 +275,13 @@
       "rows": 47
     },
     "taxability.csv": {
-      "sha256": "b99023c2955bbf0a2d5eb11e209bfaf3387535a9c95b53755b26105c6a675bb9",
-      "bytes": 602897,
+      "sha256": "d667d6d6c1232d131012f1fd3df3b505be6b1b05b1929690f24b40d4354edb7d",
+      "bytes": 603005,
       "rows": 1703
     },
     "taxability.json": {
-      "sha256": "4b7b95d16bdb53baa26e049a15a0dd02ace36c3cc970d0c87c602e249f24240d",
-      "bytes": 949098,
+      "sha256": "d1203a24d0e0e16cd5dd3d2c3ebe97dd8a5b98a8c4d4dc290a64a130629fac74",
+      "bytes": 949222,
       "rows": 1703
     },
     "marketplace_facilitator_rules.csv": {
@@ -295,12 +295,12 @@
       "rows": 47
     },
     "rate_change_frequency.csv": {
-      "sha256": "5caf2c2d3765f54412010a203853b2df65eb18cc61b55527b9a7d2af6426340e",
+      "sha256": "9a733ff561379c1aa9d1fb649082612ce21505df0939536e4e81b3a193a5bb11",
       "bytes": 1120,
       "rows": 25
     },
     "rate_change_frequency.json": {
-      "sha256": "aa75a35d146dd9b129b29524cabd07547d5cceb308e245b7c0df830cb6f3bcbc",
+      "sha256": "7d269aa32043a0a502d57e71a4e9fb2872b0984521b4a9603258309831af001b",
       "bytes": 5703,
       "rows": 25
     },
