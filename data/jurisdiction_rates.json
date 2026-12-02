@@ -114962,6 +114962,18 @@
   {
     "state": "LA",
     "jurisdiction_type": "city",
+    "name": "Breaux Bridge",
+    "fips_code": "5002",
+    "rate": 0.045,
+    "source_key": "LA-5002",
+    "rate_type": "sales",
+    "effective_date": "2020-01-01",
+    "source_url": "https://lulstb.com/",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "LA",
+    "jurisdiction_type": "city",
     "name": "Bunkie",
     "fips_code": "0502",
     "rate": 0.0525,
@@ -115526,6 +115538,18 @@
   {
     "state": "LA",
     "jurisdiction_type": "city",
+    "name": "Cullen",
+    "fips_code": "6004",
+    "rate": 0.055,
+    "source_key": "LA-6004",
+    "rate_type": "sales",
+    "effective_date": "2011-01-01",
+    "source_url": "https://lulstb.com/",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "LA",
+    "jurisdiction_type": "city",
     "name": "DeRidder",
     "fips_code": "0601",
     "rate": 0.05,
@@ -115546,6 +115570,18 @@
     "effective_date": "2026-10-01",
     "source_url": "https://lulstb.com/",
     "retrieved_at": "2026-11-06"
+  },
+  {
+    "state": "LA",
+    "jurisdiction_type": "city",
+    "name": "Dixie Inn insideSchool Dist.#6",
+    "fips_code": "6008",
+    "rate": 0.055,
+    "source_key": "LA-6008",
+    "rate_type": "sales",
+    "effective_date": "2011-01-01",
+    "source_url": "https://lulstb.com/",
+    "retrieved_at": "2026-12-02"
   },
   {
     "state": "LA",
@@ -115654,6 +115690,18 @@
     "effective_date": "2008-10-01",
     "source_url": "https://lulstb.com/",
     "retrieved_at": "2026-11-06"
+  },
+  {
+    "state": "LA",
+    "jurisdiction_type": "city",
+    "name": "Folsom",
+    "fips_code": "5203",
+    "rate": 0.0475,
+    "source_key": "LA-5203",
+    "rate_type": "sales",
+    "effective_date": "2018-04-01",
+    "source_url": "https://lulstb.com/",
+    "retrieved_at": "2026-12-02"
   },
   {
     "state": "LA",
@@ -115910,6 +115958,18 @@
   {
     "state": "LA",
     "jurisdiction_type": "city",
+    "name": "Lecompte",
+    "fips_code": "4004",
+    "rate": 0.055,
+    "source_key": "LA-4004",
+    "rate_type": "sales",
+    "effective_date": "2018-07-01",
+    "source_url": "https://lulstb.com/",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "LA",
+    "jurisdiction_type": "city",
     "name": "Lockport",
     "fips_code": "2902",
     "rate": 0.0515,
@@ -115982,6 +116042,18 @@
   {
     "state": "LA",
     "jurisdiction_type": "city",
+    "name": "Mansura",
+    "fips_code": "0507",
+    "rate": 0.0525,
+    "source_key": "LA-0507",
+    "rate_type": "sales",
+    "effective_date": "2012-01-01",
+    "source_url": "https://lulstb.com/",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "LA",
+    "jurisdiction_type": "city",
     "name": "Many",
     "fips_code": "4301",
     "rate": 0.05625,
@@ -116050,6 +116122,18 @@
     "effective_date": "2017-01-01",
     "source_url": "https://lulstb.com/",
     "retrieved_at": "2026-05-18"
+  },
+  {
+    "state": "LA",
+    "jurisdiction_type": "city",
+    "name": "Montpelier",
+    "fips_code": "4602",
+    "rate": 0.06,
+    "source_key": "LA-4602",
+    "rate_type": "sales",
+    "effective_date": "2016-10-01",
+    "source_url": "https://lulstb.com/",
+    "retrieved_at": "2026-12-02"
   },
   {
     "state": "LA",
@@ -116426,6 +116510,18 @@
   {
     "state": "LA",
     "jurisdiction_type": "city",
+    "name": "Town of   Arcadia",
+    "fips_code": "0703",
+    "rate": 0.045,
+    "source_key": "LA-0703",
+    "rate_type": "sales",
+    "effective_date": "2026-07-01",
+    "source_url": "https://lulstb.com/",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "LA",
+    "jurisdiction_type": "city",
     "name": "Town of   Gibsland",
     "fips_code": "0704",
     "rate": 0.05,
@@ -116474,6 +116570,18 @@
   {
     "state": "LA",
     "jurisdiction_type": "city",
+    "name": "Town of Baldwin",
+    "fips_code": "5106",
+    "rate": 0.0545,
+    "source_key": "LA-5106",
+    "rate_type": "sales",
+    "effective_date": "2025-04-01",
+    "source_url": "https://lulstb.com/",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "LA",
+    "jurisdiction_type": "city",
     "name": "Town of Basile",
     "fips_code": "2002",
     "rate": 0.06,
@@ -116494,6 +116602,18 @@
     "effective_date": "2009-01-01",
     "source_url": "https://lulstb.com/",
     "retrieved_at": "2026-11-06"
+  },
+  {
+    "state": "LA",
+    "jurisdiction_type": "city",
+    "name": "Town of Bernice",
+    "fips_code": "5602",
+    "rate": 0.07,
+    "source_key": "LA-5602",
+    "rate_type": "sales",
+    "effective_date": "2014-07-01",
+    "source_url": "https://lulstb.com/",
+    "retrieved_at": "2026-12-02"
   },
   {
     "state": "LA",
@@ -116762,6 +116882,18 @@
   {
     "state": "LA",
     "jurisdiction_type": "city",
+    "name": "Town of Montgomery",
+    "fips_code": "2205",
+    "rate": 0.05,
+    "source_key": "LA-2205",
+    "rate_type": "sales",
+    "effective_date": "2008-09-01",
+    "source_url": "https://lulstb.com/",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "LA",
+    "jurisdiction_type": "city",
     "name": "Town of New Llano",
     "fips_code": "5805",
     "rate": 0.055,
@@ -116782,6 +116914,18 @@
     "effective_date": "2010-01-01",
     "source_url": "https://lulstb.com/",
     "retrieved_at": "2026-05-18"
+  },
+  {
+    "state": "LA",
+    "jurisdiction_type": "city",
+    "name": "Town of Pollock",
+    "fips_code": "2202",
+    "rate": 0.05,
+    "source_key": "LA-2202",
+    "rate_type": "sales",
+    "effective_date": "2008-09-01",
+    "source_url": "https://lulstb.com/",
+    "retrieved_at": "2026-12-02"
   },
   {
     "state": "LA",
@@ -116990,6 +117134,18 @@
   {
     "state": "LA",
     "jurisdiction_type": "city",
+    "name": "Village of  Creola",
+    "fips_code": "2204",
+    "rate": 0.06,
+    "source_key": "LA-2204",
+    "rate_type": "sales",
+    "effective_date": "2008-09-01",
+    "source_url": "https://lulstb.com/",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "LA",
+    "jurisdiction_type": "city",
     "name": "Village of Cankton & Parish",
     "fips_code": "4906",
     "rate": 0.0455,
@@ -117010,6 +117166,18 @@
     "effective_date": "2008-06-01",
     "source_url": "https://lulstb.com/",
     "retrieved_at": "2026-11-06"
+  },
+  {
+    "state": "LA",
+    "jurisdiction_type": "city",
+    "name": "Village of Choudrant",
+    "fips_code": "3104",
+    "rate": 0.0475,
+    "source_key": "LA-3104",
+    "rate_type": "sales",
+    "effective_date": "2020-10-01",
+    "source_url": "https://lulstb.com/",
+    "retrieved_at": "2026-12-02"
   },
   {
     "state": "LA",
@@ -117190,6 +117358,18 @@
     "effective_date": "2014-01-01",
     "source_url": "https://lulstb.com/",
     "retrieved_at": "2026-11-06"
+  },
+  {
+    "state": "LA",
+    "jurisdiction_type": "city",
+    "name": "Village of Simsboro Policy Jury School Board Lincoln Fire",
+    "fips_code": "3106",
+    "rate": 0.05,
+    "source_key": "LA-3106",
+    "rate_type": "sales",
+    "effective_date": "2020-10-01",
+    "source_url": "https://lulstb.com/",
+    "retrieved_at": "2026-12-02"
   },
   {
     "state": "LA",
@@ -142732,6 +142912,18 @@
     "jurisdiction_type": "special_district",
     "name": "Durham County transit tax",
     "fips_code": "99063",
+    "rate": 0.0,
+    "source_key": "NC-S-99063",
+    "rate_type": "food",
+    "effective_date": "2013-04-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/NCR2026Q3APR23.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "NC",
+    "jurisdiction_type": "special_district",
+    "name": "Durham County transit tax",
+    "fips_code": "99063",
     "rate": 0.005,
     "source_key": "NC-S-99063",
     "rate_type": "sales",
@@ -142744,12 +142936,36 @@
     "jurisdiction_type": "special_district",
     "name": "Mecklenburg County additional 1% sales tax",
     "fips_code": "98119",
+    "rate": 0.0,
+    "source_key": "NC-S-98119",
+    "rate_type": "food",
+    "effective_date": "2026-07-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/NCR2026Q3APR23.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "NC",
+    "jurisdiction_type": "special_district",
+    "name": "Mecklenburg County additional 1% sales tax",
+    "fips_code": "98119",
     "rate": 0.01,
     "source_key": "NC-S-98119",
     "rate_type": "sales",
     "effective_date": "2026-07-01",
     "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/NCR2026Q3APR23.csv",
     "retrieved_at": "2026-07-07"
+  },
+  {
+    "state": "NC",
+    "jurisdiction_type": "special_district",
+    "name": "Orange County transit tax",
+    "fips_code": "99135",
+    "rate": 0.0,
+    "source_key": "NC-S-99135",
+    "rate_type": "food",
+    "effective_date": "2013-04-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/NCR2026Q3APR23.csv",
+    "retrieved_at": "2026-12-02"
   },
   {
     "state": "NC",
@@ -142774,6 +142990,18 @@
     "effective_date": "2005-08-01",
     "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/NCR2024Q3APR26.csv",
     "retrieved_at": "2026-05-18"
+  },
+  {
+    "state": "NC",
+    "jurisdiction_type": "special_district",
+    "name": "Wake County transit tax",
+    "fips_code": "99183",
+    "rate": 0.0,
+    "source_key": "NC-S-99183",
+    "rate_type": "food",
+    "effective_date": "2017-04-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/NCR2026Q3APR23.csv",
+    "retrieved_at": "2026-12-02"
   },
   {
     "state": "NC",
