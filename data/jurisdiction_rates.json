@@ -13768,12 +13768,12 @@
     "jurisdiction_type": "city",
     "name": "Winslow",
     "fips_code": null,
-    "rate": 0.03,
+    "rate": 0.02,
     "source_key": "AZ-P-winslow",
     "rate_type": "sales",
-    "effective_date": "2015-01-01",
-    "source_url": "https://azdor.gov/sites/default/files/document/TPT_RATETABLE_ALL_05012026.csv",
-    "retrieved_at": "2026-05-18"
+    "effective_date": "2026-07-01",
+    "source_url": "https://azdor.gov/sites/default/files/document/TPT_RATETABLE_12012026.pdf",
+    "retrieved_at": "2026-12-02"
   },
   {
     "state": "AZ",
@@ -22684,12 +22684,12 @@
     "jurisdiction_type": "city",
     "name": "Lafayette",
     "fips_code": null,
-    "rate": 0.0377,
+    "rate": 0.0387,
     "source_key": "CO-P-070034",
     "rate_type": "sales",
     "effective_date": "2026-07-01",
-    "source_url": "https://tax.colorado.gov/sites/default/files/2026-10/Colorado_Jurisdiction_Codes_Rates_July-Dec2026.xlsx",
-    "retrieved_at": "2026-11-15"
+    "source_url": "https://bouldercounty.gov/?p=950",
+    "retrieved_at": "2026-12-02"
   },
   {
     "state": "CO",
@@ -119894,6 +119894,18 @@
   {
     "state": "MN",
     "jurisdiction_type": "special_district",
+    "name": "Garrison, Kathio, West Mille Lacs Sanitary Sewer District",
+    "fips_code": "80005",
+    "rate": 0.01,
+    "source_key": "MN-S-80005",
+    "rate_type": "sales",
+    "effective_date": "2018-01-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/MNR2026Q2FEB18.zip",
+    "retrieved_at": "2026-05-18"
+  },
+  {
+    "state": "MN",
+    "jurisdiction_type": "special_district",
     "name": "Meeker County sales tax",
     "fips_code": "80054",
     "rate": 0.005,
@@ -119902,18 +119914,6 @@
     "effective_date": "2026-07-01",
     "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/MNR2026Q3MAY20.zip",
     "retrieved_at": "2026-07-07"
-  },
-  {
-    "state": "MN",
-    "jurisdiction_type": "special_district",
-    "name": "Special District 80001",
-    "fips_code": "80001",
-    "rate": 0.005,
-    "source_key": "MN-S-80001",
-    "rate_type": "sales",
-    "effective_date": "2009-01-01",
-    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/MNR2026Q2FEB18.zip",
-    "retrieved_at": "2026-05-18"
   },
   {
     "state": "MN",
@@ -119930,24 +119930,24 @@
   {
     "state": "MN",
     "jurisdiction_type": "special_district",
-    "name": "Special District 80005",
-    "fips_code": "80005",
-    "rate": 0.01,
-    "source_key": "MN-S-80005",
-    "rate_type": "sales",
-    "effective_date": "2018-01-01",
-    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/MNR2026Q2FEB18.zip",
-    "retrieved_at": "2026-05-18"
-  },
-  {
-    "state": "MN",
-    "jurisdiction_type": "special_district",
     "name": "Special District 80008",
     "fips_code": "80008",
     "rate": 0.0075,
     "source_key": "MN-S-80008",
     "rate_type": "sales",
     "effective_date": "2023-10-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/MNR2026Q2FEB18.zip",
+    "retrieved_at": "2026-05-18"
+  },
+  {
+    "state": "MN",
+    "jurisdiction_type": "special_district",
+    "name": "St. Cloud Area sales tax",
+    "fips_code": "80001",
+    "rate": 0.005,
+    "source_key": "MN-S-80001",
+    "rate_type": "sales",
+    "effective_date": "2009-01-01",
     "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/MNR2026Q2FEB18.zip",
     "retrieved_at": "2026-05-18"
   },
@@ -171088,12 +171088,12 @@
     "jurisdiction_type": "city",
     "name": "Gary",
     "fips_code": "23860",
-    "rate": 0.01,
+    "rate": 0.02,
     "source_key": "SD-P-23860",
     "rate_type": "sales",
-    "effective_date": "1987-07-01",
-    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/SDR2024Q1DEC12.zip",
-    "retrieved_at": "2026-05-18"
+    "effective_date": "2022-07-01",
+    "source_url": "https://dor.sd.gov/media/5jibzt1z/municipal-sj-tax-rate-chart-2026-07.pdf",
+    "retrieved_at": "2026-12-02"
   },
   {
     "state": "SD",
@@ -173138,6 +173138,30 @@
   {
     "state": "TN",
     "jurisdiction_type": "city",
+    "name": "Adamsville",
+    "fips_code": "93605",
+    "rate": 0.0275,
+    "source_key": "TN-P-93605",
+    "rate_type": "sales",
+    "effective_date": "2015-10-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Adamsville",
+    "fips_code": "95502",
+    "rate": 0.0275,
+    "source_key": "TN-P-95502",
+    "rate_type": "sales",
+    "effective_date": "2015-01-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
     "name": "Alamo",
     "fips_code": "00440",
     "rate": 0.0275,
@@ -173326,6 +173350,30 @@
     "effective_date": "1999-07-01",
     "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv",
     "retrieved_at": "2026-05-18"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Bean Station",
+    "fips_code": "92903",
+    "rate": 0.0275,
+    "source_key": "TN-P-92903",
+    "rate_type": "sales",
+    "effective_date": "2015-07-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Bean Station",
+    "fips_code": "93708",
+    "rate": 0.0275,
+    "source_key": "TN-P-93708",
+    "rate_type": "sales",
+    "effective_date": "2015-07-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
   },
   {
     "state": "TN",
@@ -174302,6 +174350,18 @@
   {
     "state": "TN",
     "jurisdiction_type": "city",
+    "name": "Enville",
+    "fips_code": "91202",
+    "rate": 0.0275,
+    "source_key": "TN-P-91202",
+    "rate_type": "sales",
+    "effective_date": "1995-06-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
     "name": "Erin",
     "fips_code": "24320",
     "rate": 0.0275,
@@ -174370,6 +174430,30 @@
     "effective_date": "2004-04-01",
     "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv",
     "retrieved_at": "2026-05-18"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Farragut",
+    "fips_code": "94702",
+    "rate": 0.0225,
+    "source_key": "TN-P-94702",
+    "rate_type": "sales",
+    "effective_date": "1989-01-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Farragut",
+    "fips_code": "95305",
+    "rate": 0.02,
+    "source_key": "TN-P-95305",
+    "rate_type": "sales",
+    "effective_date": "2005-07-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
   },
   {
     "state": "TN",
@@ -174590,6 +174674,42 @@
   {
     "state": "TN",
     "jurisdiction_type": "city",
+    "name": "Goodlettsville",
+    "fips_code": "91905",
+    "rate": 0.0175,
+    "source_key": "TN-P-91905",
+    "rate_type": "food",
+    "effective_date": "2026-11-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Goodlettsville",
+    "fips_code": "91905",
+    "rate": 0.0225,
+    "source_key": "TN-P-91905",
+    "rate_type": "sales",
+    "effective_date": "2026-11-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Goodlettsville",
+    "fips_code": "98307",
+    "rate": 0.0225,
+    "source_key": "TN-P-98307",
+    "rate_type": "sales",
+    "effective_date": "1989-01-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
     "name": "Gordonsville",
     "fips_code": "30120",
     "rate": 0.0275,
@@ -174598,6 +174718,30 @@
     "effective_date": "2000-05-01",
     "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv",
     "retrieved_at": "2026-05-18"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Grand Junction",
+    "fips_code": "92410",
+    "rate": 0.0225,
+    "source_key": "TN-P-92410",
+    "rate_type": "sales",
+    "effective_date": "1990-10-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Grand Junction",
+    "fips_code": "93502",
+    "rate": 0.0275,
+    "source_key": "TN-P-93502",
+    "rate_type": "sales",
+    "effective_date": "2002-07-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
   },
   {
     "state": "TN",
@@ -174842,6 +174986,30 @@
   {
     "state": "TN",
     "jurisdiction_type": "city",
+    "name": "Humboldt",
+    "fips_code": "92705",
+    "rate": 0.0275,
+    "source_key": "TN-P-92705",
+    "rate_type": "sales",
+    "effective_date": "2012-05-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Humboldt",
+    "fips_code": "95705",
+    "rate": 0.0275,
+    "source_key": "TN-P-95705",
+    "rate_type": "sales",
+    "effective_date": "1990-07-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
     "name": "Huntingdon",
     "fips_code": "36580",
     "rate": 0.0275,
@@ -174950,6 +175118,42 @@
   {
     "state": "TN",
     "jurisdiction_type": "city",
+    "name": "Johnson City",
+    "fips_code": "91003",
+    "rate": 0.0275,
+    "source_key": "TN-P-91003",
+    "rate_type": "sales",
+    "effective_date": "2009-01-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Johnson City",
+    "fips_code": "98206",
+    "rate": 0.0225,
+    "source_key": "TN-P-98206",
+    "rate_type": "sales",
+    "effective_date": "1989-01-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Johnson City",
+    "fips_code": "99002",
+    "rate": 0.025,
+    "source_key": "TN-P-99002",
+    "rate_type": "sales",
+    "effective_date": "1994-07-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
     "name": "Jonesborough",
     "fips_code": "38540",
     "rate": 0.025,
@@ -174962,6 +175166,30 @@
   {
     "state": "TN",
     "jurisdiction_type": "city",
+    "name": "Kenton",
+    "fips_code": "92710",
+    "rate": 0.0275,
+    "source_key": "TN-P-92710",
+    "rate_type": "sales",
+    "effective_date": "2012-05-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Kenton",
+    "fips_code": "96603",
+    "rate": 0.0275,
+    "source_key": "TN-P-96603",
+    "rate_type": "sales",
+    "effective_date": "2000-05-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
     "name": "Kimball",
     "fips_code": "39400",
     "rate": 0.0275,
@@ -174970,6 +175198,30 @@
     "effective_date": "2006-05-01",
     "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv",
     "retrieved_at": "2026-05-18"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Kingsport",
+    "fips_code": "93706",
+    "rate": 0.0275,
+    "source_key": "TN-P-93706",
+    "rate_type": "sales",
+    "effective_date": "1989-01-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Kingsport",
+    "fips_code": "98204",
+    "rate": 0.025,
+    "source_key": "TN-P-98204",
+    "rate_type": "sales",
+    "effective_date": "1992-07-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
   },
   {
     "state": "TN",
@@ -175370,6 +175622,42 @@
   {
     "state": "TN",
     "jurisdiction_type": "city",
+    "name": "McKenzie",
+    "fips_code": "90906",
+    "rate": 0.0275,
+    "source_key": "TN-P-90906",
+    "rate_type": "sales",
+    "effective_date": "1997-10-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "McKenzie",
+    "fips_code": "94005",
+    "rate": 0.0275,
+    "source_key": "TN-P-94005",
+    "rate_type": "sales",
+    "effective_date": "2015-07-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "McKenzie",
+    "fips_code": "99206",
+    "rate": 0.0275,
+    "source_key": "TN-P-99206",
+    "rate_type": "sales",
+    "effective_date": "1998-07-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
     "name": "McLemoresville",
     "fips_code": "45000",
     "rate": 0.0275,
@@ -175466,6 +175754,66 @@
   {
     "state": "TN",
     "jurisdiction_type": "city",
+    "name": "Milledgeville",
+    "fips_code": "91203",
+    "rate": 0.0275,
+    "source_key": "TN-P-91203",
+    "rate_type": "sales",
+    "effective_date": "1995-06-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Milledgeville",
+    "fips_code": "93602",
+    "rate": 0.0275,
+    "source_key": "TN-P-93602",
+    "rate_type": "sales",
+    "effective_date": "2015-10-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Milledgeville",
+    "fips_code": "95505",
+    "rate": 0.0225,
+    "source_key": "TN-P-95505",
+    "rate_type": "sales",
+    "effective_date": "1989-01-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Millersville",
+    "fips_code": "97409",
+    "rate": 0.0275,
+    "source_key": "TN-P-97409",
+    "rate_type": "sales",
+    "effective_date": "2007-08-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Millersville",
+    "fips_code": "98308",
+    "rate": 0.0225,
+    "source_key": "TN-P-98308",
+    "rate_type": "sales",
+    "effective_date": "1989-01-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
     "name": "Millington",
     "fips_code": "49060",
     "rate": 0.0275,
@@ -175498,6 +175846,30 @@
     "effective_date": "1989-01-01",
     "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv",
     "retrieved_at": "2026-05-18"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Monteagle",
+    "fips_code": "93104",
+    "rate": 0.0225,
+    "source_key": "TN-P-93104",
+    "rate_type": "sales",
+    "effective_date": "1989-01-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Monteagle",
+    "fips_code": "95807",
+    "rate": 0.0275,
+    "source_key": "TN-P-95807",
+    "rate_type": "sales",
+    "effective_date": "2006-05-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
   },
   {
     "state": "TN",
@@ -175802,6 +176174,30 @@
   {
     "state": "TN",
     "jurisdiction_type": "city",
+    "name": "Oak Ridge",
+    "fips_code": "90104",
+    "rate": 0.0275,
+    "source_key": "TN-P-90104",
+    "rate_type": "sales",
+    "effective_date": "2006-07-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Oak Ridge",
+    "fips_code": "97303",
+    "rate": 0.0275,
+    "source_key": "TN-P-97303",
+    "rate_type": "sales",
+    "effective_date": "1989-01-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
     "name": "Oakdale",
     "fips_code": "54280",
     "rate": 0.02,
@@ -175834,6 +176230,42 @@
     "effective_date": "2000-05-01",
     "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv",
     "retrieved_at": "2026-05-18"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Oliver Springs",
+    "fips_code": "90105",
+    "rate": 0.0275,
+    "source_key": "TN-P-90105",
+    "rate_type": "sales",
+    "effective_date": "2006-07-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Oliver Springs",
+    "fips_code": "96503",
+    "rate": 0.0275,
+    "source_key": "TN-P-96503",
+    "rate_type": "sales",
+    "effective_date": "2003-08-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Oliver Springs",
+    "fips_code": "97304",
+    "rate": 0.0275,
+    "source_key": "TN-P-97304",
+    "rate_type": "sales",
+    "effective_date": "2003-08-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
   },
   {
     "state": "TN",
@@ -175946,6 +176378,30 @@
   {
     "state": "TN",
     "jurisdiction_type": "city",
+    "name": "Petersburg",
+    "fips_code": "95202",
+    "rate": 0.025,
+    "source_key": "TN-P-95202",
+    "rate_type": "sales",
+    "effective_date": "1992-05-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Petersburg",
+    "fips_code": "95904",
+    "rate": 0.0225,
+    "source_key": "TN-P-95904",
+    "rate_type": "sales",
+    "effective_date": "1989-01-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
     "name": "Philadelphia",
     "fips_code": "57900",
     "rate": 0.02,
@@ -176038,6 +176494,30 @@
     "effective_date": "1996-08-01",
     "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv",
     "retrieved_at": "2026-05-18"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Portland",
+    "fips_code": "97411",
+    "rate": 0.0275,
+    "source_key": "TN-P-97411",
+    "rate_type": "sales",
+    "effective_date": "2007-08-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Portland",
+    "fips_code": "98303",
+    "rate": 0.0275,
+    "source_key": "TN-P-98303",
+    "rate_type": "sales",
+    "effective_date": "2026-08-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
   },
   {
     "state": "TN",
@@ -176138,6 +176618,42 @@
   {
     "state": "TN",
     "jurisdiction_type": "city",
+    "name": "Ridgetop",
+    "fips_code": "91908",
+    "rate": 0.0175,
+    "source_key": "TN-P-91908",
+    "rate_type": "food",
+    "effective_date": "2026-11-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Ridgetop",
+    "fips_code": "91908",
+    "rate": 0.0225,
+    "source_key": "TN-P-91908",
+    "rate_type": "sales",
+    "effective_date": "2026-11-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Ridgetop",
+    "fips_code": "97406",
+    "rate": 0.0275,
+    "source_key": "TN-P-97406",
+    "rate_type": "sales",
+    "effective_date": "2007-08-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
     "name": "Ripley",
     "fips_code": "63340",
     "rate": 0.0275,
@@ -176182,6 +176698,30 @@
     "effective_date": "1989-01-01",
     "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv",
     "retrieved_at": "2026-05-18"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Rocky Top",
+    "fips_code": "90102",
+    "rate": 0.0275,
+    "source_key": "TN-P-90102",
+    "rate_type": "sales",
+    "effective_date": "2006-07-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Rocky Top",
+    "fips_code": "90705",
+    "rate": 0.0275,
+    "source_key": "TN-P-90705",
+    "rate_type": "sales",
+    "effective_date": "1989-01-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
   },
   {
     "state": "TN",
@@ -176294,6 +176834,30 @@
   {
     "state": "TN",
     "jurisdiction_type": "city",
+    "name": "Scotts Hill",
+    "fips_code": "92003",
+    "rate": 0.025,
+    "source_key": "TN-P-92003",
+    "rate_type": "sales",
+    "effective_date": "1998-02-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Scotts Hill",
+    "fips_code": "93903",
+    "rate": 0.0275,
+    "source_key": "TN-P-93903",
+    "rate_type": "sales",
+    "effective_date": "1997-10-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
     "name": "Selmer",
     "fips_code": "66940",
     "rate": 0.0225,
@@ -176350,6 +176914,30 @@
     "effective_date": "2004-07-01",
     "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv",
     "retrieved_at": "2026-05-18"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Silerton",
+    "fips_code": "91204",
+    "rate": 0.0275,
+    "source_key": "TN-P-91204",
+    "rate_type": "sales",
+    "effective_date": "1995-06-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Silerton",
+    "fips_code": "93507",
+    "rate": 0.0275,
+    "source_key": "TN-P-93507",
+    "rate_type": "sales",
+    "effective_date": "2002-07-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
   },
   {
     "state": "TN",
@@ -176498,6 +177086,30 @@
   {
     "state": "TN",
     "jurisdiction_type": "city",
+    "name": "Spring Hill",
+    "fips_code": "96003",
+    "rate": 0.0275,
+    "source_key": "TN-P-96003",
+    "rate_type": "sales",
+    "effective_date": "2020-05-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Spring Hill",
+    "fips_code": "99404",
+    "rate": 0.0275,
+    "source_key": "TN-P-99404",
+    "rate_type": "sales",
+    "effective_date": "2018-04-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
     "name": "Springfield",
     "fips_code": "70500",
     "rate": 0.0275,
@@ -176566,6 +177178,30 @@
     "effective_date": "1989-01-01",
     "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv",
     "retrieved_at": "2026-05-18"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Sweetwater",
+    "fips_code": "95406",
+    "rate": 0.0275,
+    "source_key": "TN-P-95406",
+    "rate_type": "sales",
+    "effective_date": "2011-08-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Sweetwater",
+    "fips_code": "96202",
+    "rate": 0.0275,
+    "source_key": "TN-P-96202",
+    "rate_type": "sales",
+    "effective_date": "2011-08-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
   },
   {
     "state": "TN",
@@ -176702,6 +177338,30 @@
   {
     "state": "TN",
     "jurisdiction_type": "city",
+    "name": "Trimble",
+    "fips_code": "92303",
+    "rate": 0.0275,
+    "source_key": "TN-P-92303",
+    "rate_type": "sales",
+    "effective_date": "1991-01-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Trimble",
+    "fips_code": "96610",
+    "rate": 0.0275,
+    "source_key": "TN-P-96610",
+    "rate_type": "sales",
+    "effective_date": "2000-05-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
     "name": "Troy",
     "fips_code": "75240",
     "rate": 0.0275,
@@ -176710,6 +177370,30 @@
     "effective_date": "2000-05-01",
     "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv",
     "retrieved_at": "2026-05-18"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Tullahoma",
+    "fips_code": "91602",
+    "rate": 0.0275,
+    "source_key": "TN-P-91602",
+    "rate_type": "sales",
+    "effective_date": "2007-04-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Tullahoma",
+    "fips_code": "92606",
+    "rate": 0.0225,
+    "source_key": "TN-P-92606",
+    "rate_type": "sales",
+    "effective_date": "1989-01-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
   },
   {
     "state": "TN",
@@ -176822,6 +177506,30 @@
   {
     "state": "TN",
     "jurisdiction_type": "city",
+    "name": "Watauga",
+    "fips_code": "91002",
+    "rate": 0.0275,
+    "source_key": "TN-P-91002",
+    "rate_type": "sales",
+    "effective_date": "2009-01-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "Watauga",
+    "fips_code": "99003",
+    "rate": 0.025,
+    "source_key": "TN-P-99003",
+    "rate_type": "sales",
+    "effective_date": "1995-10-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
     "name": "Watertown",
     "fips_code": "78320",
     "rate": 0.0275,
@@ -176878,6 +177586,54 @@
     "effective_date": "2001-10-01",
     "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv",
     "retrieved_at": "2026-05-18"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "White House",
+    "fips_code": "97407",
+    "rate": 0.0275,
+    "source_key": "TN-P-97407",
+    "rate_type": "sales",
+    "effective_date": "2007-08-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "White House",
+    "fips_code": "98306",
+    "rate": 0.0275,
+    "source_key": "TN-P-98306",
+    "rate_type": "sales",
+    "effective_date": "1999-01-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "White Pine",
+    "fips_code": "93202",
+    "rate": 0.0275,
+    "source_key": "TN-P-93202",
+    "rate_type": "sales",
+    "effective_date": "2009-07-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "TN",
+    "jurisdiction_type": "city",
+    "name": "White Pine",
+    "fips_code": "94503",
+    "rate": 0.0275,
+    "source_key": "TN-P-94503",
+    "rate_type": "sales",
+    "effective_date": "2008-10-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv",
+    "retrieved_at": "2026-12-02"
   },
   {
     "state": "TN",

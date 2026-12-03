@@ -28,12 +28,12 @@
   },
   {
     "state": "CO",
-    "rate_change_events": 300,
+    "rate_change_events": 301,
     "jurisdictions_changed": 280,
     "first_change": "2026-07-21",
-    "last_change": "2026-11-15",
+    "last_change": "2026-12-02",
     "observation_window_days": 198,
-    "annualized_change_rate": 553.0
+    "annualized_change_rate": 554.9
   },
   {
     "state": "NM",
@@ -109,12 +109,12 @@
   },
   {
     "state": "AZ",
-    "rate_change_events": 5,
-    "jurisdictions_changed": 5,
+    "rate_change_events": 6,
+    "jurisdictions_changed": 6,
     "first_change": "2026-07-07",
-    "last_change": "2026-10-01",
+    "last_change": "2026-12-02",
     "observation_window_days": 198,
-    "annualized_change_rate": 9.2
+    "annualized_change_rate": 11.1
   },
   {
     "state": "IA",
@@ -163,12 +163,12 @@
   },
   {
     "state": "SD",
-    "rate_change_events": 2,
-    "jurisdictions_changed": 1,
+    "rate_change_events": 3,
+    "jurisdictions_changed": 2,
     "first_change": "2026-07-07",
-    "last_change": "2026-11-06",
+    "last_change": "2026-12-02",
     "observation_window_days": 198,
-    "annualized_change_rate": 3.7
+    "annualized_change_rate": 5.5
   },
   {
     "state": "WY",

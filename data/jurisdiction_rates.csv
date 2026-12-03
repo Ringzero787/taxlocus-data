@@ -1146,7 +1146,7 @@ AZ,city,Wickenburg,,0.022,AZ-P-wickenburg,sales,2015-01-01,https://azdor.gov/sit
 AZ,city,Willcox,,0.03,AZ-P-willcox,sales,2011-03-01,https://azdor.gov/sites/default/files/document/TPT_RATETABLE_ALL_05012026.csv,2026-05-18
 AZ,city,Williams,,0.035,AZ-P-williams,sales,2015-01-01,https://azdor.gov/sites/default/files/document/TPT_RATETABLE_ALL_05012026.csv,2026-05-18
 AZ,city,Winkelman,,0.035,AZ-P-winkelman,sales,2015-01-01,https://azdor.gov/sites/default/files/document/TPT_RATETABLE_ALL_05012026.csv,2026-05-18
-AZ,city,Winslow,,0.03,AZ-P-winslow,sales,2015-01-01,https://azdor.gov/sites/default/files/document/TPT_RATETABLE_ALL_05012026.csv,2026-05-18
+AZ,city,Winslow,,0.02,AZ-P-winslow,sales,2026-07-01,https://azdor.gov/sites/default/files/document/TPT_RATETABLE_12012026.pdf,2026-12-02
 AZ,city,Youngtown,,0.03,AZ-P-youngtown,sales,2015-01-01,https://azdor.gov/sites/default/files/document/TPT_RATETABLE_ALL_05012026.csv,2026-05-18
 AZ,city,Yuma,,0.017,AZ-P-yuma,sales,2015-01-01,https://azdor.gov/sites/default/files/document/TPT_RATETABLE_ALL_05012026.csv,2026-05-18
 AZ,county,Apache,,0.005,AZ-C-apache,sales,2017-08-01,https://azdor.gov/sites/default/files/document/TPT_RATETABLE_ALL_05012026.csv,2026-05-18
@@ -1889,7 +1889,7 @@ CO,city,La Jara,,0.03,CO-P-250010,sales,2026-07-01,https://tax.colorado.gov/site
 CO,city,La Junta,,0.04,CO-P-090016,sales,2026-07-01,https://tax.colorado.gov/sites/default/files/2026-10/Colorado_Jurisdiction_Codes_Rates_July-Dec2026.xlsx,2026-11-15
 CO,city,La Salle,,0.035,CO-P-030085,sales,2026-01-01,https://tax.colorado.gov/sites/tax/files/documents/Colorado_Jurisdiction_Codes_Rates_Jan-June2026_Apr26.xlsx,2026-05-18
 CO,city,La Veta,,0.035,CO-P-160031,sales,2026-07-01,https://tax.colorado.gov/sites/default/files/2026-10/Colorado_Jurisdiction_Codes_Rates_July-Dec2026.xlsx,2026-11-15
-CO,city,Lafayette,,0.0377,CO-P-070034,sales,2026-07-01,https://tax.colorado.gov/sites/default/files/2026-10/Colorado_Jurisdiction_Codes_Rates_July-Dec2026.xlsx,2026-11-15
+CO,city,Lafayette,,0.0387,CO-P-070034,sales,2026-07-01,https://bouldercounty.gov/?p=950,2026-12-02
 CO,city,Lake City,,0.0,CO-P-630002,sales,2026-07-01,https://tax.colorado.gov/sites/default/files/2026-10/Colorado_Jurisdiction_Codes_Rates_July-Dec2026.xlsx,2026-11-15
 CO,city,Lakeside,,0.028,CO-P-110058,sales,2026-07-01,https://tax.colorado.gov/sites/default/files/2026-10/Colorado_Jurisdiction_Codes_Rates_July-Dec2026.xlsx,2026-11-15
 CO,city,Lakeside (city rate in public improvement fee area),,0.013,CO-P-110151,sales,2026-07-01,https://tax.colorado.gov/sites/default/files/2026-10/Colorado_Jurisdiction_Codes_Rates_July-Dec2026.xlsx,2026-11-15
@@ -9990,11 +9990,11 @@ MN,county,Wright,171,0.005,MN-C-171,sales,2017-10-01,https://www.streamlinedsale
 MN,special_district,Beltrami County transit tax,80011,0.00625,MN-S-80011,sales,2024-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/MNR2026Q2FEB18.zip,2026-05-18
 MN,special_district,Carlton County transit tax,80006,0.005,MN-S-80006,sales,2023-04-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/MNR2026Q2FEB18.zip,2026-05-18
 MN,special_district,Cook County transit tax,80003,0.005,MN-S-80003,sales,2017-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/MNR2026Q2FEB18.zip,2026-05-18
+MN,special_district,"Garrison, Kathio, West Mille Lacs Sanitary Sewer District",80005,0.01,MN-S-80005,sales,2018-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/MNR2026Q2FEB18.zip,2026-05-18
 MN,special_district,Meeker County sales tax,80054,0.005,MN-S-80054,sales,2026-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/MNR2026Q3MAY20.zip,2026-07-07
-MN,special_district,Special District 80001,80001,0.005,MN-S-80001,sales,2009-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/MNR2026Q2FEB18.zip,2026-05-18
 MN,special_district,Special District 80004,80004,0.005,MN-S-80004,sales,2017-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/MNR2026Q2FEB18.zip,2026-05-18
-MN,special_district,Special District 80005,80005,0.01,MN-S-80005,sales,2018-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/MNR2026Q2FEB18.zip,2026-05-18
 MN,special_district,Special District 80008,80008,0.0075,MN-S-80008,sales,2023-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/MNR2026Q2FEB18.zip,2026-05-18
+MN,special_district,St. Cloud Area sales tax,80001,0.005,MN-S-80001,sales,2009-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/MNR2026Q2FEB18.zip,2026-05-18
 MN,special_district,Stearns County transit tax,80012,0.00375,MN-S-80012,sales,2025-04-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/MNR2026Q2FEB18.zip,2026-05-18
 MN,special_district,Twin Cities metro area sales tax for housing,80009,0.0025,MN-S-80009,sales,2023-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/MNR2026Q2FEB18.zip,2026-05-18
 MN,special_district,Winona County transit tax,80013,0.0025,MN-S-80013,sales,2025-04-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/MNR2026Q2FEB18.zip,2026-05-18
@@ -14256,7 +14256,7 @@ SD,city,Frankfort,22580,0.02,SD-P-22580,sales,2013-01-01,https://www.streamlined
 SD,city,Frederick,22860,0.01,SD-P-22860,sales,2008-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/SDR2024Q1DEC12.zip,2026-05-18
 SD,city,Freeman,23020,0.02,SD-P-23020,sales,1998-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/SDR2024Q1DEC12.zip,2026-05-18
 SD,city,Garretson,23820,0.02,SD-P-23820,sales,1998-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/SDR2024Q1DEC12.zip,2026-05-18
-SD,city,Gary,23860,0.01,SD-P-23860,sales,1987-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/SDR2024Q1DEC12.zip,2026-05-18
+SD,city,Gary,23860,0.02,SD-P-23860,sales,2022-07-01,https://dor.sd.gov/media/5jibzt1z/municipal-sj-tax-rate-chart-2026-07.pdf,2026-12-02
 SD,city,Gayville,23900,0.02,SD-P-23900,sales,2003-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/SDR2024Q1DEC12.zip,2026-05-18
 SD,city,Geddes,23980,0.02,SD-P-23980,sales,1997-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/SDR2024Q1DEC12.zip,2026-05-18
 SD,city,Gettysburg,24260,0.02,SD-P-24260,sales,1989-11-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/SDR2024Q1DEC12.zip,2026-05-18
@@ -14427,6 +14427,8 @@ SD,special_district,Special District 49700,49700,0.042,SD-S-49700,sales,2023-07-
 SD,special_district,Special District 55980,55980,0.042,SD-S-55980,sales,2023-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/SDR2024Q1DEC12.zip,2026-05-18
 SD,special_district,Special District 61260,61260,0.042,SD-S-61260,sales,2023-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/SDR2024Q1DEC12.zip,2026-05-18
 TN,city,Adams,00200,0.0275,TN-P-00200,sales,2007-08-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,Adamsville,93605,0.0275,TN-P-93605,sales,2015-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Adamsville,95502,0.0275,TN-P-95502,sales,2015-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,Alamo,00440,0.0275,TN-P-00440,sales,1996-06-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Alcoa,00540,0.0275,TN-P-00540,sales,2014-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Alexandria,00620,0.0275,TN-P-00620,sales,2007-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
@@ -14443,6 +14445,8 @@ TN,city,Baileyton,02780,0.0275,TN-P-02780,sales,2000-05-01,https://www.streamlin
 TN,city,Baneberry,03078,0.0275,TN-P-03078,sales,2008-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Bartlett,03440,0.0275,TN-P-03440,sales,2012-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Baxter,03680,0.0275,TN-P-03680,sales,1999-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,Bean Station,92903,0.0275,TN-P-92903,sales,2015-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Bean Station,93708,0.0275,TN-P-93708,sales,2015-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,Beersheba Springs,04240,0.0225,TN-P-04240,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Bell Buckle,04460,0.0275,TN-P-04460,sales,2001-08-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Belle Meade,04620,0.0175,TN-P-04620,food,2026-11-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-10-23
@@ -14524,12 +14528,15 @@ TN,city,Eastview,22920,0.0225,TN-P-22920,sales,1989-01-01,https://www.streamline
 TN,city,Elizabethton,23500,0.0275,TN-P-23500,sales,2009-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Elkton,23660,0.0275,TN-P-23660,sales,2025-02-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Englewood,24040,0.0275,TN-P-24040,sales,2020-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,Enville,91202,0.0275,TN-P-91202,sales,1995-06-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,Erin,24320,0.0275,TN-P-24320,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Erwin,24360,0.0275,TN-P-24360,sales,1994-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Estill Springs,24440,0.0225,TN-P-24440,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Ethridge,24460,0.0275,TN-P-24460,sales,1996-03-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Etowah,24480,0.0275,TN-P-24480,sales,2020-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Fairview,25440,0.0275,TN-P-25440,sales,2004-04-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,Farragut,94702,0.0225,TN-P-94702,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Farragut,95305,0.02,TN-P-95305,sales,2005-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,Fayetteville,25920,0.025,TN-P-25920,sales,1992-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Finger,26160,0.0225,TN-P-26160,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Forest Hills,27020,0.0175,TN-P-27020,food,2026-11-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-10-23
@@ -14548,7 +14555,12 @@ TN,city,Germantown,28960,0.0275,TN-P-28960,sales,2012-10-01,https://www.streamli
 TN,city,Gibson,29020,0.0275,TN-P-29020,sales,2012-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Gilt Edge,29160,0.0225,TN-P-29160,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Gleason,29300,0.0275,TN-P-29300,sales,1998-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,Goodlettsville,91905,0.0175,TN-P-91905,food,2026-11-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Goodlettsville,91905,0.0225,TN-P-91905,sales,2026-11-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Goodlettsville,98307,0.0225,TN-P-98307,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,Gordonsville,30120,0.0275,TN-P-30120,sales,2000-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,Grand Junction,92410,0.0225,TN-P-92410,sales,1990-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Grand Junction,93502,0.0275,TN-P-93502,sales,2002-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,Graysville,30760,0.0275,TN-P-30760,sales,2008-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Greenback,30880,0.02,TN-P-30880,sales,1998-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Greenbrier,30960,0.0275,TN-P-30960,sales,2007-08-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
@@ -14569,6 +14581,8 @@ TN,city,Hohenwald,35160,0.0275,TN-P-35160,sales,2022-11-01,https://www.streamlin
 TN,city,Hollow Rock,35280,0.0275,TN-P-35280,sales,1997-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Hornbeak,36000,0.0275,TN-P-36000,sales,2000-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Hornsby,36080,0.0275,TN-P-36080,sales,2002-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,Humboldt,92705,0.0275,TN-P-92705,sales,2012-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Humboldt,95705,0.0275,TN-P-95705,sales,1990-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,Huntingdon,36580,0.0275,TN-P-36580,sales,1997-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Huntland,36600,0.0225,TN-P-36600,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Huntsville,36640,0.0225,TN-P-36640,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
@@ -14578,8 +14592,15 @@ TN,city,Jamestown,37780,0.025,TN-P-37780,sales,1992-10-01,https://www.streamline
 TN,city,Jasper,37820,0.0275,TN-P-37820,sales,2006-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Jefferson City,37960,0.0275,TN-P-37960,sales,2008-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Jellico,38020,0.0225,TN-P-38020,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,Johnson City,91003,0.0275,TN-P-91003,sales,2009-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Johnson City,98206,0.0225,TN-P-98206,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Johnson City,99002,0.025,TN-P-99002,sales,1994-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,Jonesborough,38540,0.025,TN-P-38540,sales,1994-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,Kenton,92710,0.0275,TN-P-92710,sales,2012-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Kenton,96603,0.0275,TN-P-96603,sales,2000-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,Kimball,39400,0.0275,TN-P-39400,sales,2006-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,Kingsport,93706,0.0275,TN-P-93706,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Kingsport,98204,0.025,TN-P-98204,sales,1992-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,Kingston,39620,0.025,TN-P-39620,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Kingston Springs,39660,0.0275,TN-P-39660,sales,1998-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Knoxville,40000,0.0225,TN-P-40000,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
@@ -14613,6 +14634,9 @@ TN,city,Mason,46420,0.0225,TN-P-46420,sales,1989-01-01,https://www.streamlinedsa
 TN,city,Maury City,46540,0.0275,TN-P-46540,sales,1996-06-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Maynardville,46700,0.0225,TN-P-46700,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,McEwen,44840,0.0275,TN-P-44840,sales,2011-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,McKenzie,90906,0.0275,TN-P-90906,sales,1997-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,McKenzie,94005,0.0275,TN-P-94005,sales,2015-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,McKenzie,99206,0.0275,TN-P-99206,sales,1998-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,McLemoresville,45000,0.0275,TN-P-45000,sales,1997-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,McMinnville,45100,0.0275,TN-P-45100,sales,2003-11-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Medina,47000,0.0275,TN-P-47000,sales,2012-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
@@ -14621,9 +14645,16 @@ TN,city,Memphis,48000,0.0275,TN-P-48000,sales,2020-01-01,https://www.streamlined
 TN,city,Michie,48180,0.0225,TN-P-48180,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Middleton,48340,0.0275,TN-P-48340,sales,2002-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Milan,48660,0.0275,TN-P-48660,sales,2012-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,Milledgeville,91203,0.0275,TN-P-91203,sales,1995-06-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Milledgeville,93602,0.0275,TN-P-93602,sales,2015-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Milledgeville,95505,0.0225,TN-P-95505,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Millersville,97409,0.0275,TN-P-97409,sales,2007-08-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Millersville,98308,0.0225,TN-P-98308,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,Millington,49060,0.0275,TN-P-49060,sales,2012-12-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Minor Hill,49360,0.0275,TN-P-49360,sales,2025-02-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Mitchellville,49460,0.0225,TN-P-49460,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,Monteagle,93104,0.0225,TN-P-93104,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Monteagle,95807,0.0275,TN-P-95807,sales,2006-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,Monterey,49760,0.0275,TN-P-49760,sales,1999-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Morrison,50220,0.0275,TN-P-50220,sales,2004-04-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Morristown,50280,0.0275,TN-P-50280,sales,2009-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
@@ -14649,9 +14680,14 @@ TN,city,Normandy,53580,0.0275,TN-P-53580,sales,2001-08-01,https://www.streamline
 TN,city,Norris,53600,0.0275,TN-P-53600,sales,2006-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Oak Hill,54780,0.0175,TN-P-54780,food,2026-11-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-10-23
 TN,city,Oak Hill,54780,0.0225,TN-P-54780,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,Oak Ridge,90104,0.0275,TN-P-90104,sales,2006-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Oak Ridge,97303,0.0275,TN-P-97303,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,Oakdale,54280,0.02,TN-P-54280,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Oakland,54920,0.0275,TN-P-54920,sales,2019-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Obion,55240,0.0275,TN-P-55240,sales,2000-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,Oliver Springs,90105,0.0275,TN-P-90105,sales,2006-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Oliver Springs,96503,0.0275,TN-P-96503,sales,2003-08-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Oliver Springs,97304,0.0275,TN-P-97304,sales,2003-08-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,Oneida,55860,0.0225,TN-P-55860,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Orlinda,56020,0.0275,TN-P-56020,sales,2007-08-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Orme,56040,0.0275,TN-P-56040,sales,2006-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
@@ -14661,6 +14697,8 @@ TN,city,Parker's Crossroads,56870,0.0275,TN-P-56870,sales,1997-10-01,https://www
 TN,city,Parrottsville,57040,0.0275,TN-P-57040,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Parsons,57080,0.025,TN-P-57080,sales,1998-02-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Pegram,57480,0.0275,TN-P-57480,sales,2003-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,Petersburg,95202,0.025,TN-P-95202,sales,1992-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Petersburg,95904,0.0225,TN-P-95904,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,Philadelphia,57900,0.02,TN-P-57900,sales,1998-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Pigeon Forge,58080,0.0275,TN-P-58080,sales,2009-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Pikeville,58120,0.0225,TN-P-58120,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
@@ -14669,6 +14707,8 @@ TN,city,Pittman Center,58940,0.0275,TN-P-58940,sales,2009-07-01,https://www.stre
 TN,city,Plainview,59020,0.0225,TN-P-59020,sales,1992-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Pleasant Hill,59240,0.0275,TN-P-59240,sales,1999-09-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Pleasant View,59560,0.0225,TN-P-59560,sales,1996-08-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,Portland,97411,0.0275,TN-P-97411,sales,2007-08-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Portland,98303,0.0275,TN-P-98303,sales,2026-08-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,Powells Crossroads,60500,0.0275,TN-P-60500,sales,2006-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Pulaski,61040,0.0275,TN-P-61040,sales,2008-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Puryear,61160,0.0275,TN-P-61160,sales,2015-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
@@ -14677,10 +14717,15 @@ TN,city,Red Bank,61960,0.0225,TN-P-61960,sales,2004-07-01,https://www.streamline
 TN,city,Red Boiling Springs,62000,0.0275,TN-P-62000,sales,2019-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Ridgely,63060,0.0275,TN-P-63060,sales,1997-03-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Ridgeside,63080,0.0225,TN-P-63080,sales,2004-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,Ridgetop,91908,0.0175,TN-P-91908,food,2026-11-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Ridgetop,91908,0.0225,TN-P-91908,sales,2026-11-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Ridgetop,97406,0.0275,TN-P-97406,sales,2007-08-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,Ripley,63340,0.0275,TN-P-63340,sales,1995-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Rives,63800,0.0275,TN-P-63800,sales,2000-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Rockford,64160,0.0275,TN-P-64160,sales,2014-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Rockwood,64440,0.025,TN-P-64440,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,Rocky Top,90102,0.0275,TN-P-90102,sales,2006-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Rocky Top,90705,0.0275,TN-P-90705,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,Rogersville,64820,0.0275,TN-P-64820,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Rossville,65240,0.0275,TN-P-65240,sales,2020-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Rutherford,65760,0.0275,TN-P-65760,sales,2012-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
@@ -14690,11 +14735,15 @@ TN,city,Samburg,66360,0.0275,TN-P-66360,sales,2000-05-01,https://www.streamlined
 TN,city,Sardis,66660,0.0275,TN-P-66660,sales,1997-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Saulsbury,66680,0.0275,TN-P-66680,sales,2002-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Savannah,66720,0.0275,TN-P-66720,sales,2015-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,Scotts Hill,92003,0.025,TN-P-92003,sales,1998-02-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Scotts Hill,93903,0.0275,TN-P-93903,sales,1997-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,Selmer,66940,0.0225,TN-P-66940,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Sevierville,67120,0.0275,TN-P-67120,sales,2009-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Sharon,67540,0.0275,TN-P-67540,sales,1998-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Shelbyville,67760,0.0275,TN-P-67760,sales,2001-08-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Signal Mountain,68540,0.0225,TN-P-68540,sales,2004-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,Silerton,91204,0.0275,TN-P-91204,sales,1995-06-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Silerton,93507,0.0275,TN-P-93507,sales,2002-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,Slayden,69080,0.0275,TN-P-69080,sales,2001-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Smithville,69320,0.0275,TN-P-69320,sales,2007-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Smyrna,69420,0.0275,TN-P-69420,sales,2000-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
@@ -14707,12 +14756,16 @@ TN,city,South Pittsburg,70060,0.0275,TN-P-70060,sales,2006-05-01,https://www.str
 TN,city,Sparta,70180,0.0275,TN-P-70180,sales,2019-11-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Spencer,70240,0.0275,TN-P-70240,sales,1989-09-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Spring City,70400,0.0275,TN-P-70400,sales,2008-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,Spring Hill,96003,0.0275,TN-P-96003,sales,2020-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Spring Hill,99404,0.0275,TN-P-99404,sales,2018-04-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,Springfield,70500,0.0275,TN-P-70500,sales,2007-08-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,St. Joseph,66160,0.0275,TN-P-66160,sales,1996-03-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Stanton,70820,0.0275,TN-P-70820,sales,1998-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Stantonville,70840,0.0225,TN-P-70840,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Sunbright,72140,0.0275,TN-P-72140,sales,1999-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Surgoinsville,72380,0.0275,TN-P-72380,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,Sweetwater,95406,0.0275,TN-P-95406,sales,2011-08-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Sweetwater,96202,0.0275,TN-P-96202,sales,2011-08-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,Tazewell,73120,0.0225,TN-P-73120,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Tellico Plains,73260,0.0225,TN-P-73260,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Tennessee Ridge,73460,0.0275,TN-P-73460,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
@@ -14724,7 +14777,11 @@ TN,city,Townsend,74860,0.0275,TN-P-74860,sales,2014-07-01,https://www.streamline
 TN,city,Tracy City,74880,0.0225,TN-P-74880,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Trenton,75000,0.0275,TN-P-75000,sales,2012-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Trezevant,75100,0.0275,TN-P-75100,sales,1997-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,Trimble,92303,0.0275,TN-P-92303,sales,1991-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Trimble,96610,0.0275,TN-P-96610,sales,2000-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,Troy,75240,0.0275,TN-P-75240,sales,2000-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,Tullahoma,91602,0.0275,TN-P-91602,sales,2007-04-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Tullahoma,92606,0.0225,TN-P-92606,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,Tusculum,75560,0.0275,TN-P-75560,sales,2000-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Unicoi,75820,0.0275,TN-P-75820,sales,1994-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Union City,75940,0.0275,TN-P-75940,sales,2000-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
@@ -14734,11 +14791,17 @@ TN,city,Vonore,77480,0.0225,TN-P-77480,sales,1989-01-01,https://www.streamlineds
 TN,city,Walden,77540,0.0225,TN-P-77540,sales,2004-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Wartburg,78100,0.0275,TN-P-78100,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Wartrace,78120,0.0275,TN-P-78120,sales,2001-08-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,Watauga,91002,0.0275,TN-P-91002,sales,2009-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,Watauga,99003,0.025,TN-P-99003,sales,1995-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,Watertown,78320,0.0275,TN-P-78320,sales,2020-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Waverly,78560,0.0275,TN-P-78560,sales,2011-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Waynesboro,78600,0.0275,TN-P-78600,sales,1998-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Westmoreland,79420,0.0225,TN-P-79420,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,White Bluff,79980,0.0275,TN-P-79980,sales,2001-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
+TN,city,White House,97407,0.0275,TN-P-97407,sales,2007-08-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,White House,98306,0.0275,TN-P-98306,sales,1999-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,White Pine,93202,0.0275,TN-P-93202,sales,2009-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
+TN,city,White Pine,94503,0.0275,TN-P-94503,sales,2008-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2026Q4AUG21.csv,2026-12-02
 TN,city,Whiteville,80540,0.0275,TN-P-80540,sales,2002-07-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Whitwell,80620,0.0275,TN-P-80620,sales,2006-05-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
 TN,city,Williston,81020,0.0225,TN-P-81020,sales,1989-01-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/TNR2025Q1MAR07.csv,2026-05-18
