@@ -9679,8 +9679,10 @@ LA,city,Minden,6001,0.055,LA-6001,sales,2017-01-01,https://lulstb.com/,2026-05-1
 LA,city,Montpelier,4602,0.06,LA-4602,sales,2016-10-01,https://lulstb.com/,2026-12-02
 LA,city,Mooringsport,0905,0.0535,LA-0905,sales,2026-01-01,https://lulstb.com/,2026-11-06
 LA,city,Moreauville,0504,0.0475,LA-0504,sales,2012-01-01,https://lulstb.com/,2026-11-06
+LA,city,Natchez,3507,0.05,LA-3507,sales,2017-07-01,https://lulstb.com/,2026-12-03
 LA,city,New Iberia,2304,0.055,LA-2304,sales,2025-07-01,https://lulstb.com/,2026-05-18
 LA,city,Newellton,5401,0.065,LA-5401,sales,2024-01-01,https://lulstb.com/,2026-11-06
+LA,city,North Hodge,2504,0.05,LA-2504,sales,2008-06-01,https://lulstb.com/,2026-12-03
 LA,city,Oak Ridge,3407,0.035,LA-3407,sales,2011-01-01,https://lulstb.com/,2026-11-06
 LA,city,Oil City,0902,0.0535,LA-0902,sales,2026-01-01,https://lulstb.com/,2026-11-06
 LA,city,Olla Sales,3002,0.04,LA-3002,sales,2023-07-01,https://lulstb.com/,2026-11-06
@@ -9733,6 +9735,7 @@ LA,city,Town of Killian,3216,0.05,LA-3216,sales,2026-10-01,https://lulstb.com/,2
 LA,city,Town of Kinder,0205,0.06,LA-0205,sales,2010-01-01,https://lulstb.com/,2026-11-06
 LA,city,Town of Krotz Springs & Parish,4908,0.0455,LA-4908,sales,2018-01-01,https://lulstb.com/,2026-11-06
 LA,city,Town of Lake Authur,2704,0.06,LA-2704,sales,2026-04-01,https://lulstb.com/,2026-11-06
+LA,city,Town of Leonville,4911,0.0355,LA-4911,sales,2018-01-01,https://lulstb.com/,2026-12-03
 LA,city,Town of Livonia,3904,0.0525,LA-3904,sales,2024-07-01,https://lulstb.com/,2026-11-06
 LA,city,Town of Lutcher,4702,0.045,LA-4702,sales,2014-01-01,https://lulstb.com/,2026-09-29
 LA,city,Town of Mamou,2003,0.06,LA-2003,sales,2008-06-01,https://lulstb.com/,2026-11-06
@@ -9747,6 +9750,7 @@ LA,city,Town of Port Barre & Parish,4905,0.0575,LA-4905,sales,2018-01-01,https:/
 LA,city,Town of Rayville,4201,0.0575,LA-4201,sales,2024-07-01,https://lulstb.com/,2026-05-18
 LA,city,Town of Richwood,3704,0.055,LA-3704,sales,2013-07-01,https://lulstb.com/,2026-11-06
 LA,city,Town of Roseland,5305,0.06,LA-5305,sales,2025-04-01,https://lulstb.com/,2026-11-06
+LA,city,Town of Rosepine,5804,0.055,LA-5804,sales,2012-01-01,https://lulstb.com/,2026-12-03
 LA,city,Town of Sterlington,3703,0.065,LA-3703,sales,2016-04-01,https://lulstb.com/,2026-11-06
 LA,city,Town of Sunset & Parish,4904,0.0555,LA-4904,sales,2018-01-01,https://lulstb.com/,2026-11-06
 LA,city,Town of Ville Platte,2001,0.06,LA-2001,sales,2008-06-01,https://lulstb.com/,2026-05-18
@@ -9759,8 +9763,10 @@ LA,city,Tullos Sales,3003,0.045,LA-3003,sales,2023-07-01,https://lulstb.com/,202
 LA,city,VILLAGE OF ATHENS,1404,0.04625,LA-1404,sales,2015-07-01,https://lulstb.com/,2026-11-06
 LA,city,Vidalia Sales,1501,0.0475,LA-1501,sales,2009-01-01,https://lulstb.com/,2026-05-18
 LA,city,Village of   Castor,0705,0.04,LA-0705,sales,2013-01-01,https://lulstb.com/,2026-11-06
+LA,city,Village of   Tangipahoa,5307,0.055,LA-5307,sales,2021-07-01,https://lulstb.com/,2026-12-03
 LA,city,Village of   Tickfaw,5308,0.055,LA-5308,sales,2021-07-01,https://lulstb.com/,2026-11-06
 LA,city,Village of  Creola,2204,0.06,LA-2204,sales,2008-09-01,https://lulstb.com/,2026-12-02
+LA,city,Village of  Turkey Creek,2006,0.06,LA-2006,sales,2008-06-01,https://lulstb.com/,2026-12-03
 LA,city,Village of Cankton & Parish,4906,0.0455,LA-4906,sales,2018-01-01,https://lulstb.com/,2026-11-06
 LA,city,Village of Chataignier,2005,0.06,LA-2005,sales,2008-06-01,https://lulstb.com/,2026-11-06
 LA,city,Village of Choudrant,3104,0.0475,LA-3104,sales,2020-10-01,https://lulstb.com/,2026-12-02
@@ -11655,6 +11661,7 @@ MO,special_district,2118 Chouteau TDD + Chouteau Avenue Corridor CID,,0.02,MO-D-
 MO,special_district,212 South Grand TDD + 212 South Grand CID,,0.02,MO-D-65000-510-001,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,2350 South Grand CID,,0.01,MO-D-65000-510-054,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,23rd And Sterling CID,,0.01,MO-D-35000-095-009,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-07
+MO,special_district,31 Street CID + Kansas City Main Street Rail TDD,,0.02,MO-D-38000-095-055,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-12-03
 MO,special_district,39th Street TDD,,0.00125,MO-D-35000-095-001,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-07
 MO,special_district,39th Street TDD + Crackerneck Center CID,,0.01125,MO-D-35000-095-003,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-07
 MO,special_district,39th Street TDD + Crackerneck Creek TDD,,0.01125,MO-D-35000-095-004,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-07
@@ -12348,11 +12355,6 @@ NE,city,Wymore,53835,0.015,NE-P-53835,sales,2006-10-01,https://www.streamlinedsa
 NE,city,Wynot,53905,0.015,NE-P-53905,sales,2023-04-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/NER2026Q2FEB25.zip,2026-05-18
 NE,city,York,54045,0.02,NE-P-54045,sales,2015-04-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/NER2026Q2FEB25.zip,2026-05-18
 NE,county,Dakota,043,0.005,NE-C-043,sales,2015-04-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/NER2026Q2FEB25.zip,2026-05-18
-NE,special_district,Special District GL801,GL801,0.055,NE-S-GL801,sales,2024-04-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/NER2026Q3MAY26.zip,2026-06-02
-NE,special_district,Special District GL802,GL802,0.055,NE-S-GL802,sales,2025-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/NER2026Q3MAY26.zip,2026-06-02
-NE,special_district,Special District GL803,GL803,0.055,NE-S-GL803,sales,2025-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/NER2026Q3MAY26.zip,2026-06-02
-NE,special_district,Special District GL804,GL804,0.055,NE-S-GL804,sales,2025-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/NER2026Q3MAY26.zip,2026-06-02
-NE,special_district,Special District GL805,GL805,0.055,NE-S-GL805,sales,2025-10-01,https://www.streamlinedsalestax.org/ratesandboundry/Rates/NER2026Q3MAY26.zip,2026-06-02
 NM,special_district,19 Pueblos District (Aisd Property),02-906,0.02875,NM-02-906,sales,2026-07-01,https://services5.arcgis.com/f4lpEvI6fkgVYigk/arcgis/rest/services/New_Mexico_gross_receipts_tax_July_2026_June_2027_pub_WM/FeatureServer/2,2026-09-21
 NM,special_district,Alamogordo,15-116,0.033125,NM-15-116,sales,2026-07-01,https://services5.arcgis.com/f4lpEvI6fkgVYigk/arcgis/rest/services/New_Mexico_gross_receipts_tax_July_2026_June_2027_pub_WM/FeatureServer/2,2026-11-12
 NM,special_district,Alamogordo Land (D),15-322,0.01375,NM-15-322,sales,2025-07-01,https://services5.arcgis.com/f4lpEvI6fkgVYigk/arcgis/rest/services/New_Mexico_Gross_Receipts_Location_Codes_and_Rates_July_2025_June_2026/FeatureServer/65,2026-05-18

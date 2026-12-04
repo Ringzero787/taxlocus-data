@@ -116162,6 +116162,18 @@
   {
     "state": "LA",
     "jurisdiction_type": "city",
+    "name": "Natchez",
+    "fips_code": "3507",
+    "rate": 0.05,
+    "source_key": "LA-3507",
+    "rate_type": "sales",
+    "effective_date": "2017-07-01",
+    "source_url": "https://lulstb.com/",
+    "retrieved_at": "2026-12-03"
+  },
+  {
+    "state": "LA",
+    "jurisdiction_type": "city",
     "name": "New Iberia",
     "fips_code": "2304",
     "rate": 0.055,
@@ -116182,6 +116194,18 @@
     "effective_date": "2024-01-01",
     "source_url": "https://lulstb.com/",
     "retrieved_at": "2026-11-06"
+  },
+  {
+    "state": "LA",
+    "jurisdiction_type": "city",
+    "name": "North Hodge",
+    "fips_code": "2504",
+    "rate": 0.05,
+    "source_key": "LA-2504",
+    "rate_type": "sales",
+    "effective_date": "2008-06-01",
+    "source_url": "https://lulstb.com/",
+    "retrieved_at": "2026-12-03"
   },
   {
     "state": "LA",
@@ -116810,6 +116834,18 @@
   {
     "state": "LA",
     "jurisdiction_type": "city",
+    "name": "Town of Leonville",
+    "fips_code": "4911",
+    "rate": 0.0355,
+    "source_key": "LA-4911",
+    "rate_type": "sales",
+    "effective_date": "2018-01-01",
+    "source_url": "https://lulstb.com/",
+    "retrieved_at": "2026-12-03"
+  },
+  {
+    "state": "LA",
+    "jurisdiction_type": "city",
     "name": "Town of Livonia",
     "fips_code": "3904",
     "rate": 0.0525,
@@ -116978,6 +117014,18 @@
   {
     "state": "LA",
     "jurisdiction_type": "city",
+    "name": "Town of Rosepine",
+    "fips_code": "5804",
+    "rate": 0.055,
+    "source_key": "LA-5804",
+    "rate_type": "sales",
+    "effective_date": "2012-01-01",
+    "source_url": "https://lulstb.com/",
+    "retrieved_at": "2026-12-03"
+  },
+  {
+    "state": "LA",
+    "jurisdiction_type": "city",
     "name": "Town of Sterlington",
     "fips_code": "3703",
     "rate": 0.065,
@@ -117122,6 +117170,18 @@
   {
     "state": "LA",
     "jurisdiction_type": "city",
+    "name": "Village of   Tangipahoa",
+    "fips_code": "5307",
+    "rate": 0.055,
+    "source_key": "LA-5307",
+    "rate_type": "sales",
+    "effective_date": "2021-07-01",
+    "source_url": "https://lulstb.com/",
+    "retrieved_at": "2026-12-03"
+  },
+  {
+    "state": "LA",
+    "jurisdiction_type": "city",
     "name": "Village of   Tickfaw",
     "fips_code": "5308",
     "rate": 0.055,
@@ -117142,6 +117202,18 @@
     "effective_date": "2008-09-01",
     "source_url": "https://lulstb.com/",
     "retrieved_at": "2026-12-02"
+  },
+  {
+    "state": "LA",
+    "jurisdiction_type": "city",
+    "name": "Village of  Turkey Creek",
+    "fips_code": "2006",
+    "rate": 0.06,
+    "source_key": "LA-2006",
+    "rate_type": "sales",
+    "effective_date": "2008-06-01",
+    "source_url": "https://lulstb.com/",
+    "retrieved_at": "2026-12-03"
   },
   {
     "state": "LA",
@@ -139874,6 +139946,18 @@
   {
     "state": "MO",
     "jurisdiction_type": "special_district",
+    "name": "31 Street CID + Kansas City Main Street Rail TDD",
+    "fips_code": null,
+    "rate": 0.02,
+    "source_key": "MO-D-38000-095-055",
+    "rate_type": "sales",
+    "effective_date": "2026-10-01",
+    "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
+    "retrieved_at": "2026-12-03"
+  },
+  {
+    "state": "MO",
+    "jurisdiction_type": "special_district",
     "name": "39th Street TDD",
     "fips_code": null,
     "rate": 0.00125,
@@ -148186,66 +148270,6 @@
     "effective_date": "2015-04-01",
     "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/NER2026Q2FEB25.zip",
     "retrieved_at": "2026-05-18"
-  },
-  {
-    "state": "NE",
-    "jurisdiction_type": "special_district",
-    "name": "Special District GL801",
-    "fips_code": "GL801",
-    "rate": 0.055,
-    "source_key": "NE-S-GL801",
-    "rate_type": "sales",
-    "effective_date": "2024-04-01",
-    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/NER2026Q3MAY26.zip",
-    "retrieved_at": "2026-06-02"
-  },
-  {
-    "state": "NE",
-    "jurisdiction_type": "special_district",
-    "name": "Special District GL802",
-    "fips_code": "GL802",
-    "rate": 0.055,
-    "source_key": "NE-S-GL802",
-    "rate_type": "sales",
-    "effective_date": "2025-10-01",
-    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/NER2026Q3MAY26.zip",
-    "retrieved_at": "2026-06-02"
-  },
-  {
-    "state": "NE",
-    "jurisdiction_type": "special_district",
-    "name": "Special District GL803",
-    "fips_code": "GL803",
-    "rate": 0.055,
-    "source_key": "NE-S-GL803",
-    "rate_type": "sales",
-    "effective_date": "2025-10-01",
-    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/NER2026Q3MAY26.zip",
-    "retrieved_at": "2026-06-02"
-  },
-  {
-    "state": "NE",
-    "jurisdiction_type": "special_district",
-    "name": "Special District GL804",
-    "fips_code": "GL804",
-    "rate": 0.055,
-    "source_key": "NE-S-GL804",
-    "rate_type": "sales",
-    "effective_date": "2025-10-01",
-    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/NER2026Q3MAY26.zip",
-    "retrieved_at": "2026-06-02"
-  },
-  {
-    "state": "NE",
-    "jurisdiction_type": "special_district",
-    "name": "Special District GL805",
-    "fips_code": "GL805",
-    "rate": 0.055,
-    "source_key": "NE-S-GL805",
-    "rate_type": "sales",
-    "effective_date": "2025-10-01",
-    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/NER2026Q3MAY26.zip",
-    "retrieved_at": "2026-06-02"
   },
   {
     "state": "NM",
