@@ -140102,6 +140102,18 @@
   {
     "state": "MO",
     "jurisdiction_type": "special_district",
+    "name": "Airport Plaza CID",
+    "fips_code": null,
+    "rate": 0.01,
+    "source_key": "MO-D-70000-077-001",
+    "rate_type": "sales",
+    "effective_date": "2026-10-01",
+    "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
+    "retrieved_at": "2026-12-04"
+  },
+  {
+    "state": "MO",
+    "jurisdiction_type": "special_district",
     "name": "Antioch Center CID",
     "fips_code": null,
     "rate": 0.01,
@@ -140186,6 +140198,18 @@
   {
     "state": "MO",
     "jurisdiction_type": "special_district",
+    "name": "Brentwood Center N/S CID",
+    "fips_code": null,
+    "rate": 0.01,
+    "source_key": "MO-D-70000-077-014",
+    "rate_type": "sales",
+    "effective_date": "2026-10-01",
+    "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
+    "retrieved_at": "2026-12-04"
+  },
+  {
+    "state": "MO",
+    "jurisdiction_type": "special_district",
     "name": "Brighton Creek Commons CID",
     "fips_code": null,
     "rate": 0.01,
@@ -140230,6 +140254,18 @@
     "effective_date": "2026-10-01",
     "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
     "retrieved_at": "2026-11-07"
+  },
+  {
+    "state": "MO",
+    "jurisdiction_type": "special_district",
+    "name": "Brody Corners CID",
+    "fips_code": null,
+    "rate": 0.01,
+    "source_key": "MO-D-70000-077-026",
+    "rate_type": "sales",
+    "effective_date": "2026-10-01",
+    "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
+    "retrieved_at": "2026-12-04"
   },
   {
     "state": "MO",
@@ -140402,6 +140438,30 @@
   {
     "state": "MO",
     "jurisdiction_type": "special_district",
+    "name": "College Station CID + Downtown Springfield CID",
+    "fips_code": null,
+    "rate": 0.015,
+    "source_key": "MO-D-70000-077-004",
+    "rate_type": "sales",
+    "effective_date": "2026-10-01",
+    "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
+    "retrieved_at": "2026-12-04"
+  },
+  {
+    "state": "MO",
+    "jurisdiction_type": "special_district",
+    "name": "College Station CID + Downtown Springfield CID + College Station TDD",
+    "fips_code": null,
+    "rate": 0.025,
+    "source_key": "MO-D-70000-077-005",
+    "rate_type": "sales",
+    "effective_date": "2026-10-01",
+    "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
+    "retrieved_at": "2026-12-04"
+  },
+  {
+    "state": "MO",
+    "jurisdiction_type": "special_district",
     "name": "Columbia Mall TDD",
     "fips_code": null,
     "rate": 0.005,
@@ -140414,6 +140474,18 @@
   {
     "state": "MO",
     "jurisdiction_type": "special_district",
+    "name": "Commercial Street CID",
+    "fips_code": null,
+    "rate": 0.005,
+    "source_key": "MO-D-70000-077-002",
+    "rate_type": "sales",
+    "effective_date": "2026-10-01",
+    "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
+    "retrieved_at": "2026-12-04"
+  },
+  {
+    "state": "MO",
+    "jurisdiction_type": "special_district",
     "name": "Conley Road TDD",
     "fips_code": null,
     "rate": 0.01,
@@ -140422,6 +140494,18 @@
     "effective_date": "2026-10-01",
     "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
     "retrieved_at": "2026-11-07"
+  },
+  {
+    "state": "MO",
+    "jurisdiction_type": "special_district",
+    "name": "Cottles Range CID",
+    "fips_code": null,
+    "rate": 0.00625,
+    "source_key": "MO-D-70000-077-024",
+    "rate_type": "sales",
+    "effective_date": "2026-10-01",
+    "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
+    "retrieved_at": "2026-12-04"
   },
   {
     "state": "MO",
@@ -140558,6 +140642,30 @@
   {
     "state": "MO",
     "jurisdiction_type": "special_district",
+    "name": "Downtown Springfield CID",
+    "fips_code": null,
+    "rate": 0.005,
+    "source_key": "MO-D-70000-077-003",
+    "rate_type": "sales",
+    "effective_date": "2026-10-01",
+    "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
+    "retrieved_at": "2026-12-04"
+  },
+  {
+    "state": "MO",
+    "jurisdiction_type": "special_district",
+    "name": "East-West Arterial TDD",
+    "fips_code": null,
+    "rate": 0.005,
+    "source_key": "MO-D-70000-077-010",
+    "rate_type": "sales",
+    "effective_date": "2026-10-01",
+    "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
+    "retrieved_at": "2026-12-04"
+  },
+  {
+    "state": "MO",
+    "jurisdiction_type": "special_district",
     "name": "Edgewood Farms CID",
     "fips_code": null,
     "rate": 0.01,
@@ -140678,6 +140786,18 @@
   {
     "state": "MO",
     "jurisdiction_type": "special_district",
+    "name": "Galloway CID",
+    "fips_code": null,
+    "rate": 0.01,
+    "source_key": "MO-D-70000-077-017",
+    "rate_type": "sales",
+    "effective_date": "2026-10-01",
+    "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
+    "retrieved_at": "2026-12-04"
+  },
+  {
+    "state": "MO",
+    "jurisdiction_type": "special_district",
     "name": "Georgian Square CID",
     "fips_code": null,
     "rate": 0.01,
@@ -140698,6 +140818,30 @@
     "effective_date": "2026-10-01",
     "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
     "retrieved_at": "2026-11-06"
+  },
+  {
+    "state": "MO",
+    "jurisdiction_type": "special_district",
+    "name": "Glenstone And Kearney CID",
+    "fips_code": null,
+    "rate": 0.01,
+    "source_key": "MO-D-70000-077-020",
+    "rate_type": "sales",
+    "effective_date": "2026-10-01",
+    "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
+    "retrieved_at": "2026-12-04"
+  },
+  {
+    "state": "MO",
+    "jurisdiction_type": "special_district",
+    "name": "Glenstone Marketplace CID",
+    "fips_code": null,
+    "rate": 0.01,
+    "source_key": "MO-D-70000-077-016",
+    "rate_type": "sales",
+    "effective_date": "2026-10-01",
+    "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
+    "retrieved_at": "2026-12-04"
   },
   {
     "state": "MO",
@@ -140842,6 +140986,30 @@
     "effective_date": "2026-10-01",
     "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
     "retrieved_at": "2026-11-06"
+  },
+  {
+    "state": "MO",
+    "jurisdiction_type": "special_district",
+    "name": "James River Commons CID",
+    "fips_code": null,
+    "rate": 0.01,
+    "source_key": "MO-D-70000-077-006",
+    "rate_type": "sales",
+    "effective_date": "2026-10-01",
+    "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
+    "retrieved_at": "2026-12-04"
+  },
+  {
+    "state": "MO",
+    "jurisdiction_type": "special_district",
+    "name": "Kansas And Kearney CID",
+    "fips_code": null,
+    "rate": 0.01,
+    "source_key": "MO-D-70000-077-018",
+    "rate_type": "sales",
+    "effective_date": "2026-10-01",
+    "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
+    "retrieved_at": "2026-12-04"
   },
   {
     "state": "MO",
@@ -141158,6 +141326,18 @@
   {
     "state": "MO",
     "jurisdiction_type": "special_district",
+    "name": "Northwest Area CID",
+    "fips_code": null,
+    "rate": 0.005,
+    "source_key": "MO-D-70000-077-008",
+    "rate_type": "sales",
+    "effective_date": "2026-10-01",
+    "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
+    "retrieved_at": "2026-12-04"
+  },
+  {
+    "state": "MO",
+    "jurisdiction_type": "special_district",
     "name": "Northwoods TDD",
     "fips_code": null,
     "rate": 0.005,
@@ -141302,6 +141482,30 @@
   {
     "state": "MO",
     "jurisdiction_type": "special_district",
+    "name": "Ridge At Ward Branch CID",
+    "fips_code": null,
+    "rate": 0.01,
+    "source_key": "MO-D-70000-077-019",
+    "rate_type": "sales",
+    "effective_date": "2026-10-01",
+    "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
+    "retrieved_at": "2026-12-04"
+  },
+  {
+    "state": "MO",
+    "jurisdiction_type": "special_district",
+    "name": "Ridge At Ward Branch CID + Ridge At Ward Branch TDD",
+    "fips_code": null,
+    "rate": 0.02,
+    "source_key": "MO-D-70000-077-022",
+    "rate_type": "sales",
+    "effective_date": "2026-10-01",
+    "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
+    "retrieved_at": "2026-12-04"
+  },
+  {
+    "state": "MO",
+    "jurisdiction_type": "special_district",
     "name": "Riverfront Hotel CID",
     "fips_code": null,
     "rate": 0.01,
@@ -141326,6 +141530,18 @@
   {
     "state": "MO",
     "jurisdiction_type": "special_district",
+    "name": "Sgf Sports CID",
+    "fips_code": null,
+    "rate": 0.01,
+    "source_key": "MO-D-70000-077-021",
+    "rate_type": "sales",
+    "effective_date": "2026-10-01",
+    "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
+    "retrieved_at": "2026-12-04"
+  },
+  {
+    "state": "MO",
+    "jurisdiction_type": "special_district",
     "name": "Shoppes At Stadium TDD",
     "fips_code": null,
     "rate": 0.01,
@@ -141334,6 +141550,18 @@
     "effective_date": "2026-10-01",
     "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
     "retrieved_at": "2026-11-07"
+  },
+  {
+    "state": "MO",
+    "jurisdiction_type": "special_district",
+    "name": "Shops At James River CID",
+    "fips_code": null,
+    "rate": 0.01,
+    "source_key": "MO-D-70000-077-009",
+    "rate_type": "sales",
+    "effective_date": "2026-10-01",
+    "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
+    "retrieved_at": "2026-12-04"
   },
   {
     "state": "MO",
@@ -141422,6 +141650,18 @@
   {
     "state": "MO",
     "jurisdiction_type": "special_district",
+    "name": "Springfield Plaza CID",
+    "fips_code": null,
+    "rate": 0.005,
+    "source_key": "MO-D-70000-077-013",
+    "rate_type": "sales",
+    "effective_date": "2026-10-01",
+    "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
+    "retrieved_at": "2026-12-04"
+  },
+  {
+    "state": "MO",
+    "jurisdiction_type": "special_district",
     "name": "St Charles Road TDD",
     "fips_code": null,
     "rate": 0.005,
@@ -141478,6 +141718,18 @@
     "effective_date": "2026-10-01",
     "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
     "retrieved_at": "2026-11-06"
+  },
+  {
+    "state": "MO",
+    "jurisdiction_type": "special_district",
+    "name": "Sunshine Towne Centre CID",
+    "fips_code": null,
+    "rate": 0.01,
+    "source_key": "MO-D-70000-077-025",
+    "rate_type": "sales",
+    "effective_date": "2026-10-01",
+    "source_url": "https://dor.mo.gov/pdf/rates/2026/october2026.xlsx",
+    "retrieved_at": "2026-12-04"
   },
   {
     "state": "MO",

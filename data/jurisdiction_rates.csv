@@ -11674,6 +11674,7 @@ MO,special_district,705 Olive CID + 705 Olive TDD,,0.02,MO-D-65000-510-056,sales
 MO,special_district,840 East Taylor CID,,0.01,MO-D-65000-510-003,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,89th And State Line CID,,0.01,MO-D-38000-095-046,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,9th And Central CID + Kansas City Main Street Rail TDD,,0.02,MO-D-38000-095-042,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
+MO,special_district,Airport Plaza CID,,0.01,MO-D-70000-077-001,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-12-04
 MO,special_district,Antioch Center CID,,0.01,MO-D-38000-047-002,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Armory CID,,0.01,MO-D-65000-510-076,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Arrowhead CID,,0.01,MO-D-35000-095-011,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-07
@@ -11681,10 +11682,12 @@ MO,special_district,Ballpark Village CID + Ballpark Village TDD,,0.02,MO-D-65000
 MO,special_district,Bevo CID,,0.01,MO-D-65000-510-080,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Blue Ridge Crossing-East CID,,0.01,MO-D-35000-095-018,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-07
 MO,special_district,Blue Ridge Town Centre TDD,,0.01,MO-D-15670-019-001,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-07
+MO,special_district,Brentwood Center N/S CID,,0.01,MO-D-70000-077-014,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-12-04
 MO,special_district,Brighton Creek Commons CID,,0.01,MO-D-38000-047-020,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Broadway Area CID + Kansas City Main Street Rail TDD,,0.02,MO-D-38000-095-032,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Broadway Hotel CID + Broadway Hotel TDD,,0.02,MO-D-65000-510-013,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Broadway-Fairview TDD,,0.005,MO-D-15670-019-002,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-07
+MO,special_district,Brody Corners CID,,0.01,MO-D-70000-077-026,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-12-04
 MO,special_district,Brookside CID,,0.005,MO-D-38000-095-005,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Brywood Centre CID,,0.01,MO-D-38000-095-006,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Business Loop CID,,0.005,MO-D-15670-019-015,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-07
@@ -11699,8 +11702,12 @@ MO,special_district,City Foundry CID + City Foundry TDD,,0.02,MO-D-65000-510-068
 MO,special_district,City Hospital Powerhouse CID + City Hospital Powerhouse TDD,,0.02,MO-D-65000-510-017,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,City Hospital Rpa 2 Phase 1 CID + City Hospital Laundry TDD,,0.02,MO-D-65000-510-016,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Clark Lane TDD,,0.01,MO-D-15670-019-017,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-07
+MO,special_district,College Station CID + Downtown Springfield CID,,0.015,MO-D-70000-077-004,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-12-04
+MO,special_district,College Station CID + Downtown Springfield CID + College Station TDD,,0.025,MO-D-70000-077-005,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-12-04
 MO,special_district,Columbia Mall TDD,,0.005,MO-D-15670-019-004,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-07
+MO,special_district,Commercial Street CID,,0.005,MO-D-70000-077-002,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-12-04
 MO,special_district,Conley Road TDD,,0.01,MO-D-15670-019-005,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-07
+MO,special_district,Cottles Range CID,,0.00625,MO-D-70000-077-024,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-12-04
 MO,special_district,Country Club Plaza TDD + Kansas City Main Street Rail TDD,,0.02,MO-D-38000-095-007,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Cozens/Mlk/Grand CID,,0.01,MO-D-65000-510-018,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Crackerneck Creek TDD,,0.01,MO-D-35000-095-005,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-07
@@ -11712,6 +11719,8 @@ MO,special_district,Cupples Station Building 9 CID,,0.01,MO-D-65000-510-021,sale
 MO,special_district,Cwe Business CID,,0.01,MO-D-65000-510-022,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Discovery Park TDD,,0.01,MO-D-15670-019-016,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-07
 MO,special_district,Downtown CID,,0.005,MO-D-15670-019-007,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-07
+MO,special_district,Downtown Springfield CID,,0.005,MO-D-70000-077-003,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-12-04
+MO,special_district,East-West Arterial TDD,,0.005,MO-D-70000-077-010,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-12-04
 MO,special_district,Edgewood Farms CID,,0.01,MO-D-38000-165-009,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Electric Park CID,,0.01,MO-D-38000-095-053,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Englewood CID,,0.01,MO-D-35000-095-012,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-07
@@ -11722,8 +11731,11 @@ MO,special_district,Fairmount CID,,0.01,MO-D-35000-095-017,sales,2026-10-01,http
 MO,special_district,Flintlock Plaza CID,,0.01,MO-D-38000-047-004,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Flintlock Shoppes CID,,0.01,MO-D-38000-047-005,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Forsyth Associates CID,,0.01,MO-D-65000-510-055,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
+MO,special_district,Galloway CID,,0.01,MO-D-70000-077-017,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-12-04
 MO,special_district,Georgian Square CID,,0.01,MO-D-65000-510-024,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Georgian Square CID + St Louis Food Hub TDD,,0.02,MO-D-65000-510-052,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
+MO,special_district,Glenstone And Kearney CID,,0.01,MO-D-70000-077-020,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-12-04
+MO,special_district,Glenstone Marketplace CID,,0.01,MO-D-70000-077-016,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-12-04
 MO,special_district,Grindstone Plaza TDD,,0.00625,MO-D-15670-019-008,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-07
 MO,special_district,Grove CID,,0.01,MO-D-65000-510-025,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Hadley Dean Building CID,,0.01,MO-D-65000-510-026,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
@@ -11736,6 +11748,8 @@ MO,special_district,Independence Event Center CID + 39th Street TDD,,0.01125,MO-
 MO,special_district,Independence Square CID,,0.01,MO-D-35000-095-013,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-07
 MO,special_district,Intercontinental CID + Kansas City Main Street Rail TDD,,0.02,MO-D-38000-095-035,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Interstate 70 And Blue Ridge Cutoff CID,,0.01,MO-D-38000-095-054,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
+MO,special_district,James River Commons CID,,0.01,MO-D-70000-077-006,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-12-04
+MO,special_district,Kansas And Kearney CID,,0.01,MO-D-70000-077-018,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-12-04
 MO,special_district,Kansas City International Airport CID,,0.01,MO-D-38000-165-001,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Kansas City Main Street Rail TDD,,0.01,MO-D-38000-095-009,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Kansas City Main Street Rail TDD + 46th And Wornall 1 CID + 46th And Wornall 2 CID,,0.03,MO-D-38000-095-064,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
@@ -11762,6 +11776,7 @@ MO,special_district,North 763 CID,,0.005,MO-D-15670-019-010,sales,2026-10-01,htt
 MO,special_district,North Broadway Carrie CID + Broadway Carrie TDD,,0.02,MO-D-65000-510-034,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,North Oak Village CID,,0.01,MO-D-38000-047-007,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Northeast Hampton I 44 CID,,0.01,MO-D-65000-510-066,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
+MO,special_district,Northwest Area CID,,0.005,MO-D-70000-077-008,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-12-04
 MO,special_district,Northwoods TDD,,0.005,MO-D-15670-019-011,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-07
 MO,special_district,Oak Barry CID,,0.00875,MO-D-38000-047-008,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Old Foundation CID,,0.01,MO-D-38000-165-002,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
@@ -11774,9 +11789,13 @@ MO,special_district,Railway Exchange Building CID,,0.01,MO-D-65000-510-037,sales
 MO,special_district,Railway Exchange Building CID + Railway Exchange Building TDD,,0.02,MO-D-65000-510-038,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Red Bridge Shopping Center CID,,0.01,MO-D-38000-095-028,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Residence Inn Downtown St Louis CID + Residence Inn St Louis Downtown TDD,,0.02,MO-D-65000-510-039,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
+MO,special_district,Ridge At Ward Branch CID,,0.01,MO-D-70000-077-019,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-12-04
+MO,special_district,Ridge At Ward Branch CID + Ridge At Ward Branch TDD,,0.02,MO-D-70000-077-022,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-12-04
 MO,special_district,Riverfront Hotel CID,,0.01,MO-D-65000-510-040,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Rock Bridge Center TDD,,0.00625,MO-D-15670-019-012,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-07
+MO,special_district,Sgf Sports CID,,0.01,MO-D-70000-077-021,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-12-04
 MO,special_district,Shoppes At Stadium TDD,,0.01,MO-D-15670-019-013,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-07
+MO,special_district,Shops At James River CID,,0.01,MO-D-70000-077-009,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-12-04
 MO,special_district,Shops On Blue Parkway CID,,0.01,MO-D-38000-095-017,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Skelly CID + Kansas City Main Street Rail TDD,,0.02,MO-D-38000-095-018,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Soccer Stadium CID,,0.01,MO-D-65000-510-072,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
@@ -11784,11 +11803,13 @@ MO,special_district,Soda Fountain Square CID,,0.01,MO-D-65000-510-041,sales,2026
 MO,special_district,Soulard CID,,0.01,MO-D-65000-510-067,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,South Bristol Center CID,,0.01,MO-D-38000-047-016,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,South Grand CID,,0.005,MO-D-65000-510-042,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
+MO,special_district,Springfield Plaza CID,,0.005,MO-D-70000-077-013,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-12-04
 MO,special_district,St Charles Road TDD,,0.005,MO-D-15670-019-019,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-07
 MO,special_district,St Louis Convention Center Hotel TDD + St Louis Convention Center Hotel 3 CID,,0.02,MO-D-65000-510-044,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Stadium Corridor A TDD,,0.005,MO-D-15670-019-014,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-07
 MO,special_district,State Line Shopping Center CID,,0.01,MO-D-38000-095-030,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Steelcote Square CID,,0.01,MO-D-65000-510-077,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
+MO,special_district,Sunshine Towne Centre CID,,0.01,MO-D-70000-077-025,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-12-04
 MO,special_district,Susquehanna East Shopping Center CID,,0.01,MO-D-35000-095-014,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-07
 MO,special_district,The 4 Hands Brewery CID,,0.01,MO-D-65000-510-081,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
 MO,special_district,Tiffany Landing CID,,0.01,MO-D-38000-165-008,sales,2026-10-01,https://dor.mo.gov/pdf/rates/2026/october2026.xlsx,2026-11-06
