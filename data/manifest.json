@@ -3,8 +3,8 @@
   "source": "https://taxlocus.com",
   "license": "CC-BY-4.0",
   "dataset_version": "4.0.0",
-  "generated_at": "2026-12-05",
-  "last_changed": "2026-12-05",
+  "generated_at": "2026-12-06",
+  "last_changed": "2026-12-06",
   "row_counts": {
     "state_rates": 46,
     "jurisdiction_rates": 17930,
@@ -204,7 +204,7 @@
     },
     "payroll_local_income_tax": {
       "rows": 3665,
-      "last_changed": "2026-12-05",
+      "last_changed": "2026-12-06",
       "key": [
         "year",
         "state",
@@ -345,12 +345,12 @@
       "rows": 121
     },
     "payroll_local_income_tax.csv": {
-      "sha256": "5bb8ac79be9e0e60ec2b1289da34dc9af6e737983f1f1f0003cdb6b8de34fe73",
+      "sha256": "ed74f1eef9ea53e8c7faabc7d5806f03b8c9cac07e1eab35b83052005b655789",
       "bytes": 1480929,
       "rows": 3665
     },
     "payroll_local_income_tax.json": {
-      "sha256": "2d1df482a7129a377148f18bb371c85df97fc4605d5171394f89b0ba679b20d9",
+      "sha256": "ec11625644acc2544d309715a941c9db52b264ebaf9374e6fe6b638b6f6c55eb",
       "bytes": 2415802,
       "rows": 3665
     },
