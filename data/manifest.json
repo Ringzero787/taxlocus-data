@@ -3,8 +3,8 @@
   "source": "https://taxlocus.com",
   "license": "CC-BY-4.0",
   "dataset_version": "4.0.0",
-  "generated_at": "2026-12-06",
-  "last_changed": "2026-12-06",
+  "generated_at": "2026-12-07",
+  "last_changed": "2026-12-07",
   "row_counts": {
     "state_rates": 46,
     "jurisdiction_rates": 17930,
@@ -204,7 +204,7 @@
     },
     "payroll_local_income_tax": {
       "rows": 3665,
-      "last_changed": "2026-12-06",
+      "last_changed": "2026-12-07",
       "key": [
         "year",
         "state",
@@ -255,12 +255,12 @@
       "rows": 46
     },
     "jurisdiction_rates.csv": {
-      "sha256": "44872e3538826c6a4e1f829edc8088a830b887472dd6ef781c2b316e121513f3",
+      "sha256": "ec911107718295cbc9996eb738158576e20ce536c545fe954a0fed0ff8760a32",
       "bytes": 2777506,
       "rows": 17930
     },
     "jurisdiction_rates.json": {
-      "sha256": "74452b5a2840003615c670c1930a46f90a12a81ed66a15ebb9bbcc06f47ca215",
+      "sha256": "3330a77950d8a56d3cf4e2046f8b47abbfbef366987b512fb98736a326d7e657",
       "bytes": 6544326,
       "rows": 17930
     },
@@ -295,12 +295,12 @@
       "rows": 47
     },
     "rate_change_frequency.csv": {
-      "sha256": "4886d87b29ac949e5b7eb695c37094ec5180e0fba9a3e67fb89d12562ee4ac20",
+      "sha256": "ea170c2dd7572ca88b1722e34b7e0337d5249df00cc43b0e7f8b76add0488d01",
       "bytes": 1121,
       "rows": 25
     },
     "rate_change_frequency.json": {
-      "sha256": "bc9dc72680bd631e4331e16123fb086a02167ec0a72f215e5942ea80927b1e92",
+      "sha256": "fef68b00fa23c6b4b4e10623f3b370ecfeacd6181f487726c322ef709eb1d802",
       "bytes": 5704,
       "rows": 25
     },
@@ -345,12 +345,12 @@
       "rows": 121
     },
     "payroll_local_income_tax.csv": {
-      "sha256": "ed74f1eef9ea53e8c7faabc7d5806f03b8c9cac07e1eab35b83052005b655789",
+      "sha256": "2d806226cf189fa52e56e9859d2ff9514caaaf65ba745fa6c7e48440fd2f97fd",
       "bytes": 1480929,
       "rows": 3665
     },
     "payroll_local_income_tax.json": {
-      "sha256": "ec11625644acc2544d309715a941c9db52b264ebaf9374e6fe6b638b6f6c55eb",
+      "sha256": "c935d0a3ba89a9ebd8a0357d8e7b338c5db6386dfc94cf8e94199d5c42d41540",
       "bytes": 2415802,
       "rows": 3665
     },
