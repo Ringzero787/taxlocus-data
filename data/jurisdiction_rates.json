@@ -172720,12 +172720,12 @@
     "jurisdiction_type": "city",
     "name": "South Shore",
     "fips_code": "59940",
-    "rate": 0.02,
+    "rate": 0.01,
     "source_key": "SD-P-59940",
     "rate_type": "sales",
     "effective_date": "2026-07-01",
-    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/SDR2026Q3JUN02.zip",
-    "retrieved_at": "2026-07-07"
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/SDR2027Q1DEC2.zip",
+    "retrieved_at": "2026-12-08"
   },
   {
     "state": "SD",
