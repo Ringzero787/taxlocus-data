@@ -1945,12 +1945,16 @@
     "state": "CO",
     "category": "food.bottled_water",
     "category_description": "Plain, still, unsweetened, unflavored bottled drinking water (spring, mineral, distilled, or purified) sold in a sealed retail container. Excludes flavored, sweetened, or carbonated water, which is taxed as a soft drink under food.soft_drinks.",
-    "taxable": false,
-    "treatment": "exempt",
+    "taxable": true,
+    "treatment": "conditional",
     "conditions": {
-      "note": "Carbonated water is excluded from the exemption; bottled water/coffee service supplied by a business to employees or customers is a taxable business supply, not home consumption."
+      "note": "Non-carbonated water marketed in containers is food (C.R.S. 39-26-102(4.5)), exempt from the 2.9% state tax and taxed locally as food. Carbonated water is not food and is taxable; bottled water or coffee service supplied by a business to its employees or customers is a taxable business supply.",
+      "state_exempt": true,
+      "local_taxable": true,
+      "local_rate_type": "food",
+      "local_rate_unknown": "taxed_with_warning"
     },
-    "effective_date": "2026-08-05",
+    "effective_date": "2024-01-01",
     "source_url": "https://regulations.justia.com/states/colorado/200/201/rule-1-ccr-201-4/rule-39-26-102-4-5/",
     "retrieved_at": "2026-08-05"
   },
@@ -1985,11 +1989,13 @@
     "taxable": true,
     "treatment": "conditional",
     "conditions": {
-      "note": "Food for domestic home consumption exempt from the 2.9% state tax (C.R.S. 39-26-707); many home-rule cities tax it.",
+      "note": "Food for domestic home consumption is exempt from the 2.9% state tax (C.R.S. 39-26-707(1)(e)). Local taxes follow each city, county and district: DR 1002 lists the exemptions each adopted, and home-rule cities set their own food rate.",
       "state_exempt": true,
-      "local_taxable": true
+      "local_taxable": true,
+      "local_rate_type": "food",
+      "local_rate_unknown": "taxed_with_warning"
     },
-    "effective_date": "2026-05-21",
+    "effective_date": "2024-01-01",
     "source_url": "https://leg.colorado.gov/sites/default/files/images/olls/crs2024-title-39.pdf",
     "retrieved_at": "2026-12-03"
   },
@@ -2054,28 +2060,33 @@
     "state": "CO",
     "category": "hygiene.diapers",
     "category_description": "Infant/baby diapers and adult incontinence products (briefs, liners, underpads), cloth or disposable.",
-    "taxable": false,
-    "treatment": "exempt",
+    "taxable": true,
+    "treatment": "conditional",
     "conditions": {
-      "note": "Incontinence products/diapers exempt (all ages); home-rule cities may differ.",
-      "scope": "both",
-      "local_may_tax": true
+      "note": "Diapers and incontinence products are exempt from the 2.9% state tax since 2023-01-01 (HB22-1055). Local taxes follow each layer: DR 1002 code S lists the state-collected cities and counties that adopted the exemption; home-rule cities set their own rules.",
+      "state_exempt": true,
+      "local_taxable": true,
+      "local_rate_type": "diapers",
+      "local_rate_unknown": "taxed_with_warning"
     },
-    "effective_date": "2026-08-05",
-    "source_url": "https://tax.colorado.gov",
-    "retrieved_at": "2026-08-05"
+    "effective_date": "2024-01-01",
+    "source_url": "https://leg.colorado.gov/bills/hb22-1055",
+    "retrieved_at": "2026-12-03"
   },
   {
     "state": "CO",
     "category": "hygiene.menstrual",
     "category_description": "Menstrual and feminine hygiene products: tampons, sanitary pads, pantyliners, menstrual cups, and period underwear.",
-    "taxable": false,
-    "treatment": "exempt",
+    "taxable": true,
+    "treatment": "conditional",
     "conditions": {
-      "note": "Period products are exempt from Colorado state sales and use tax since January 1, 2023 (HB22-1055, C.R.S. 39-26-717). Cities and counties tax them unless they adopted the exemption by ordinance or resolution, and self-collecting home-rule cities set their own rules.",
-      "local_may_tax": true
+      "note": "Period products are exempt from the 2.9% state tax since 2023-01-01 (HB22-1055, C.R.S. 39-26-717). Local taxes follow each layer: DR 1002 code T lists the state-collected cities and counties that adopted the exemption; home-rule cities set their own rules.",
+      "state_exempt": true,
+      "local_taxable": true,
+      "local_rate_type": "period",
+      "local_rate_unknown": "taxed_with_warning"
     },
-    "effective_date": "2026-08-05",
+    "effective_date": "2024-01-01",
     "source_url": "https://leg.colorado.gov/bills/hb22-1055",
     "retrieved_at": "2026-12-03"
   },
