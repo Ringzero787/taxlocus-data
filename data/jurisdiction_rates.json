@@ -55382,42 +55382,6 @@
   {
     "state": "IL",
     "jurisdiction_type": "city",
-    "name": "Annawan (Bureau County part)",
-    "fips_code": null,
-    "rate": 0.0,
-    "source_key": "IL-P-annawan--bureau",
-    "rate_type": "drug",
-    "effective_date": "2019-07-01",
-    "source_url": "https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt",
-    "retrieved_at": "2026-11-30"
-  },
-  {
-    "state": "IL",
-    "jurisdiction_type": "city",
-    "name": "Annawan (Bureau County part)",
-    "fips_code": null,
-    "rate": 0.01,
-    "source_key": "IL-P-annawan--bureau",
-    "rate_type": "food",
-    "effective_date": "2026-01-01",
-    "source_url": "https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/grocerymache-current.txt",
-    "retrieved_at": "2026-11-30"
-  },
-  {
-    "state": "IL",
-    "jurisdiction_type": "city",
-    "name": "Annawan (Bureau County part)",
-    "fips_code": null,
-    "rate": 0.01,
-    "source_key": "IL-P-annawan--bureau",
-    "rate_type": "sales",
-    "effective_date": "2019-07-01",
-    "source_url": "https://tax.illinois.gov/content/dam/soi/en/web/tax/research/taxrates/documents/salestaxrates/ordmache-current.txt",
-    "retrieved_at": "2026-11-30"
-  },
-  {
-    "state": "IL",
-    "jurisdiction_type": "city",
     "name": "Antioch",
     "fips_code": null,
     "rate": 0.01,
@@ -167582,18 +167546,6 @@
   {
     "state": "OK",
     "jurisdiction_type": "city",
-    "name": "City 66275",
-    "fips_code": "66275",
-    "rate": 0.04,
-    "source_key": "OK-P-66275",
-    "rate_type": "sales",
-    "effective_date": "2026-10-01",
-    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/OKR2026Q4AUG17.zip",
-    "retrieved_at": "2026-10-01"
-  },
-  {
-    "state": "OK",
-    "jurisdiction_type": "city",
     "name": "Claremore",
     "fips_code": "14700",
     "rate": 0.04,
@@ -171374,6 +171326,18 @@
   {
     "state": "OK",
     "jurisdiction_type": "city",
+    "name": "Selah",
+    "fips_code": "66275",
+    "rate": 0.04,
+    "source_key": "OK-P-66275",
+    "rate_type": "sales",
+    "effective_date": "2026-10-01",
+    "source_url": "https://www.streamlinedsalestax.org/ratesandboundry/Rates/OKR2026Q4AUG17.zip",
+    "retrieved_at": "2026-10-01"
+  },
+  {
+    "state": "OK",
+    "jurisdiction_type": "city",
     "name": "Seminole",
     "fips_code": "66350",
     "rate": 0.04125,
@@ -173174,7 +173138,7 @@
   {
     "state": "OK",
     "jurisdiction_type": "county",
-    "name": "Le Flore",
+    "name": "LeFlore",
     "fips_code": "079",
     "rate": 0.023,
     "source_key": "OK-C-079",
