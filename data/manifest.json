@@ -2,14 +2,15 @@
   "dataset": "TaxLocus Open Sales-Tax Dataset",
   "source": "https://taxlocus.com",
   "license": "CC-BY-4.0",
-  "dataset_version": "4.0.0",
-  "generated_at": "2026-12-10",
-  "last_changed": "2026-12-10",
+  "dataset_version": "5.0.0",
+  "generated_at": "2026-12-13",
+  "last_changed": "2026-12-12",
   "row_counts": {
-    "state_rates": 46,
-    "jurisdiction_rates": 18974,
+    "state_rates": 51,
+    "jurisdiction_rates": 18987,
     "nexus_thresholds": 47,
     "taxability": 1703,
+    "state_category_rates": 80,
     "marketplace_facilitator_rules": 47,
     "rate_change_frequency": 25,
     "filing_forms": 46,
@@ -21,7 +22,7 @@
   },
   "tables": {
     "state_rates": {
-      "rows": 46,
+      "rows": 51,
       "last_changed": "2026-05-18",
       "key": [
         "state"
@@ -31,12 +32,13 @@
         "rate",
         "effective_date",
         "source_url",
-        "retrieved_at"
+        "retrieved_at",
+        "note"
       ]
     },
     "jurisdiction_rates": {
-      "rows": 18974,
-      "last_changed": "2026-12-08",
+      "rows": 18987,
+      "last_changed": "2026-12-12",
       "key": [
         "source_key",
         "rate_type"
@@ -51,8 +53,48 @@
         "rate_type",
         "effective_date",
         "source_url",
-        "retrieved_at"
-      ]
+        "retrieved_at",
+        "source_checked_at",
+        "source_code",
+        "census_fips",
+        "stacking",
+        "includes",
+        "place_kind",
+        "status",
+        "retired_on"
+      ],
+      "enums": {
+        "jurisdiction_type": [
+          "borough",
+          "city",
+          "county",
+          "parish",
+          "special_district",
+          "transit"
+        ],
+        "rate_type": [
+          "diapers",
+          "drug",
+          "food",
+          "period",
+          "sales"
+        ],
+        "stacking": [
+          "additive",
+          "all_in"
+        ],
+        "place_kind": [
+          "county_remainder",
+          "district",
+          "municipality",
+          "tribal",
+          "unincorporated"
+        ],
+        "status": [
+          "current",
+          "retired"
+        ]
+      }
     },
     "nexus_thresholds": {
       "rows": 47,
@@ -69,7 +111,20 @@
         "effective_date",
         "source_url",
         "retrieved_at"
-      ]
+      ],
+      "enums": {
+        "logic": [
+          "sales_and_count",
+          "sales_only",
+          "sales_or_count"
+        ],
+        "measurement_period": [
+          "current_or_prior_cy",
+          "prior_4_quarters",
+          "prior_calendar_year",
+          "rolling_12_month"
+        ]
+      }
     },
     "taxability": {
       "rows": 1703,
@@ -88,7 +143,60 @@
         "effective_date",
         "source_url",
         "retrieved_at"
-      ]
+      ],
+      "enums": {
+        "treatment": [
+          "conditional",
+          "exempt",
+          "reduced_rate",
+          "taxable"
+        ]
+      }
+    },
+    "state_category_rates": {
+      "rows": 80,
+      "last_changed": "2026-12-08",
+      "key": [
+        "state",
+        "category",
+        "buyer"
+      ],
+      "columns": [
+        "state",
+        "category",
+        "rate",
+        "rate_basis",
+        "buyer",
+        "local_rate_added",
+        "stated_in",
+        "effective_date",
+        "source_url",
+        "retrieved_at"
+      ],
+      "enums": {
+        "rate_basis": [
+          "state_portion",
+          "total"
+        ],
+        "buyer": [
+          "all",
+          "business"
+        ],
+        "local_rate_added": [
+          "diapers",
+          "drug",
+          "food",
+          "none",
+          "period",
+          "sales"
+        ],
+        "stated_in": [
+          "b2b_rate",
+          "rate_override",
+          "reduced_state_rate",
+          "state_exempt"
+        ]
+      }
     },
     "marketplace_facilitator_rules": {
       "rows": 47,
@@ -120,7 +228,11 @@
         "first_change",
         "last_change",
         "observation_window_days",
-        "annualized_change_rate"
+        "annualized_change_rate",
+        "state_window_start",
+        "state_window_end",
+        "state_window_days",
+        "state_annualized_change_rate"
       ]
     },
     "filing_forms": {
@@ -181,7 +293,14 @@
         "as_of",
         "supplemental_source_url",
         "supplemental_note"
-      ]
+      ],
+      "enums": {
+        "tax_type": [
+          "flat",
+          "none",
+          "progressive"
+        ]
+      }
     },
     "payroll_state_suta": {
       "rows": 121,
@@ -223,8 +342,29 @@
         "citation_url",
         "notes",
         "as_of",
-        "source"
-      ]
+        "source",
+        "rate_basis"
+      ],
+      "enums": {
+        "jurisdiction_type": [
+          "city",
+          "county",
+          "municipality"
+        ],
+        "source": [
+          "in_dor_dn01",
+          "md_curated",
+          "oh_cca",
+          "oh_dor",
+          "oh_rita",
+          "pa_dced_eit",
+          "phase2_curated"
+        ],
+        "rate_basis": [
+          "approximation",
+          "wage_rate"
+        ]
+      }
     },
     "payroll_reciprocity": {
       "rows": 30,
@@ -240,29 +380,34 @@
         "citation_url",
         "notes",
         "as_of"
-      ]
+      ],
+      "enums": {
+        "direction": [
+          "mutual"
+        ]
+      }
     }
   },
   "files": {
     "state_rates.csv": {
-      "sha256": "00621bc771e1cf4eb7ca6b25a69d67714f5253bd61cc500feac88c5fcd9d9a4c",
-      "bytes": 4239,
-      "rows": 46
+      "sha256": "e29a1d7da58dd7ee48a56e350f2e1b0d74af83244e4a558ef8c92d8de846b49b",
+      "bytes": 4460,
+      "rows": 51
     },
     "state_rates.json": {
-      "sha256": "7f8db74086900d5b538d890ce677dd714cda44c7ec782f4848eb179350739922",
-      "bytes": 9021,
-      "rows": 46
+      "sha256": "0c76b6f4fc86f33ff7e336e5bb49a38bd9ca77eae10970a59623ba71f98c1bd6",
+      "bytes": 10649,
+      "rows": 51
     },
     "jurisdiction_rates.csv": {
-      "sha256": "db660a98eedc08663f04909d22272f6d7abd98eac056caa656f0ac78762b3c66",
-      "bytes": 2962128,
-      "rows": 18974
+      "sha256": "29f49ff66f088de9be291a5277914cb9560078cefb93908a862a488010e7c1f5",
+      "bytes": 5226436,
+      "rows": 18987
     },
     "jurisdiction_rates.json": {
-      "sha256": "6201f8b5cf282d58dd6b75e1243885b459ef5932dcbff8c65d8cbea1bc16ca16",
-      "bytes": 6949190,
-      "rows": 18974
+      "sha256": "69f879ef4f16a7c77f3b31b715d272aa72761cddc4810f9411bd72c5ca6733c4",
+      "bytes": 12554717,
+      "rows": 18987
     },
     "nexus_thresholds.csv": {
       "sha256": "2cb51d7f087c088c583613311072b568db99c18d64f8fc07951324976b6643cd",
@@ -284,6 +429,16 @@
       "bytes": 990198,
       "rows": 1703
     },
+    "state_category_rates.csv": {
+      "sha256": "8eb160f749295fefe53cbf0ca37b0f3ed93be7810c1aede52131b784e9975935",
+      "bytes": 12201,
+      "rows": 80
+    },
+    "state_category_rates.json": {
+      "sha256": "a675de53773f6dbc2325d30709a2e128792b47671d42901f2535251a61cbb36d",
+      "bytes": 28740,
+      "rows": 80
+    },
     "marketplace_facilitator_rules.csv": {
       "sha256": "d9f994c4209deca881b6ace7d51e18d31879c320c571b87b0d9bffe217336ade",
       "bytes": 5684,
@@ -295,13 +450,13 @@
       "rows": 47
     },
     "rate_change_frequency.csv": {
-      "sha256": "25597fdc68234e3e1d4bb99348df5475f2ae198af6ab0371709d2c5578acd5c6",
-      "bytes": 1121,
+      "sha256": "072a80390d7ff3cf82d2f6dd80141c62463ff80f5d95444085fba0f2d9f98442",
+      "bytes": 1973,
       "rows": 25
     },
     "rate_change_frequency.json": {
-      "sha256": "852aa6c5e7edb36eeac4a4da2d011a5b10d5d46cdf52754d6e0d1d0598b49e4c",
-      "bytes": 5704,
+      "sha256": "6d30e3e6dfc6e178e067a4381d8e2339378ca34814c1f59628e98c49eba36161",
+      "bytes": 9448,
       "rows": 25
     },
     "filing_forms.csv": {
@@ -345,13 +500,13 @@
       "rows": 121
     },
     "payroll_local_income_tax.csv": {
-      "sha256": "404e88f5274422b81b99cdd116f9563d0b02357ba5bb591375298a1a3b7b4c55",
-      "bytes": 1480929,
+      "sha256": "b4a73a3b9293766f8a3c8f4744fae7f2214824916cffe6c3485a878ab9e4cad9",
+      "bytes": 1517598,
       "rows": 3665
     },
     "payroll_local_income_tax.json": {
-      "sha256": "cb0c49b129439fa4471d5b2da339d0b714c8e42efc5e302068ba5130fa46aa3d",
-      "bytes": 2415802,
+      "sha256": "6cb4c7cb4707e55bf5c069844607d0b736c872a690fa0c05a4b0c45e5ff832b5",
+      "bytes": 2529425,
       "rows": 3665
     },
     "payroll_reciprocity.csv": {
