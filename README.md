@@ -9,14 +9,14 @@ every publish, so its counts and dates always match the files.
 
 <!-- BEGIN GENERATED: data-dictionary (db/seeds/export_open_data.py) -->
 
-**Data as of 2026-12-12** (newest change in the data) · generated 2026-12-13 · dataset version 5.0.0 · refreshed weekly from the live TaxLocus corpus.
+**Data as of 2026-12-15** (newest change in the data) · generated 2026-12-15 · dataset version 5.0.0 · refreshed weekly from the live TaxLocus corpus.
 
 ## What this is
 
 A flat snapshot of US sales-tax rates and rules. Every count below is computed from the files at publish time.
 
-- **State base rates**: 51 rows: 46 jurisdictions with a statewide sales tax (the states that have one, plus DC) and 5 without one (AK, DE, MT, NH, OR), listed at 0. US territories are not covered.
-- **Local jurisdiction rates**: 18,976 rate rows for 15,043 jurisdictions in 37 states (borough, city, county, parish, special_district, transit), plus 11 retired rows kept from earlier releases.
+- **State base rates**: 51 rows: 48 jurisdictions with a statewide sales tax (the states that have one, plus DC) and 3 without one (AK, MT, OR), listed at 0. US territories are not covered.
+- **Local jurisdiction rates**: 18,996 rate rows for 15,078 jurisdictions in 37 states (borough, city, county, parish, special_district, transit), plus 21 retired rows kept from earlier releases.
 - **Reduced and alternate state rates by category**: 80 rows.
 - **Economic-nexus thresholds**: 47 rows.
 - **Taxability matrix**: 1,703 rows, 51 states x 34 product categories.
@@ -54,24 +54,24 @@ Reduced state rates for some categories (groceries, drugs, digital goods) are in
 
 ## Files and schema
 
-**Dataset version 5.0.0** · generated 2026-12-13 · newest change in the data: 2026-12-12 · refreshed weekly.
+**Dataset version 5.0.0** · generated 2026-12-15 · newest change in the data: 2026-12-15 · refreshed weekly.
 
 Every table is published as `<table>.csv` and `<table>.json`. `manifest.json` lists each file's sha256, byte size and row count, and each table's key, columns, enum values and `last_changed`. `scripts/validate.py` checks the files against it.
 
 | table | rows | last changed | unique row key |
 |-------|-----:|--------------|----------------|
-| [`state_rates`](#state_rates) | 51 | 2026-05-18 | `state` |
-| [`jurisdiction_rates`](#jurisdiction_rates) | 18,987 | 2026-12-12 | `source_key`, `rate_type` |
+| [`state_rates`](#state_rates) | 51 | 2026-12-14 | `state` |
+| [`jurisdiction_rates`](#jurisdiction_rates) | 19,017 | 2026-12-14 | `source_key`, `rate_type` |
 | [`nexus_thresholds`](#nexus_thresholds) | 47 | 2026-11-18 | `state` |
 | [`taxability`](#taxability) | 1,703 | 2026-12-08 | `state`, `category` |
 | [`state_category_rates`](#state_category_rates) | 80 | 2026-12-08 | `state`, `category`, `buyer` |
 | [`marketplace_facilitator_rules`](#marketplace_facilitator_rules) | 47 | 2026-10-30 | `state` |
-| [`rate_change_frequency`](#rate_change_frequency) | 25 | 2026-12-08 | `state` |
+| [`rate_change_frequency`](#rate_change_frequency) | 26 | 2026-12-14 | `state` |
 | [`filing_forms`](#filing_forms) | 46 | 2026-11-09 | `state_code` |
 | [`payroll_federal_rates`](#payroll_federal_rates) | 4 | 2026-11-09 | `year` |
 | [`payroll_state_pit`](#payroll_state_pit) | 110 | 2026-11-09 | `year`, `state` |
 | [`payroll_state_suta`](#payroll_state_suta) | 121 | 2026-11-18 | `year`, `state` |
-| [`payroll_local_income_tax`](#payroll_local_income_tax) | 3,665 | 2026-12-10 | `year`, `state`, `jurisdiction_type`, `jurisdiction_name` |
+| [`payroll_local_income_tax`](#payroll_local_income_tax) | 3,665 | 2026-12-15 | `year`, `state`, `jurisdiction_type`, `jurisdiction_name` |
 | [`payroll_reciprocity`](#payroll_reciprocity) | 30 | 2026-09-28 | `state_a`, `state_b` |
 
 ### `state_rates`
@@ -91,7 +91,7 @@ Covers the 50 states and DC. US territories (Puerto Rico, Guam, the US Virgin Is
 
 ### `jurisdiction_rates`
 
-Local jurisdiction rates: 18,987 rows.
+Local jurisdiction rates: 19,017 rows.
 
 | column | description |
 |--------|-------------|
@@ -183,7 +183,7 @@ Marketplace-facilitator rules: 47 rows.
 
 ### `rate_change_frequency`
 
-Observed rate-change frequency by state: 25 rows.
+Observed rate-change frequency by state: 26 rows.
 
 Derived from the TaxLocus audit change log. Only states with at least one observed change appear.
 

@@ -3,16 +3,16 @@
   "source": "https://taxlocus.com",
   "license": "CC-BY-4.0",
   "dataset_version": "5.0.0",
-  "generated_at": "2026-12-13",
-  "last_changed": "2026-12-12",
+  "generated_at": "2026-12-15",
+  "last_changed": "2026-12-15",
   "row_counts": {
     "state_rates": 51,
-    "jurisdiction_rates": 18987,
+    "jurisdiction_rates": 19017,
     "nexus_thresholds": 47,
     "taxability": 1703,
     "state_category_rates": 80,
     "marketplace_facilitator_rules": 47,
-    "rate_change_frequency": 25,
+    "rate_change_frequency": 26,
     "filing_forms": 46,
     "payroll_federal_rates": 4,
     "payroll_state_pit": 110,
@@ -23,7 +23,7 @@
   "tables": {
     "state_rates": {
       "rows": 51,
-      "last_changed": "2026-05-18",
+      "last_changed": "2026-12-14",
       "key": [
         "state"
       ],
@@ -37,8 +37,8 @@
       ]
     },
     "jurisdiction_rates": {
-      "rows": 18987,
-      "last_changed": "2026-12-12",
+      "rows": 19017,
+      "last_changed": "2026-12-14",
       "key": [
         "source_key",
         "rate_type"
@@ -216,8 +216,8 @@
       ]
     },
     "rate_change_frequency": {
-      "rows": 25,
-      "last_changed": "2026-12-08",
+      "rows": 26,
+      "last_changed": "2026-12-14",
       "key": [
         "state"
       ],
@@ -323,7 +323,7 @@
     },
     "payroll_local_income_tax": {
       "rows": 3665,
-      "last_changed": "2026-12-10",
+      "last_changed": "2026-12-15",
       "key": [
         "year",
         "state",
@@ -390,24 +390,24 @@
   },
   "files": {
     "state_rates.csv": {
-      "sha256": "e29a1d7da58dd7ee48a56e350f2e1b0d74af83244e4a558ef8c92d8de846b49b",
-      "bytes": 4460,
+      "sha256": "0ea12e1b33e81ce7c568af24edde0c28a650cbefa1eec34bec7448b11c05e2ee",
+      "bytes": 4584,
       "rows": 51
     },
     "state_rates.json": {
-      "sha256": "0c76b6f4fc86f33ff7e336e5bb49a38bd9ca77eae10970a59623ba71f98c1bd6",
-      "bytes": 10649,
+      "sha256": "34315f1d12004d62413a02dfae9058fc4533703b6ecf30fa442c76f010ac7971",
+      "bytes": 10769,
       "rows": 51
     },
     "jurisdiction_rates.csv": {
-      "sha256": "29f49ff66f088de9be291a5277914cb9560078cefb93908a862a488010e7c1f5",
-      "bytes": 5226436,
-      "rows": 18987
+      "sha256": "ea7cbeeee7478fdb6a0c3ede95cf42741c79bbcd79587fb737585ff30e30dc4d",
+      "bytes": 5238196,
+      "rows": 19017
     },
     "jurisdiction_rates.json": {
-      "sha256": "69f879ef4f16a7c77f3b31b715d272aa72761cddc4810f9411bd72c5ca6733c4",
-      "bytes": 12554717,
-      "rows": 18987
+      "sha256": "548775adf0e93ac0751e89a812e74062e2a88efd3167b50e7c7ce688d13d1c75",
+      "bytes": 12577889,
+      "rows": 19017
     },
     "nexus_thresholds.csv": {
       "sha256": "2cb51d7f087c088c583613311072b568db99c18d64f8fc07951324976b6643cd",
@@ -450,14 +450,14 @@
       "rows": 47
     },
     "rate_change_frequency.csv": {
-      "sha256": "072a80390d7ff3cf82d2f6dd80141c62463ff80f5d95444085fba0f2d9f98442",
-      "bytes": 1973,
-      "rows": 25
+      "sha256": "72745fec92f8c30a6869348376dfb68bdf999a379cbe16b57bfafadc0adea7a5",
+      "bytes": 2053,
+      "rows": 26
     },
     "rate_change_frequency.json": {
-      "sha256": "6d30e3e6dfc6e178e067a4381d8e2339378ca34814c1f59628e98c49eba36161",
-      "bytes": 9448,
-      "rows": 25
+      "sha256": "8a54687eb4da1c76167dab3057bfa9422bc6638845df6885c9e9689ecc2e57a9",
+      "bytes": 9835,
+      "rows": 26
     },
     "filing_forms.csv": {
       "sha256": "76f4ea6cba5aef0cac5e96bc7affedefccdbf9724e8de3e4cee8f41287a236c5",
@@ -500,12 +500,12 @@
       "rows": 121
     },
     "payroll_local_income_tax.csv": {
-      "sha256": "b4a73a3b9293766f8a3c8f4744fae7f2214824916cffe6c3485a878ab9e4cad9",
+      "sha256": "1513ee7f660555140572c9cf2a3cfe87ca354f4a6ff230d31f20a30052bacf3e",
       "bytes": 1517598,
       "rows": 3665
     },
     "payroll_local_income_tax.json": {
-      "sha256": "6cb4c7cb4707e55bf5c069844607d0b736c872a690fa0c05a4b0c45e5ff832b5",
+      "sha256": "8039dce0daef450d29ca7858f9f7ccde3c167a0f8e86f0dcb9d5afdd6a114b7a",
       "bytes": 2529425,
       "rows": 3665
     },

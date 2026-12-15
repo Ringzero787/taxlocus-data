@@ -5,7 +5,7 @@
 > **NOT** a set of withholding tables and **NOT** a calculation engine. Errors in
 > payroll withholding create Form 941 employer penalties.
 
-_Every count in this file is generated from the data at publish time (dataset version 5.0.0, generated 2026-12-13)._
+_Every count in this file is generated from the data at publish time (dataset version 5.0.0, generated 2026-12-15)._
 
 ## What's in
 

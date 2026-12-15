@@ -36,7 +36,7 @@
     "rate": 0.0725,
     "effective_date": "2022-04-01",
     "source_url": "https://data.ca.gov/dataset/cdtfa-salesandusetaxrates-public",
-    "retrieved_at": "2026-05-18",
+    "retrieved_at": "2026-12-14",
     "note": null
   },
   {
@@ -67,9 +67,9 @@
     "state": "DE",
     "rate": 0.0,
     "effective_date": null,
-    "source_url": null,
-    "retrieved_at": null,
-    "note": "no statewide sales tax"
+    "source_url": "https://revenue.delaware.gov/business-tax-forms/exemption-certificates/",
+    "retrieved_at": "2026-12-14",
+    "note": null
   },
   {
     "state": "FL",
@@ -243,9 +243,9 @@
     "state": "NH",
     "rate": 0.0,
     "effective_date": null,
-    "source_url": null,
-    "retrieved_at": null,
-    "note": "no statewide sales tax"
+    "source_url": "https://www.revenue.nh.gov/licenses-certifications/resale-exempt-certificates",
+    "retrieved_at": "2026-12-14",
+    "note": null
   },
   {
     "state": "NJ",
@@ -348,7 +348,7 @@
     "rate": 0.0625,
     "effective_date": "2026-04-01",
     "source_url": "https://comptroller.texas.gov/data/edi/sales-tax/taxrates.txt",
-    "retrieved_at": "2026-05-18",
+    "retrieved_at": "2026-12-15",
     "note": null
   },
   {
